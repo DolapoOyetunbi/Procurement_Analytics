@@ -1,0 +1,12 @@
+category_id,standardized_category,category_group
+CAT-001,HVAC Maintenance,Building Operations
+CAT-002,Janitorial Services,Facility Services
+CAT-003,Landscaping,Facility Services
+CAT-004,Snow Removal,Facility Services
+CAT-005,Elevator Maintenance,Building Operations
+CAT-006,Waste Management,Facility Services
+CAT-007,Roofing & Envelope,Capital Projects
+CAT-008,Interior Renovation,Capital Projects
+CAT-009,Energy Retrofit,Capital Projects
+CAT-010,Elevator Modernization,Capital Projects
+CAT-011,Paving & Resurfacing,Capital Projects

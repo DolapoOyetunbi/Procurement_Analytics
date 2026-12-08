@@ -1,0 +1,26 @@
+project_id,project_name,property_id,vendor_id,standardized_category,start_date,budget_amount,actual_cost,project_status
+CAP-3001,Interior Renovation - Phase 3,PROP-1036,VEND-511,Interior Renovation,2024-10-25,605238.0,677583.48,Completed
+CAP-3002,Elevator Modernization - Phase 2,PROP-1025,VEND-505,Elevator Modernization,2025-05-23,375558.0,346438.02,Completed
+CAP-3003,Energy Retrofit - Phase 1,PROP-1065,VEND-512,Energy Retrofit,2025-06-02,584676.0,628247.87,Completed
+CAP-3004,Paving & Resurfacing - Phase 3,PROP-1056,VEND-511,Paving & Resurfacing,2025-07-26,577708.0,747517.74,Completed
+CAP-3005,Elevator Modernization - Phase 1,PROP-1098,VEND-505,Elevator Modernization,2026-05-27,921628.0,872314.18,In Progress
+CAP-3006,Roofing & Envelope - Phase 2,PROP-1091,VEND-511,Roofing & Envelope,2026-02-28,904430.0,908116.86,Completed
+CAP-3007,Paving & Resurfacing - Phase 2,PROP-1076,VEND-504,Paving & Resurfacing,2025-05-27,857774.0,813369.57,Completed
+CAP-3008,Elevator Modernization - Phase 2,PROP-1041,VEND-505,Elevator Modernization,2025-05-04,541000.0,499681.23,Delayed
+CAP-3009,Energy Retrofit - Phase 2,PROP-1002,VEND-507,Energy Retrofit,2026-03-03,620290.0,579015.67,Delayed
+CAP-3010,Roofing & Envelope - Phase 3,PROP-1049,VEND-511,Roofing & Envelope,2025-08-09,260165.0,263777.25,In Progress
+CAP-3011,Interior Renovation - Phase 2,PROP-1035,VEND-511,Interior Renovation,2025-12-02,906564.0,1058467.16,In Progress
+CAP-3012,Paving & Resurfacing - Phase 2,PROP-1051,VEND-504,Paving & Resurfacing,2026-01-20,893194.0,910452.14,Completed
+CAP-3013,Energy Retrofit - Phase 2,PROP-1031,VEND-512,Energy Retrofit,2026-02-13,201572.0,202121.43,Completed
+CAP-3014,Energy Retrofit - Phase 1,PROP-1065,VEND-507,Energy Retrofit,2026-05-03,564304.0,568568.74,Delayed
+CAP-3015,Energy Retrofit - Phase 3,PROP-1047,VEND-507,Energy Retrofit,2025-03-30,562904.0,551047.07,Delayed
+CAP-3016,Roofing & Envelope - Phase 1,PROP-1020,VEND-511,Roofing & Envelope,2025-11-13,186954.0,176377.05,In Progress
+CAP-3017,Elevator Modernization - Phase 2,PROP-1072,VEND-510,Elevator Modernization,2024-12-08,580734.0,548572.95,Delayed
+CAP-3018,Energy Retrofit - Phase 2,PROP-1033,VEND-512,Energy Retrofit,2024-12-05,654185.0,649363.95,Delayed
+CAP-3019,Paving & Resurfacing - Phase 2,PROP-1021,VEND-504,Paving & Resurfacing,2025-06-24,597172.0,553642.67,Delayed
+CAP-3020,Interior Renovation - Phase 1,PROP-1003,VEND-511,Interior Renovation,2025-03-23,598451.0,617218.08,Completed
+CAP-3021,Elevator Modernization - Phase 1,PROP-1063,VEND-510,Elevator Modernization,2025-01-03,893420.0,863163.75,Completed
+CAP-3022,Interior Renovation - Phase 2,PROP-1004,VEND-511,Interior Renovation,2025-03-27,171438.0,159445.94,Completed
+CAP-3023,Energy Retrofit - Phase 1,PROP-1070,VEND-512,Energy Retrofit,2024-12-19,579882.0,527423.31,Completed
+CAP-3024,Energy Retrofit - Phase 1,PROP-1090,VEND-507,Energy Retrofit,2025-10-05,516272.0,520172.26,Delayed
+CAP-3025,Interior Renovation - Phase 3,PROP-1060,VEND-501,Interior Renovation,2025-05-11,567365.0,559551.21,Completed

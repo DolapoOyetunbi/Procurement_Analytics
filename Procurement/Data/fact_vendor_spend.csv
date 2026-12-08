@@ -1,0 +1,1707 @@
+invoice_id,contract_id,property_id,vendor_id,standardized_category,invoice_date,amount,service_quantity,unit_of_measure,spend_type
+INV-10001,CNT-5001,PROP-1074,VEND-502,HVAC Maintenance,2024-10-31,899.03,97112,gross_sqft,Contracted Recurring
+INV-10002,CNT-5001,PROP-1074,VEND-502,HVAC Maintenance,2024-11-30,3483.75,97112,gross_sqft,Contracted Recurring
+INV-10003,CNT-5001,PROP-1074,VEND-502,HVAC Maintenance,2024-12-31,3483.75,97112,gross_sqft,Contracted Recurring
+INV-10004,CNT-5001,PROP-1074,VEND-502,HVAC Maintenance,2025-01-31,3483.75,97112,gross_sqft,Contracted Recurring
+INV-10005,CNT-5001,PROP-1074,VEND-502,HVAC Maintenance,2025-02-28,3483.75,97112,gross_sqft,Contracted Recurring
+INV-10006,CNT-5001,PROP-1074,VEND-502,HVAC Maintenance,2025-03-31,3483.75,97112,gross_sqft,Contracted Recurring
+INV-10007,CNT-5001,PROP-1074,VEND-502,HVAC Maintenance,2025-04-30,3483.75,97112,gross_sqft,Contracted Recurring
+INV-10008,CNT-5001,PROP-1074,VEND-502,HVAC Maintenance,2025-05-31,3483.75,97112,gross_sqft,Contracted Recurring
+INV-10009,CNT-5001,PROP-1074,VEND-502,HVAC Maintenance,2025-06-30,3483.75,97112,gross_sqft,Contracted Recurring
+INV-10010,CNT-5001,PROP-1074,VEND-502,HVAC Maintenance,2025-07-31,3483.75,97112,gross_sqft,Contracted Recurring
+INV-10011,CNT-5001,PROP-1074,VEND-502,HVAC Maintenance,2025-08-31,3483.75,97112,gross_sqft,Contracted Recurring
+INV-10012,CNT-5001,PROP-1074,VEND-502,HVAC Maintenance,2025-09-30,3483.75,97112,gross_sqft,Contracted Recurring
+INV-10013,CNT-5001,PROP-1074,VEND-502,HVAC Maintenance,2025-10-31,3483.75,97112,gross_sqft,Contracted Recurring
+INV-10014,CNT-5001,PROP-1074,VEND-502,HVAC Maintenance,2025-11-30,3483.75,97112,gross_sqft,Contracted Recurring
+INV-10015,CNT-5001,PROP-1074,VEND-502,HVAC Maintenance,2025-12-31,3483.75,97112,gross_sqft,Contracted Recurring
+INV-10016,CNT-5001,PROP-1074,VEND-502,HVAC Maintenance,2026-01-31,3483.75,97112,gross_sqft,Contracted Recurring
+INV-10017,CNT-5001,PROP-1074,VEND-502,HVAC Maintenance,2026-02-28,3483.75,97112,gross_sqft,Contracted Recurring
+INV-10018,CNT-5001,PROP-1074,VEND-502,HVAC Maintenance,2026-03-31,3483.75,97112,gross_sqft,Contracted Recurring
+INV-10019,CNT-5001,PROP-1074,VEND-502,HVAC Maintenance,2026-04-30,3483.75,97112,gross_sqft,Contracted Recurring
+INV-10020,CNT-5001,PROP-1074,VEND-502,HVAC Maintenance,2026-05-31,3483.75,97112,gross_sqft,Contracted Recurring
+INV-10021,CNT-5001,PROP-1074,VEND-502,HVAC Maintenance,2026-06-30,3483.75,97112,gross_sqft,Contracted Recurring
+INV-10022,CNT-5001,PROP-1074,VEND-502,HVAC Maintenance,2026-07-31,3483.75,97112,gross_sqft,Contracted Recurring
+INV-10023,CNT-5001,PROP-1074,VEND-502,HVAC Maintenance,2026-08-02,224.76,97112,gross_sqft,Contracted Recurring
+INV-10024,CNT-5002,PROP-1071,VEND-513,Snow Removal,2024-09-30,1110.4,73298,snow_service_sqft,Contracted Recurring
+INV-10025,CNT-5002,PROP-1071,VEND-513,Snow Removal,2024-10-31,1850.67,73298,snow_service_sqft,Contracted Recurring
+INV-10026,CNT-5002,PROP-1071,VEND-513,Snow Removal,2024-11-30,1850.67,73298,snow_service_sqft,Contracted Recurring
+INV-10027,CNT-5002,PROP-1071,VEND-513,Snow Removal,2024-12-31,1850.67,73298,snow_service_sqft,Contracted Recurring
+INV-10028,CNT-5002,PROP-1071,VEND-513,Snow Removal,2025-01-31,1850.67,73298,snow_service_sqft,Contracted Recurring
+INV-10029,CNT-5002,PROP-1071,VEND-513,Snow Removal,2025-02-28,1850.67,73298,snow_service_sqft,Contracted Recurring
+INV-10030,CNT-5002,PROP-1071,VEND-513,Snow Removal,2025-03-31,1850.67,73298,snow_service_sqft,Contracted Recurring
+INV-10031,CNT-5002,PROP-1071,VEND-513,Snow Removal,2025-04-30,1850.67,73298,snow_service_sqft,Contracted Recurring
+INV-10032,CNT-5002,PROP-1071,VEND-513,Snow Removal,2025-05-31,1850.67,73298,snow_service_sqft,Contracted Recurring
+INV-10033,CNT-5002,PROP-1071,VEND-513,Snow Removal,2025-06-30,1850.67,73298,snow_service_sqft,Contracted Recurring
+INV-10034,CNT-5002,PROP-1071,VEND-513,Snow Removal,2025-07-31,1850.67,73298,snow_service_sqft,Contracted Recurring
+INV-10035,CNT-5002,PROP-1071,VEND-513,Snow Removal,2025-08-31,1850.67,73298,snow_service_sqft,Contracted Recurring
+INV-10036,CNT-5002,PROP-1071,VEND-513,Snow Removal,2025-09-13,801.96,73298,snow_service_sqft,Contracted Recurring
+INV-10037,CNT-5003,PROP-1077,VEND-519,Elevator Maintenance,2024-11-30,1927.96,2,elevators,Contracted Recurring
+INV-10038,CNT-5003,PROP-1077,VEND-519,Elevator Maintenance,2024-12-31,3614.92,2,elevators,Contracted Recurring
+INV-10039,CNT-5003,PROP-1077,VEND-519,Elevator Maintenance,2025-01-31,3614.92,2,elevators,Contracted Recurring
+INV-10040,CNT-5003,PROP-1077,VEND-519,Elevator Maintenance,2025-02-28,3614.92,2,elevators,Contracted Recurring
+INV-10041,CNT-5003,PROP-1077,VEND-519,Elevator Maintenance,2025-03-31,3614.92,2,elevators,Contracted Recurring
+INV-10042,CNT-5003,PROP-1077,VEND-519,Elevator Maintenance,2025-04-30,3614.92,2,elevators,Contracted Recurring
+INV-10043,CNT-5003,PROP-1077,VEND-519,Elevator Maintenance,2025-05-31,3614.92,2,elevators,Contracted Recurring
+INV-10044,CNT-5003,PROP-1077,VEND-519,Elevator Maintenance,2025-06-30,3614.92,2,elevators,Contracted Recurring
+INV-10045,CNT-5003,PROP-1077,VEND-519,Elevator Maintenance,2025-07-31,3614.92,2,elevators,Contracted Recurring
+INV-10046,CNT-5003,PROP-1077,VEND-519,Elevator Maintenance,2025-08-31,3614.92,2,elevators,Contracted Recurring
+INV-10047,CNT-5003,PROP-1077,VEND-519,Elevator Maintenance,2025-09-30,3614.92,2,elevators,Contracted Recurring
+INV-10048,CNT-5003,PROP-1077,VEND-519,Elevator Maintenance,2025-10-31,3614.92,2,elevators,Contracted Recurring
+INV-10049,CNT-5003,PROP-1077,VEND-519,Elevator Maintenance,2025-11-30,3614.92,2,elevators,Contracted Recurring
+INV-10050,CNT-5003,PROP-1077,VEND-519,Elevator Maintenance,2025-12-31,3614.92,2,elevators,Contracted Recurring
+INV-10051,CNT-5003,PROP-1077,VEND-519,Elevator Maintenance,2026-01-31,3614.92,2,elevators,Contracted Recurring
+INV-10052,CNT-5003,PROP-1077,VEND-519,Elevator Maintenance,2026-02-28,3614.92,2,elevators,Contracted Recurring
+INV-10053,CNT-5003,PROP-1077,VEND-519,Elevator Maintenance,2026-03-31,3614.92,2,elevators,Contracted Recurring
+INV-10054,CNT-5003,PROP-1077,VEND-519,Elevator Maintenance,2026-04-30,3614.92,2,elevators,Contracted Recurring
+INV-10055,CNT-5003,PROP-1077,VEND-519,Elevator Maintenance,2026-05-31,3614.92,2,elevators,Contracted Recurring
+INV-10056,CNT-5003,PROP-1077,VEND-519,Elevator Maintenance,2026-06-30,3614.92,2,elevators,Contracted Recurring
+INV-10057,CNT-5003,PROP-1077,VEND-519,Elevator Maintenance,2026-07-31,3614.92,2,elevators,Contracted Recurring
+INV-10058,CNT-5003,PROP-1077,VEND-519,Elevator Maintenance,2026-08-02,233.22,2,elevators,Contracted Recurring
+INV-10059,CNT-5004,PROP-1020,VEND-515,Landscaping,2024-09-30,667.12,124642,landscaped_sqft,Contracted Recurring
+INV-10060,CNT-5004,PROP-1020,VEND-515,Landscaping,2024-10-31,2223.75,124642,landscaped_sqft,Contracted Recurring
+INV-10061,CNT-5004,PROP-1020,VEND-515,Landscaping,2024-11-30,2223.75,124642,landscaped_sqft,Contracted Recurring
+INV-10062,CNT-5004,PROP-1020,VEND-515,Landscaping,2024-12-31,2223.75,124642,landscaped_sqft,Contracted Recurring
+INV-10063,CNT-5004,PROP-1020,VEND-515,Landscaping,2025-01-31,2223.75,124642,landscaped_sqft,Contracted Recurring
+INV-10064,CNT-5004,PROP-1020,VEND-515,Landscaping,2025-02-28,2223.75,124642,landscaped_sqft,Contracted Recurring
+INV-10065,CNT-5004,PROP-1020,VEND-515,Landscaping,2025-03-31,2223.75,124642,landscaped_sqft,Contracted Recurring
+INV-10066,CNT-5004,PROP-1020,VEND-515,Landscaping,2025-04-30,2223.75,124642,landscaped_sqft,Contracted Recurring
+INV-10067,CNT-5004,PROP-1020,VEND-515,Landscaping,2025-05-31,2223.75,124642,landscaped_sqft,Contracted Recurring
+INV-10068,CNT-5004,PROP-1020,VEND-515,Landscaping,2025-06-30,2223.75,124642,landscaped_sqft,Contracted Recurring
+INV-10069,CNT-5004,PROP-1020,VEND-515,Landscaping,2025-07-31,2223.75,124642,landscaped_sqft,Contracted Recurring
+INV-10070,CNT-5004,PROP-1020,VEND-515,Landscaping,2025-08-31,2223.75,124642,landscaped_sqft,Contracted Recurring
+INV-10071,CNT-5004,PROP-1020,VEND-515,Landscaping,2025-09-22,1630.75,124642,landscaped_sqft,Contracted Recurring
+INV-10072,CNT-5005,PROP-1100,VEND-519,Elevator Maintenance,2024-12-31,4229.94,3,elevators,Contracted Recurring
+INV-10073,CNT-5005,PROP-1100,VEND-519,Elevator Maintenance,2025-01-31,5463.67,3,elevators,Contracted Recurring
+INV-10074,CNT-5005,PROP-1100,VEND-519,Elevator Maintenance,2025-02-28,5463.67,3,elevators,Contracted Recurring
+INV-10075,CNT-5005,PROP-1100,VEND-519,Elevator Maintenance,2025-03-31,5463.67,3,elevators,Contracted Recurring
+INV-10076,CNT-5005,PROP-1100,VEND-519,Elevator Maintenance,2025-04-30,5463.67,3,elevators,Contracted Recurring
+INV-10077,CNT-5005,PROP-1100,VEND-519,Elevator Maintenance,2025-05-31,5463.67,3,elevators,Contracted Recurring
+INV-10078,CNT-5005,PROP-1100,VEND-519,Elevator Maintenance,2025-06-30,5463.67,3,elevators,Contracted Recurring
+INV-10079,CNT-5005,PROP-1100,VEND-519,Elevator Maintenance,2025-07-31,5463.67,3,elevators,Contracted Recurring
+INV-10080,CNT-5005,PROP-1100,VEND-519,Elevator Maintenance,2025-08-31,5463.67,3,elevators,Contracted Recurring
+INV-10081,CNT-5005,PROP-1100,VEND-519,Elevator Maintenance,2025-09-30,5463.67,3,elevators,Contracted Recurring
+INV-10082,CNT-5005,PROP-1100,VEND-519,Elevator Maintenance,2025-10-31,5463.67,3,elevators,Contracted Recurring
+INV-10083,CNT-5005,PROP-1100,VEND-519,Elevator Maintenance,2025-11-30,5463.67,3,elevators,Contracted Recurring
+INV-10084,CNT-5005,PROP-1100,VEND-519,Elevator Maintenance,2025-12-31,5463.67,3,elevators,Contracted Recurring
+INV-10085,CNT-5005,PROP-1100,VEND-519,Elevator Maintenance,2026-01-31,5463.67,3,elevators,Contracted Recurring
+INV-10086,CNT-5005,PROP-1100,VEND-519,Elevator Maintenance,2026-02-28,5463.67,3,elevators,Contracted Recurring
+INV-10087,CNT-5005,PROP-1100,VEND-519,Elevator Maintenance,2026-03-31,5463.67,3,elevators,Contracted Recurring
+INV-10088,CNT-5005,PROP-1100,VEND-519,Elevator Maintenance,2026-04-30,5463.67,3,elevators,Contracted Recurring
+INV-10089,CNT-5005,PROP-1100,VEND-519,Elevator Maintenance,2026-05-31,5463.67,3,elevators,Contracted Recurring
+INV-10090,CNT-5005,PROP-1100,VEND-519,Elevator Maintenance,2026-06-30,5463.67,3,elevators,Contracted Recurring
+INV-10091,CNT-5005,PROP-1100,VEND-519,Elevator Maintenance,2026-07-31,5463.67,3,elevators,Contracted Recurring
+INV-10092,CNT-5005,PROP-1100,VEND-519,Elevator Maintenance,2026-08-02,352.49,3,elevators,Contracted Recurring
+INV-10093,CNT-5006,PROP-1023,VEND-509,Landscaping,2024-11-30,133.68,25076,landscaped_sqft,Contracted Recurring
+INV-10094,CNT-5006,PROP-1023,VEND-509,Landscaping,2024-12-31,308.5,25076,landscaped_sqft,Contracted Recurring
+INV-10095,CNT-5006,PROP-1023,VEND-509,Landscaping,2025-01-31,308.5,25076,landscaped_sqft,Contracted Recurring
+INV-10096,CNT-5006,PROP-1023,VEND-509,Landscaping,2025-02-28,308.5,25076,landscaped_sqft,Contracted Recurring
+INV-10097,CNT-5006,PROP-1023,VEND-509,Landscaping,2025-03-31,308.5,25076,landscaped_sqft,Contracted Recurring
+INV-10098,CNT-5006,PROP-1023,VEND-509,Landscaping,2025-04-30,308.5,25076,landscaped_sqft,Contracted Recurring
+INV-10099,CNT-5006,PROP-1023,VEND-509,Landscaping,2025-05-31,308.5,25076,landscaped_sqft,Contracted Recurring
+INV-10100,CNT-5006,PROP-1023,VEND-509,Landscaping,2025-06-30,308.5,25076,landscaped_sqft,Contracted Recurring
+INV-10101,CNT-5006,PROP-1023,VEND-509,Landscaping,2025-07-31,308.5,25076,landscaped_sqft,Contracted Recurring
+INV-10102,CNT-5006,PROP-1023,VEND-509,Landscaping,2025-08-31,308.5,25076,landscaped_sqft,Contracted Recurring
+INV-10103,CNT-5006,PROP-1023,VEND-509,Landscaping,2025-09-30,308.5,25076,landscaped_sqft,Contracted Recurring
+INV-10104,CNT-5006,PROP-1023,VEND-509,Landscaping,2025-10-31,308.5,25076,landscaped_sqft,Contracted Recurring
+INV-10105,CNT-5006,PROP-1023,VEND-509,Landscaping,2025-11-30,308.5,25076,landscaped_sqft,Contracted Recurring
+INV-10106,CNT-5006,PROP-1023,VEND-509,Landscaping,2025-12-31,308.5,25076,landscaped_sqft,Contracted Recurring
+INV-10107,CNT-5006,PROP-1023,VEND-509,Landscaping,2026-01-31,308.5,25076,landscaped_sqft,Contracted Recurring
+INV-10108,CNT-5006,PROP-1023,VEND-509,Landscaping,2026-02-28,308.5,25076,landscaped_sqft,Contracted Recurring
+INV-10109,CNT-5006,PROP-1023,VEND-509,Landscaping,2026-03-31,308.5,25076,landscaped_sqft,Contracted Recurring
+INV-10110,CNT-5006,PROP-1023,VEND-509,Landscaping,2026-04-30,308.5,25076,landscaped_sqft,Contracted Recurring
+INV-10111,CNT-5006,PROP-1023,VEND-509,Landscaping,2026-05-31,308.5,25076,landscaped_sqft,Contracted Recurring
+INV-10112,CNT-5006,PROP-1023,VEND-509,Landscaping,2026-06-30,308.5,25076,landscaped_sqft,Contracted Recurring
+INV-10113,CNT-5006,PROP-1023,VEND-509,Landscaping,2026-07-31,308.5,25076,landscaped_sqft,Contracted Recurring
+INV-10114,CNT-5006,PROP-1023,VEND-509,Landscaping,2026-08-02,19.9,25076,landscaped_sqft,Contracted Recurring
+INV-10115,CNT-5007,PROP-1066,VEND-501,Janitorial Services,2024-12-29,86272.0,448498,gross_sqft,Contracted Recurring
+INV-10116,CNT-5007,PROP-1066,VEND-501,Janitorial Services,2025-03-30,86272.0,448498,gross_sqft,Contracted Recurring
+INV-10117,CNT-5007,PROP-1066,VEND-501,Janitorial Services,2025-06-29,86272.0,448498,gross_sqft,Contracted Recurring
+INV-10118,CNT-5007,PROP-1066,VEND-501,Janitorial Services,2025-09-28,86272.0,448498,gross_sqft,Contracted Recurring
+INV-10119,CNT-5007,PROP-1066,VEND-501,Janitorial Services,2025-12-28,86272.0,448498,gross_sqft,Contracted Recurring
+INV-10120,CNT-5007,PROP-1066,VEND-501,Janitorial Services,2026-03-29,86272.0,448498,gross_sqft,Contracted Recurring
+INV-10121,CNT-5007,PROP-1066,VEND-501,Janitorial Services,2026-06-28,86272.0,448498,gross_sqft,Contracted Recurring
+INV-10122,CNT-5007,PROP-1066,VEND-501,Janitorial Services,2026-08-02,33181.54,448498,gross_sqft,Contracted Recurring
+INV-10123,CNT-5008,PROP-1067,VEND-505,Elevator Maintenance,2024-11-30,94.67,2,elevators,Contracted Recurring
+INV-10124,CNT-5008,PROP-1067,VEND-505,Elevator Maintenance,2024-12-31,2840.08,2,elevators,Contracted Recurring
+INV-10125,CNT-5008,PROP-1067,VEND-505,Elevator Maintenance,2025-01-31,2840.08,2,elevators,Contracted Recurring
+INV-10126,CNT-5008,PROP-1067,VEND-505,Elevator Maintenance,2025-02-28,2840.08,2,elevators,Contracted Recurring
+INV-10127,CNT-5008,PROP-1067,VEND-505,Elevator Maintenance,2025-03-31,2840.08,2,elevators,Contracted Recurring
+INV-10128,CNT-5008,PROP-1067,VEND-505,Elevator Maintenance,2025-04-30,2840.08,2,elevators,Contracted Recurring
+INV-10129,CNT-5008,PROP-1067,VEND-505,Elevator Maintenance,2025-05-31,2840.08,2,elevators,Contracted Recurring
+INV-10130,CNT-5008,PROP-1067,VEND-505,Elevator Maintenance,2025-06-30,2840.08,2,elevators,Contracted Recurring
+INV-10131,CNT-5008,PROP-1067,VEND-505,Elevator Maintenance,2025-07-31,2840.08,2,elevators,Contracted Recurring
+INV-10132,CNT-5008,PROP-1067,VEND-505,Elevator Maintenance,2025-08-31,2840.08,2,elevators,Contracted Recurring
+INV-10133,CNT-5008,PROP-1067,VEND-505,Elevator Maintenance,2025-09-30,2840.08,2,elevators,Contracted Recurring
+INV-10134,CNT-5008,PROP-1067,VEND-505,Elevator Maintenance,2025-10-31,2840.08,2,elevators,Contracted Recurring
+INV-10135,CNT-5008,PROP-1067,VEND-505,Elevator Maintenance,2025-11-30,2840.08,2,elevators,Contracted Recurring
+INV-10136,CNT-5008,PROP-1067,VEND-505,Elevator Maintenance,2025-12-31,2840.08,2,elevators,Contracted Recurring
+INV-10137,CNT-5008,PROP-1067,VEND-505,Elevator Maintenance,2026-01-31,2840.08,2,elevators,Contracted Recurring
+INV-10138,CNT-5008,PROP-1067,VEND-505,Elevator Maintenance,2026-02-28,2840.08,2,elevators,Contracted Recurring
+INV-10139,CNT-5008,PROP-1067,VEND-505,Elevator Maintenance,2026-03-31,2840.08,2,elevators,Contracted Recurring
+INV-10140,CNT-5008,PROP-1067,VEND-505,Elevator Maintenance,2026-04-30,2840.08,2,elevators,Contracted Recurring
+INV-10141,CNT-5008,PROP-1067,VEND-505,Elevator Maintenance,2026-05-31,2840.08,2,elevators,Contracted Recurring
+INV-10142,CNT-5008,PROP-1067,VEND-505,Elevator Maintenance,2026-06-30,2840.08,2,elevators,Contracted Recurring
+INV-10143,CNT-5008,PROP-1067,VEND-505,Elevator Maintenance,2026-07-31,2840.08,2,elevators,Contracted Recurring
+INV-10144,CNT-5008,PROP-1067,VEND-505,Elevator Maintenance,2026-08-02,183.23,2,elevators,Contracted Recurring
+INV-10145,CNT-5009,PROP-1021,VEND-517,Waste Management,2024-10-31,168.21,2,dumpsters,Contracted Recurring
+INV-10146,CNT-5009,PROP-1021,VEND-517,Waste Management,2024-11-30,1042.92,2,dumpsters,Contracted Recurring
+INV-10147,CNT-5009,PROP-1021,VEND-517,Waste Management,2024-12-31,1042.92,2,dumpsters,Contracted Recurring
+INV-10148,CNT-5009,PROP-1021,VEND-517,Waste Management,2025-01-31,1042.92,2,dumpsters,Contracted Recurring
+INV-10149,CNT-5009,PROP-1021,VEND-517,Waste Management,2025-02-28,1042.92,2,dumpsters,Contracted Recurring
+INV-10150,CNT-5009,PROP-1021,VEND-517,Waste Management,2025-03-31,1042.92,2,dumpsters,Contracted Recurring
+INV-10151,CNT-5009,PROP-1021,VEND-517,Waste Management,2025-04-30,1042.92,2,dumpsters,Contracted Recurring
+INV-10152,CNT-5009,PROP-1021,VEND-517,Waste Management,2025-05-31,1042.92,2,dumpsters,Contracted Recurring
+INV-10153,CNT-5009,PROP-1021,VEND-517,Waste Management,2025-06-30,1042.92,2,dumpsters,Contracted Recurring
+INV-10154,CNT-5009,PROP-1021,VEND-517,Waste Management,2025-07-31,1042.92,2,dumpsters,Contracted Recurring
+INV-10155,CNT-5009,PROP-1021,VEND-517,Waste Management,2025-08-31,1042.92,2,dumpsters,Contracted Recurring
+INV-10156,CNT-5009,PROP-1021,VEND-517,Waste Management,2025-09-30,1042.92,2,dumpsters,Contracted Recurring
+INV-10157,CNT-5009,PROP-1021,VEND-517,Waste Management,2025-10-31,1042.92,2,dumpsters,Contracted Recurring
+INV-10158,CNT-5009,PROP-1021,VEND-517,Waste Management,2025-11-30,1042.92,2,dumpsters,Contracted Recurring
+INV-10159,CNT-5009,PROP-1021,VEND-517,Waste Management,2025-12-31,1042.92,2,dumpsters,Contracted Recurring
+INV-10160,CNT-5009,PROP-1021,VEND-517,Waste Management,2026-01-31,1042.92,2,dumpsters,Contracted Recurring
+INV-10161,CNT-5009,PROP-1021,VEND-517,Waste Management,2026-02-28,1042.92,2,dumpsters,Contracted Recurring
+INV-10162,CNT-5009,PROP-1021,VEND-517,Waste Management,2026-03-31,1042.92,2,dumpsters,Contracted Recurring
+INV-10163,CNT-5009,PROP-1021,VEND-517,Waste Management,2026-04-30,1042.92,2,dumpsters,Contracted Recurring
+INV-10164,CNT-5009,PROP-1021,VEND-517,Waste Management,2026-05-31,1042.92,2,dumpsters,Contracted Recurring
+INV-10165,CNT-5009,PROP-1021,VEND-517,Waste Management,2026-06-30,1042.92,2,dumpsters,Contracted Recurring
+INV-10166,CNT-5009,PROP-1021,VEND-517,Waste Management,2026-07-31,1042.92,2,dumpsters,Contracted Recurring
+INV-10167,CNT-5009,PROP-1021,VEND-517,Waste Management,2026-08-02,67.28,2,dumpsters,Contracted Recurring
+INV-10168,CNT-5010,PROP-1008,VEND-519,Elevator Maintenance,2025-02-01,9177.25,2,elevators,Contracted Recurring
+INV-10169,CNT-5010,PROP-1008,VEND-519,Elevator Maintenance,2025-05-03,9177.25,2,elevators,Contracted Recurring
+INV-10170,CNT-5010,PROP-1008,VEND-519,Elevator Maintenance,2025-08-02,9177.25,2,elevators,Contracted Recurring
+INV-10171,CNT-5010,PROP-1008,VEND-519,Elevator Maintenance,2025-11-01,9177.25,2,elevators,Contracted Recurring
+INV-10172,CNT-5010,PROP-1008,VEND-519,Elevator Maintenance,2026-01-31,9177.25,2,elevators,Contracted Recurring
+INV-10173,CNT-5010,PROP-1008,VEND-519,Elevator Maintenance,2026-05-02,9177.25,2,elevators,Contracted Recurring
+INV-10174,CNT-5010,PROP-1008,VEND-519,Elevator Maintenance,2026-08-01,9177.25,2,elevators,Contracted Recurring
+INV-10175,CNT-5010,PROP-1008,VEND-519,Elevator Maintenance,2026-08-02,100.85,2,elevators,Contracted Recurring
+INV-10176,CNT-5011,PROP-1005,VEND-513,Landscaping,2024-10-31,51.17,29732,landscaped_sqft,Contracted Recurring
+INV-10177,CNT-5011,PROP-1005,VEND-513,Landscaping,2024-11-30,528.75,29732,landscaped_sqft,Contracted Recurring
+INV-10178,CNT-5011,PROP-1005,VEND-513,Landscaping,2024-12-31,528.75,29732,landscaped_sqft,Contracted Recurring
+INV-10179,CNT-5011,PROP-1005,VEND-513,Landscaping,2025-01-31,528.75,29732,landscaped_sqft,Contracted Recurring
+INV-10180,CNT-5011,PROP-1005,VEND-513,Landscaping,2025-02-28,528.75,29732,landscaped_sqft,Contracted Recurring
+INV-10181,CNT-5011,PROP-1005,VEND-513,Landscaping,2025-03-31,528.75,29732,landscaped_sqft,Contracted Recurring
+INV-10182,CNT-5011,PROP-1005,VEND-513,Landscaping,2025-04-30,528.75,29732,landscaped_sqft,Contracted Recurring
+INV-10183,CNT-5011,PROP-1005,VEND-513,Landscaping,2025-05-31,528.75,29732,landscaped_sqft,Contracted Recurring
+INV-10184,CNT-5011,PROP-1005,VEND-513,Landscaping,2025-06-30,528.75,29732,landscaped_sqft,Contracted Recurring
+INV-10185,CNT-5011,PROP-1005,VEND-513,Landscaping,2025-07-31,528.75,29732,landscaped_sqft,Contracted Recurring
+INV-10186,CNT-5011,PROP-1005,VEND-513,Landscaping,2025-08-31,528.75,29732,landscaped_sqft,Contracted Recurring
+INV-10187,CNT-5011,PROP-1005,VEND-513,Landscaping,2025-09-30,528.75,29732,landscaped_sqft,Contracted Recurring
+INV-10188,CNT-5011,PROP-1005,VEND-513,Landscaping,2025-10-31,528.75,29732,landscaped_sqft,Contracted Recurring
+INV-10189,CNT-5011,PROP-1005,VEND-513,Landscaping,2025-11-30,528.75,29732,landscaped_sqft,Contracted Recurring
+INV-10190,CNT-5011,PROP-1005,VEND-513,Landscaping,2025-12-31,528.75,29732,landscaped_sqft,Contracted Recurring
+INV-10191,CNT-5011,PROP-1005,VEND-513,Landscaping,2026-01-31,528.75,29732,landscaped_sqft,Contracted Recurring
+INV-10192,CNT-5011,PROP-1005,VEND-513,Landscaping,2026-02-28,528.75,29732,landscaped_sqft,Contracted Recurring
+INV-10193,CNT-5011,PROP-1005,VEND-513,Landscaping,2026-03-31,528.75,29732,landscaped_sqft,Contracted Recurring
+INV-10194,CNT-5011,PROP-1005,VEND-513,Landscaping,2026-04-30,528.75,29732,landscaped_sqft,Contracted Recurring
+INV-10195,CNT-5011,PROP-1005,VEND-513,Landscaping,2026-05-31,528.75,29732,landscaped_sqft,Contracted Recurring
+INV-10196,CNT-5011,PROP-1005,VEND-513,Landscaping,2026-06-30,528.75,29732,landscaped_sqft,Contracted Recurring
+INV-10197,CNT-5011,PROP-1005,VEND-513,Landscaping,2026-07-31,528.75,29732,landscaped_sqft,Contracted Recurring
+INV-10198,CNT-5011,PROP-1005,VEND-513,Landscaping,2026-08-02,34.11,29732,landscaped_sqft,Contracted Recurring
+INV-10199,CNT-5012,PROP-1026,VEND-507,HVAC Maintenance,2024-12-31,1707.96,84883,gross_sqft,Contracted Recurring
+INV-10200,CNT-5012,PROP-1026,VEND-507,HVAC Maintenance,2025-01-31,2786.67,84883,gross_sqft,Contracted Recurring
+INV-10201,CNT-5012,PROP-1026,VEND-507,HVAC Maintenance,2025-02-28,2786.67,84883,gross_sqft,Contracted Recurring
+INV-10202,CNT-5012,PROP-1026,VEND-507,HVAC Maintenance,2025-03-31,2786.67,84883,gross_sqft,Contracted Recurring
+INV-10203,CNT-5012,PROP-1026,VEND-507,HVAC Maintenance,2025-04-30,2786.67,84883,gross_sqft,Contracted Recurring
+INV-10204,CNT-5012,PROP-1026,VEND-507,HVAC Maintenance,2025-05-31,2786.67,84883,gross_sqft,Contracted Recurring
+INV-10205,CNT-5012,PROP-1026,VEND-507,HVAC Maintenance,2025-06-30,2786.67,84883,gross_sqft,Contracted Recurring
+INV-10206,CNT-5012,PROP-1026,VEND-507,HVAC Maintenance,2025-07-31,2786.67,84883,gross_sqft,Contracted Recurring
+INV-10207,CNT-5012,PROP-1026,VEND-507,HVAC Maintenance,2025-08-31,2786.67,84883,gross_sqft,Contracted Recurring
+INV-10208,CNT-5012,PROP-1026,VEND-507,HVAC Maintenance,2025-09-30,2786.67,84883,gross_sqft,Contracted Recurring
+INV-10209,CNT-5012,PROP-1026,VEND-507,HVAC Maintenance,2025-10-31,2786.67,84883,gross_sqft,Contracted Recurring
+INV-10210,CNT-5012,PROP-1026,VEND-507,HVAC Maintenance,2025-11-30,2786.67,84883,gross_sqft,Contracted Recurring
+INV-10211,CNT-5012,PROP-1026,VEND-507,HVAC Maintenance,2025-12-31,2786.67,84883,gross_sqft,Contracted Recurring
+INV-10212,CNT-5012,PROP-1026,VEND-507,HVAC Maintenance,2026-01-31,2786.67,84883,gross_sqft,Contracted Recurring
+INV-10213,CNT-5012,PROP-1026,VEND-507,HVAC Maintenance,2026-02-28,2786.67,84883,gross_sqft,Contracted Recurring
+INV-10214,CNT-5012,PROP-1026,VEND-507,HVAC Maintenance,2026-03-31,2786.67,84883,gross_sqft,Contracted Recurring
+INV-10215,CNT-5012,PROP-1026,VEND-507,HVAC Maintenance,2026-04-30,2786.67,84883,gross_sqft,Contracted Recurring
+INV-10216,CNT-5012,PROP-1026,VEND-507,HVAC Maintenance,2026-05-31,2786.67,84883,gross_sqft,Contracted Recurring
+INV-10217,CNT-5012,PROP-1026,VEND-507,HVAC Maintenance,2026-06-30,2786.67,84883,gross_sqft,Contracted Recurring
+INV-10218,CNT-5012,PROP-1026,VEND-507,HVAC Maintenance,2026-07-31,2786.67,84883,gross_sqft,Contracted Recurring
+INV-10219,CNT-5012,PROP-1026,VEND-507,HVAC Maintenance,2026-08-02,179.78,84883,gross_sqft,Contracted Recurring
+INV-10220,CNT-5013,PROP-1066,VEND-520,Waste Management,2025-01-17,12339.75,10,dumpsters,Contracted Recurring
+INV-10221,CNT-5013,PROP-1066,VEND-520,Waste Management,2025-04-18,12339.75,10,dumpsters,Contracted Recurring
+INV-10222,CNT-5013,PROP-1066,VEND-520,Waste Management,2025-07-18,12339.75,10,dumpsters,Contracted Recurring
+INV-10223,CNT-5013,PROP-1066,VEND-520,Waste Management,2025-10-17,12339.75,10,dumpsters,Contracted Recurring
+INV-10224,CNT-5013,PROP-1066,VEND-520,Waste Management,2025-10-19,271.2,10,dumpsters,Contracted Recurring
+INV-10225,CNT-5014,PROP-1024,VEND-501,HVAC Maintenance,2025-01-20,8419.75,74598,gross_sqft,Contracted Recurring
+INV-10226,CNT-5014,PROP-1024,VEND-501,HVAC Maintenance,2025-04-21,8419.75,74598,gross_sqft,Contracted Recurring
+INV-10227,CNT-5014,PROP-1024,VEND-501,HVAC Maintenance,2025-07-21,8419.75,74598,gross_sqft,Contracted Recurring
+INV-10228,CNT-5014,PROP-1024,VEND-501,HVAC Maintenance,2025-10-20,8419.75,74598,gross_sqft,Contracted Recurring
+INV-10229,CNT-5014,PROP-1024,VEND-501,HVAC Maintenance,2026-01-19,8419.75,74598,gross_sqft,Contracted Recurring
+INV-10230,CNT-5014,PROP-1024,VEND-501,HVAC Maintenance,2026-04-20,8419.75,74598,gross_sqft,Contracted Recurring
+INV-10231,CNT-5014,PROP-1024,VEND-501,HVAC Maintenance,2026-07-20,8419.75,74598,gross_sqft,Contracted Recurring
+INV-10232,CNT-5014,PROP-1024,VEND-501,HVAC Maintenance,2026-08-02,1202.82,74598,gross_sqft,Contracted Recurring
+INV-10233,CNT-5015,PROP-1016,VEND-506,Waste Management,2025-03-16,3048.75,2,dumpsters,Contracted Recurring
+INV-10234,CNT-5015,PROP-1016,VEND-506,Waste Management,2025-06-15,3048.75,2,dumpsters,Contracted Recurring
+INV-10235,CNT-5015,PROP-1016,VEND-506,Waste Management,2025-09-14,3048.75,2,dumpsters,Contracted Recurring
+INV-10236,CNT-5015,PROP-1016,VEND-506,Waste Management,2025-12-14,3048.75,2,dumpsters,Contracted Recurring
+INV-10237,CNT-5015,PROP-1016,VEND-506,Waste Management,2025-12-16,67.01,2,dumpsters,Contracted Recurring
+INV-10238,CNT-5016,PROP-1068,VEND-504,Snow Removal,2024-12-31,709.8,35105,snow_service_sqft,Contracted Recurring
+INV-10239,CNT-5016,PROP-1068,VEND-504,Snow Removal,2025-01-31,1000.17,35105,snow_service_sqft,Contracted Recurring
+INV-10240,CNT-5016,PROP-1068,VEND-504,Snow Removal,2025-02-28,1000.17,35105,snow_service_sqft,Contracted Recurring
+INV-10241,CNT-5016,PROP-1068,VEND-504,Snow Removal,2025-03-31,1000.17,35105,snow_service_sqft,Contracted Recurring
+INV-10242,CNT-5016,PROP-1068,VEND-504,Snow Removal,2025-04-30,1000.17,35105,snow_service_sqft,Contracted Recurring
+INV-10243,CNT-5016,PROP-1068,VEND-504,Snow Removal,2025-05-31,1000.17,35105,snow_service_sqft,Contracted Recurring
+INV-10244,CNT-5016,PROP-1068,VEND-504,Snow Removal,2025-06-30,1000.17,35105,snow_service_sqft,Contracted Recurring
+INV-10245,CNT-5016,PROP-1068,VEND-504,Snow Removal,2025-07-31,1000.17,35105,snow_service_sqft,Contracted Recurring
+INV-10246,CNT-5016,PROP-1068,VEND-504,Snow Removal,2025-08-31,1000.17,35105,snow_service_sqft,Contracted Recurring
+INV-10247,CNT-5016,PROP-1068,VEND-504,Snow Removal,2025-09-30,1000.17,35105,snow_service_sqft,Contracted Recurring
+INV-10248,CNT-5016,PROP-1068,VEND-504,Snow Removal,2025-10-31,1000.17,35105,snow_service_sqft,Contracted Recurring
+INV-10249,CNT-5016,PROP-1068,VEND-504,Snow Removal,2025-11-30,1000.17,35105,snow_service_sqft,Contracted Recurring
+INV-10250,CNT-5016,PROP-1068,VEND-504,Snow Removal,2025-12-10,322.63,35105,snow_service_sqft,Contracted Recurring
+INV-10251,CNT-5017,PROP-1087,VEND-509,Waste Management,2025-01-31,1941.25,4,dumpsters,Contracted Recurring
+INV-10252,CNT-5017,PROP-1087,VEND-509,Waste Management,2025-02-28,1941.25,4,dumpsters,Contracted Recurring
+INV-10253,CNT-5017,PROP-1087,VEND-509,Waste Management,2025-03-31,1941.25,4,dumpsters,Contracted Recurring
+INV-10254,CNT-5017,PROP-1087,VEND-509,Waste Management,2025-04-30,1941.25,4,dumpsters,Contracted Recurring
+INV-10255,CNT-5017,PROP-1087,VEND-509,Waste Management,2025-05-31,1941.25,4,dumpsters,Contracted Recurring
+INV-10256,CNT-5017,PROP-1087,VEND-509,Waste Management,2025-06-30,1941.25,4,dumpsters,Contracted Recurring
+INV-10257,CNT-5017,PROP-1087,VEND-509,Waste Management,2025-07-31,1941.25,4,dumpsters,Contracted Recurring
+INV-10258,CNT-5017,PROP-1087,VEND-509,Waste Management,2025-08-31,1941.25,4,dumpsters,Contracted Recurring
+INV-10259,CNT-5017,PROP-1087,VEND-509,Waste Management,2025-09-30,1941.25,4,dumpsters,Contracted Recurring
+INV-10260,CNT-5017,PROP-1087,VEND-509,Waste Management,2025-10-31,1941.25,4,dumpsters,Contracted Recurring
+INV-10261,CNT-5017,PROP-1087,VEND-509,Waste Management,2025-11-30,1941.25,4,dumpsters,Contracted Recurring
+INV-10262,CNT-5017,PROP-1087,VEND-509,Waste Management,2025-12-31,1941.25,4,dumpsters,Contracted Recurring
+INV-10263,CNT-5017,PROP-1087,VEND-509,Waste Management,2026-01-31,1941.25,4,dumpsters,Contracted Recurring
+INV-10264,CNT-5017,PROP-1087,VEND-509,Waste Management,2026-02-28,1941.25,4,dumpsters,Contracted Recurring
+INV-10265,CNT-5017,PROP-1087,VEND-509,Waste Management,2026-03-31,1941.25,4,dumpsters,Contracted Recurring
+INV-10266,CNT-5017,PROP-1087,VEND-509,Waste Management,2026-04-30,1941.25,4,dumpsters,Contracted Recurring
+INV-10267,CNT-5017,PROP-1087,VEND-509,Waste Management,2026-05-31,1941.25,4,dumpsters,Contracted Recurring
+INV-10268,CNT-5017,PROP-1087,VEND-509,Waste Management,2026-06-30,1941.25,4,dumpsters,Contracted Recurring
+INV-10269,CNT-5017,PROP-1087,VEND-509,Waste Management,2026-07-31,1941.25,4,dumpsters,Contracted Recurring
+INV-10270,CNT-5017,PROP-1087,VEND-509,Waste Management,2026-08-02,125.24,4,dumpsters,Contracted Recurring
+INV-10271,CNT-5018,PROP-1062,VEND-506,Waste Management,2024-12-31,1006.72,6,dumpsters,Contracted Recurring
+INV-10272,CNT-5018,PROP-1062,VEND-506,Waste Management,2025-01-31,3120.83,6,dumpsters,Contracted Recurring
+INV-10273,CNT-5018,PROP-1062,VEND-506,Waste Management,2025-02-28,3120.83,6,dumpsters,Contracted Recurring
+INV-10274,CNT-5018,PROP-1062,VEND-506,Waste Management,2025-03-31,3120.83,6,dumpsters,Contracted Recurring
+INV-10275,CNT-5018,PROP-1062,VEND-506,Waste Management,2025-04-30,3120.83,6,dumpsters,Contracted Recurring
+INV-10276,CNT-5018,PROP-1062,VEND-506,Waste Management,2025-05-31,3120.83,6,dumpsters,Contracted Recurring
+INV-10277,CNT-5018,PROP-1062,VEND-506,Waste Management,2025-06-30,3120.83,6,dumpsters,Contracted Recurring
+INV-10278,CNT-5018,PROP-1062,VEND-506,Waste Management,2025-07-31,3120.83,6,dumpsters,Contracted Recurring
+INV-10279,CNT-5018,PROP-1062,VEND-506,Waste Management,2025-08-31,3120.83,6,dumpsters,Contracted Recurring
+INV-10280,CNT-5018,PROP-1062,VEND-506,Waste Management,2025-09-30,3120.83,6,dumpsters,Contracted Recurring
+INV-10281,CNT-5018,PROP-1062,VEND-506,Waste Management,2025-10-31,3120.83,6,dumpsters,Contracted Recurring
+INV-10282,CNT-5018,PROP-1062,VEND-506,Waste Management,2025-11-30,3120.83,6,dumpsters,Contracted Recurring
+INV-10283,CNT-5018,PROP-1062,VEND-506,Waste Management,2025-12-22,2214.78,6,dumpsters,Contracted Recurring
+INV-10284,CNT-5019,PROP-1004,VEND-518,Janitorial Services,2025-02-20,63436.5,317717,gross_sqft,Contracted Recurring
+INV-10285,CNT-5019,PROP-1004,VEND-518,Janitorial Services,2025-05-22,63436.5,317717,gross_sqft,Contracted Recurring
+INV-10286,CNT-5019,PROP-1004,VEND-518,Janitorial Services,2025-08-21,63436.5,317717,gross_sqft,Contracted Recurring
+INV-10287,CNT-5019,PROP-1004,VEND-518,Janitorial Services,2025-11-20,63436.5,317717,gross_sqft,Contracted Recurring
+INV-10288,CNT-5019,PROP-1004,VEND-518,Janitorial Services,2026-02-19,63436.5,317717,gross_sqft,Contracted Recurring
+INV-10289,CNT-5019,PROP-1004,VEND-518,Janitorial Services,2026-05-21,63436.5,317717,gross_sqft,Contracted Recurring
+INV-10290,CNT-5019,PROP-1004,VEND-518,Janitorial Services,2026-08-02,50888.62,317717,gross_sqft,Contracted Recurring
+INV-10291,CNT-5020,PROP-1098,VEND-519,HVAC Maintenance,2025-02-20,9087.75,84245,gross_sqft,Contracted Recurring
+INV-10292,CNT-5020,PROP-1098,VEND-519,HVAC Maintenance,2025-05-22,9087.75,84245,gross_sqft,Contracted Recurring
+INV-10293,CNT-5020,PROP-1098,VEND-519,HVAC Maintenance,2025-08-21,9087.75,84245,gross_sqft,Contracted Recurring
+INV-10294,CNT-5020,PROP-1098,VEND-519,HVAC Maintenance,2025-11-20,9087.75,84245,gross_sqft,Contracted Recurring
+INV-10295,CNT-5020,PROP-1098,VEND-519,HVAC Maintenance,2025-11-22,199.73,84245,gross_sqft,Contracted Recurring
+INV-10296,CNT-5021,PROP-1056,VEND-516,Snow Removal,2025-04-10,3118.75,43349,snow_service_sqft,Contracted Recurring
+INV-10297,CNT-5021,PROP-1056,VEND-516,Snow Removal,2025-07-10,3118.75,43349,snow_service_sqft,Contracted Recurring
+INV-10298,CNT-5021,PROP-1056,VEND-516,Snow Removal,2025-10-09,3118.75,43349,snow_service_sqft,Contracted Recurring
+INV-10299,CNT-5021,PROP-1056,VEND-516,Snow Removal,2026-01-08,3118.75,43349,snow_service_sqft,Contracted Recurring
+INV-10300,CNT-5021,PROP-1056,VEND-516,Snow Removal,2026-01-10,68.54,43349,snow_service_sqft,Contracted Recurring
+INV-10301,CNT-5022,PROP-1095,VEND-517,Waste Management,2025-01-31,1587.83,4,dumpsters,Contracted Recurring
+INV-10302,CNT-5022,PROP-1095,VEND-517,Waste Management,2025-02-28,1587.83,4,dumpsters,Contracted Recurring
+INV-10303,CNT-5022,PROP-1095,VEND-517,Waste Management,2025-03-31,1587.83,4,dumpsters,Contracted Recurring
+INV-10304,CNT-5022,PROP-1095,VEND-517,Waste Management,2025-04-30,1587.83,4,dumpsters,Contracted Recurring
+INV-10305,CNT-5022,PROP-1095,VEND-517,Waste Management,2025-05-31,1587.83,4,dumpsters,Contracted Recurring
+INV-10306,CNT-5022,PROP-1095,VEND-517,Waste Management,2025-06-30,1587.83,4,dumpsters,Contracted Recurring
+INV-10307,CNT-5022,PROP-1095,VEND-517,Waste Management,2025-07-31,1587.83,4,dumpsters,Contracted Recurring
+INV-10308,CNT-5022,PROP-1095,VEND-517,Waste Management,2025-08-31,1587.83,4,dumpsters,Contracted Recurring
+INV-10309,CNT-5022,PROP-1095,VEND-517,Waste Management,2025-09-30,1587.83,4,dumpsters,Contracted Recurring
+INV-10310,CNT-5022,PROP-1095,VEND-517,Waste Management,2025-10-31,1587.83,4,dumpsters,Contracted Recurring
+INV-10311,CNT-5022,PROP-1095,VEND-517,Waste Management,2025-11-30,1587.83,4,dumpsters,Contracted Recurring
+INV-10312,CNT-5022,PROP-1095,VEND-517,Waste Management,2025-12-31,1587.83,4,dumpsters,Contracted Recurring
+INV-10313,CNT-5022,PROP-1095,VEND-517,Waste Management,2026-01-31,1587.83,4,dumpsters,Contracted Recurring
+INV-10314,CNT-5022,PROP-1095,VEND-517,Waste Management,2026-02-28,1587.83,4,dumpsters,Contracted Recurring
+INV-10315,CNT-5022,PROP-1095,VEND-517,Waste Management,2026-03-31,1587.83,4,dumpsters,Contracted Recurring
+INV-10316,CNT-5022,PROP-1095,VEND-517,Waste Management,2026-04-30,1587.83,4,dumpsters,Contracted Recurring
+INV-10317,CNT-5022,PROP-1095,VEND-517,Waste Management,2026-05-31,1587.83,4,dumpsters,Contracted Recurring
+INV-10318,CNT-5022,PROP-1095,VEND-517,Waste Management,2026-06-30,1587.83,4,dumpsters,Contracted Recurring
+INV-10319,CNT-5022,PROP-1095,VEND-517,Waste Management,2026-07-31,1587.83,4,dumpsters,Contracted Recurring
+INV-10320,CNT-5022,PROP-1095,VEND-517,Waste Management,2026-08-02,102.44,4,dumpsters,Contracted Recurring
+INV-10321,CNT-5023,PROP-1038,VEND-501,Janitorial Services,2024-12-31,2411.37,397828,gross_sqft,Contracted Recurring
+INV-10322,CNT-5023,PROP-1038,VEND-501,Janitorial Services,2025-01-31,24917.5,397828,gross_sqft,Contracted Recurring
+INV-10323,CNT-5023,PROP-1038,VEND-501,Janitorial Services,2025-02-28,24917.5,397828,gross_sqft,Contracted Recurring
+INV-10324,CNT-5023,PROP-1038,VEND-501,Janitorial Services,2025-03-31,24917.5,397828,gross_sqft,Contracted Recurring
+INV-10325,CNT-5023,PROP-1038,VEND-501,Janitorial Services,2025-04-30,24917.5,397828,gross_sqft,Contracted Recurring
+INV-10326,CNT-5023,PROP-1038,VEND-501,Janitorial Services,2025-05-31,24917.5,397828,gross_sqft,Contracted Recurring
+INV-10327,CNT-5023,PROP-1038,VEND-501,Janitorial Services,2025-06-30,24917.5,397828,gross_sqft,Contracted Recurring
+INV-10328,CNT-5023,PROP-1038,VEND-501,Janitorial Services,2025-07-31,24917.5,397828,gross_sqft,Contracted Recurring
+INV-10329,CNT-5023,PROP-1038,VEND-501,Janitorial Services,2025-08-31,24917.5,397828,gross_sqft,Contracted Recurring
+INV-10330,CNT-5023,PROP-1038,VEND-501,Janitorial Services,2025-09-30,24917.5,397828,gross_sqft,Contracted Recurring
+INV-10331,CNT-5023,PROP-1038,VEND-501,Janitorial Services,2025-10-31,24917.5,397828,gross_sqft,Contracted Recurring
+INV-10332,CNT-5023,PROP-1038,VEND-501,Janitorial Services,2025-11-30,24917.5,397828,gross_sqft,Contracted Recurring
+INV-10333,CNT-5023,PROP-1038,VEND-501,Janitorial Services,2025-12-29,23309.92,397828,gross_sqft,Contracted Recurring
+INV-10334,CNT-5024,PROP-1031,VEND-501,Janitorial Services,2025-01-31,1083.7,85069,gross_sqft,Contracted Recurring
+INV-10335,CNT-5024,PROP-1031,VEND-501,Janitorial Services,2025-02-28,4799.25,85069,gross_sqft,Contracted Recurring
+INV-10336,CNT-5024,PROP-1031,VEND-501,Janitorial Services,2025-03-31,4799.25,85069,gross_sqft,Contracted Recurring
+INV-10337,CNT-5024,PROP-1031,VEND-501,Janitorial Services,2025-04-30,4799.25,85069,gross_sqft,Contracted Recurring
+INV-10338,CNT-5024,PROP-1031,VEND-501,Janitorial Services,2025-05-31,4799.25,85069,gross_sqft,Contracted Recurring
+INV-10339,CNT-5024,PROP-1031,VEND-501,Janitorial Services,2025-06-30,4799.25,85069,gross_sqft,Contracted Recurring
+INV-10340,CNT-5024,PROP-1031,VEND-501,Janitorial Services,2025-07-31,4799.25,85069,gross_sqft,Contracted Recurring
+INV-10341,CNT-5024,PROP-1031,VEND-501,Janitorial Services,2025-08-31,4799.25,85069,gross_sqft,Contracted Recurring
+INV-10342,CNT-5024,PROP-1031,VEND-501,Janitorial Services,2025-09-30,4799.25,85069,gross_sqft,Contracted Recurring
+INV-10343,CNT-5024,PROP-1031,VEND-501,Janitorial Services,2025-10-31,4799.25,85069,gross_sqft,Contracted Recurring
+INV-10344,CNT-5024,PROP-1031,VEND-501,Janitorial Services,2025-11-30,4799.25,85069,gross_sqft,Contracted Recurring
+INV-10345,CNT-5024,PROP-1031,VEND-501,Janitorial Services,2025-12-31,4799.25,85069,gross_sqft,Contracted Recurring
+INV-10346,CNT-5024,PROP-1031,VEND-501,Janitorial Services,2026-01-25,3870.36,85069,gross_sqft,Contracted Recurring
+INV-10347,CNT-5025,PROP-1095,VEND-507,HVAC Maintenance,2025-03-20,20443.5,213864,gross_sqft,Contracted Recurring
+INV-10348,CNT-5025,PROP-1095,VEND-507,HVAC Maintenance,2025-06-19,20443.5,213864,gross_sqft,Contracted Recurring
+INV-10349,CNT-5025,PROP-1095,VEND-507,HVAC Maintenance,2025-09-18,20443.5,213864,gross_sqft,Contracted Recurring
+INV-10350,CNT-5025,PROP-1095,VEND-507,HVAC Maintenance,2025-12-18,20443.5,213864,gross_sqft,Contracted Recurring
+INV-10351,CNT-5025,PROP-1095,VEND-507,HVAC Maintenance,2025-12-20,449.31,213864,gross_sqft,Contracted Recurring
+INV-10352,CNT-5026,PROP-1039,VEND-519,Elevator Maintenance,2025-04-12,7302.75,2,elevators,Contracted Recurring
+INV-10353,CNT-5026,PROP-1039,VEND-519,Elevator Maintenance,2025-07-12,7302.75,2,elevators,Contracted Recurring
+INV-10354,CNT-5026,PROP-1039,VEND-519,Elevator Maintenance,2025-10-11,7302.75,2,elevators,Contracted Recurring
+INV-10355,CNT-5026,PROP-1039,VEND-519,Elevator Maintenance,2026-01-10,7302.75,2,elevators,Contracted Recurring
+INV-10356,CNT-5026,PROP-1039,VEND-519,Elevator Maintenance,2026-04-11,7302.75,2,elevators,Contracted Recurring
+INV-10357,CNT-5026,PROP-1039,VEND-519,Elevator Maintenance,2026-07-11,7302.75,2,elevators,Contracted Recurring
+INV-10358,CNT-5026,PROP-1039,VEND-519,Elevator Maintenance,2026-08-02,1765.5,2,elevators,Contracted Recurring
+INV-10359,CNT-5027,PROP-1071,VEND-504,Snow Removal,2025-12-13,5879.0,73298,snow_service_sqft,Contracted Recurring
+INV-10360,CNT-5027,PROP-1071,VEND-504,Snow Removal,2026-03-14,5879.0,73298,snow_service_sqft,Contracted Recurring
+INV-10361,CNT-5027,PROP-1071,VEND-504,Snow Removal,2026-06-13,5879.0,73298,snow_service_sqft,Contracted Recurring
+INV-10362,CNT-5027,PROP-1071,VEND-504,Snow Removal,2026-08-02,3230.22,73298,snow_service_sqft,Contracted Recurring
+INV-10363,CNT-5028,PROP-1083,VEND-518,Elevator Maintenance,2024-12-31,1965.24,2,elevators,Contracted Recurring
+INV-10364,CNT-5028,PROP-1083,VEND-518,Elevator Maintenance,2025-01-31,3583.67,2,elevators,Contracted Recurring
+INV-10365,CNT-5028,PROP-1083,VEND-518,Elevator Maintenance,2025-02-28,3583.67,2,elevators,Contracted Recurring
+INV-10366,CNT-5028,PROP-1083,VEND-518,Elevator Maintenance,2025-03-31,3583.67,2,elevators,Contracted Recurring
+INV-10367,CNT-5028,PROP-1083,VEND-518,Elevator Maintenance,2025-04-30,3583.67,2,elevators,Contracted Recurring
+INV-10368,CNT-5028,PROP-1083,VEND-518,Elevator Maintenance,2025-05-31,3583.67,2,elevators,Contracted Recurring
+INV-10369,CNT-5028,PROP-1083,VEND-518,Elevator Maintenance,2025-06-30,3583.67,2,elevators,Contracted Recurring
+INV-10370,CNT-5028,PROP-1083,VEND-518,Elevator Maintenance,2025-07-31,3583.67,2,elevators,Contracted Recurring
+INV-10371,CNT-5028,PROP-1083,VEND-518,Elevator Maintenance,2025-08-31,3583.67,2,elevators,Contracted Recurring
+INV-10372,CNT-5028,PROP-1083,VEND-518,Elevator Maintenance,2025-09-30,3583.67,2,elevators,Contracted Recurring
+INV-10373,CNT-5028,PROP-1083,VEND-518,Elevator Maintenance,2025-10-31,3583.67,2,elevators,Contracted Recurring
+INV-10374,CNT-5028,PROP-1083,VEND-518,Elevator Maintenance,2025-11-30,3583.67,2,elevators,Contracted Recurring
+INV-10375,CNT-5028,PROP-1083,VEND-518,Elevator Maintenance,2025-12-31,3583.67,2,elevators,Contracted Recurring
+INV-10376,CNT-5028,PROP-1083,VEND-518,Elevator Maintenance,2026-01-31,3583.67,2,elevators,Contracted Recurring
+INV-10377,CNT-5028,PROP-1083,VEND-518,Elevator Maintenance,2026-02-28,3583.67,2,elevators,Contracted Recurring
+INV-10378,CNT-5028,PROP-1083,VEND-518,Elevator Maintenance,2026-03-31,3583.67,2,elevators,Contracted Recurring
+INV-10379,CNT-5028,PROP-1083,VEND-518,Elevator Maintenance,2026-04-30,3583.67,2,elevators,Contracted Recurring
+INV-10380,CNT-5028,PROP-1083,VEND-518,Elevator Maintenance,2026-05-31,3583.67,2,elevators,Contracted Recurring
+INV-10381,CNT-5028,PROP-1083,VEND-518,Elevator Maintenance,2026-06-30,3583.67,2,elevators,Contracted Recurring
+INV-10382,CNT-5028,PROP-1083,VEND-518,Elevator Maintenance,2026-07-31,3583.67,2,elevators,Contracted Recurring
+INV-10383,CNT-5028,PROP-1083,VEND-518,Elevator Maintenance,2026-08-02,231.2,2,elevators,Contracted Recurring
+INV-10384,CNT-5029,PROP-1051,VEND-516,Snow Removal,2025-01-31,370.23,17290,snow_service_sqft,Contracted Recurring
+INV-10385,CNT-5029,PROP-1051,VEND-516,Snow Removal,2025-02-28,459.08,17290,snow_service_sqft,Contracted Recurring
+INV-10386,CNT-5029,PROP-1051,VEND-516,Snow Removal,2025-03-31,459.08,17290,snow_service_sqft,Contracted Recurring
+INV-10387,CNT-5029,PROP-1051,VEND-516,Snow Removal,2025-04-30,459.08,17290,snow_service_sqft,Contracted Recurring
+INV-10388,CNT-5029,PROP-1051,VEND-516,Snow Removal,2025-05-31,459.08,17290,snow_service_sqft,Contracted Recurring
+INV-10389,CNT-5029,PROP-1051,VEND-516,Snow Removal,2025-06-30,459.08,17290,snow_service_sqft,Contracted Recurring
+INV-10390,CNT-5029,PROP-1051,VEND-516,Snow Removal,2025-07-31,459.08,17290,snow_service_sqft,Contracted Recurring
+INV-10391,CNT-5029,PROP-1051,VEND-516,Snow Removal,2025-08-31,459.08,17290,snow_service_sqft,Contracted Recurring
+INV-10392,CNT-5029,PROP-1051,VEND-516,Snow Removal,2025-09-30,459.08,17290,snow_service_sqft,Contracted Recurring
+INV-10393,CNT-5029,PROP-1051,VEND-516,Snow Removal,2025-10-31,459.08,17290,snow_service_sqft,Contracted Recurring
+INV-10394,CNT-5029,PROP-1051,VEND-516,Snow Removal,2025-11-30,459.08,17290,snow_service_sqft,Contracted Recurring
+INV-10395,CNT-5029,PROP-1051,VEND-516,Snow Removal,2025-12-31,459.08,17290,snow_service_sqft,Contracted Recurring
+INV-10396,CNT-5029,PROP-1051,VEND-516,Snow Removal,2026-01-07,103.66,17290,snow_service_sqft,Contracted Recurring
+INV-10397,CNT-5030,PROP-1058,VEND-509,Landscaping,2025-04-10,780.75,18374,landscaped_sqft,Contracted Recurring
+INV-10398,CNT-5030,PROP-1058,VEND-509,Landscaping,2025-07-10,780.75,18374,landscaped_sqft,Contracted Recurring
+INV-10399,CNT-5030,PROP-1058,VEND-509,Landscaping,2025-10-09,780.75,18374,landscaped_sqft,Contracted Recurring
+INV-10400,CNT-5030,PROP-1058,VEND-509,Landscaping,2026-01-08,780.75,18374,landscaped_sqft,Contracted Recurring
+INV-10401,CNT-5030,PROP-1058,VEND-509,Landscaping,2026-04-09,780.75,18374,landscaped_sqft,Contracted Recurring
+INV-10402,CNT-5030,PROP-1058,VEND-509,Landscaping,2026-07-09,780.75,18374,landscaped_sqft,Contracted Recurring
+INV-10403,CNT-5030,PROP-1058,VEND-509,Landscaping,2026-08-02,205.91,18374,landscaped_sqft,Contracted Recurring
+INV-10404,CNT-5031,PROP-1012,VEND-518,Janitorial Services,2025-03-12,28960.25,163960,gross_sqft,Contracted Recurring
+INV-10405,CNT-5031,PROP-1012,VEND-518,Janitorial Services,2025-06-11,28960.25,163960,gross_sqft,Contracted Recurring
+INV-10406,CNT-5031,PROP-1012,VEND-518,Janitorial Services,2025-09-10,28960.25,163960,gross_sqft,Contracted Recurring
+INV-10407,CNT-5031,PROP-1012,VEND-518,Janitorial Services,2025-12-10,28960.25,163960,gross_sqft,Contracted Recurring
+INV-10408,CNT-5031,PROP-1012,VEND-518,Janitorial Services,2025-12-12,636.49,163960,gross_sqft,Contracted Recurring
+INV-10409,CNT-5032,PROP-1080,VEND-504,Landscaping,2024-12-31,66.23,46951,landscaped_sqft,Contracted Recurring
+INV-10410,CNT-5032,PROP-1080,VEND-504,Landscaping,2025-01-31,684.42,46951,landscaped_sqft,Contracted Recurring
+INV-10411,CNT-5032,PROP-1080,VEND-504,Landscaping,2025-02-28,684.42,46951,landscaped_sqft,Contracted Recurring
+INV-10412,CNT-5032,PROP-1080,VEND-504,Landscaping,2025-03-31,684.42,46951,landscaped_sqft,Contracted Recurring
+INV-10413,CNT-5032,PROP-1080,VEND-504,Landscaping,2025-04-30,684.42,46951,landscaped_sqft,Contracted Recurring
+INV-10414,CNT-5032,PROP-1080,VEND-504,Landscaping,2025-05-31,684.42,46951,landscaped_sqft,Contracted Recurring
+INV-10415,CNT-5032,PROP-1080,VEND-504,Landscaping,2025-06-30,684.42,46951,landscaped_sqft,Contracted Recurring
+INV-10416,CNT-5032,PROP-1080,VEND-504,Landscaping,2025-07-31,684.42,46951,landscaped_sqft,Contracted Recurring
+INV-10417,CNT-5032,PROP-1080,VEND-504,Landscaping,2025-08-31,684.42,46951,landscaped_sqft,Contracted Recurring
+INV-10418,CNT-5032,PROP-1080,VEND-504,Landscaping,2025-09-30,684.42,46951,landscaped_sqft,Contracted Recurring
+INV-10419,CNT-5032,PROP-1080,VEND-504,Landscaping,2025-10-31,684.42,46951,landscaped_sqft,Contracted Recurring
+INV-10420,CNT-5032,PROP-1080,VEND-504,Landscaping,2025-11-30,684.42,46951,landscaped_sqft,Contracted Recurring
+INV-10421,CNT-5032,PROP-1080,VEND-504,Landscaping,2025-12-29,640.26,46951,landscaped_sqft,Contracted Recurring
+INV-10422,CNT-5033,PROP-1086,VEND-514,Snow Removal,2025-01-31,926.83,33346,snow_service_sqft,Contracted Recurring
+INV-10423,CNT-5033,PROP-1086,VEND-514,Snow Removal,2025-02-28,990.75,33346,snow_service_sqft,Contracted Recurring
+INV-10424,CNT-5033,PROP-1086,VEND-514,Snow Removal,2025-03-31,990.75,33346,snow_service_sqft,Contracted Recurring
+INV-10425,CNT-5033,PROP-1086,VEND-514,Snow Removal,2025-04-30,990.75,33346,snow_service_sqft,Contracted Recurring
+INV-10426,CNT-5033,PROP-1086,VEND-514,Snow Removal,2025-05-31,990.75,33346,snow_service_sqft,Contracted Recurring
+INV-10427,CNT-5033,PROP-1086,VEND-514,Snow Removal,2025-06-30,990.75,33346,snow_service_sqft,Contracted Recurring
+INV-10428,CNT-5033,PROP-1086,VEND-514,Snow Removal,2025-07-31,990.75,33346,snow_service_sqft,Contracted Recurring
+INV-10429,CNT-5033,PROP-1086,VEND-514,Snow Removal,2025-08-31,990.75,33346,snow_service_sqft,Contracted Recurring
+INV-10430,CNT-5033,PROP-1086,VEND-514,Snow Removal,2025-09-30,990.75,33346,snow_service_sqft,Contracted Recurring
+INV-10431,CNT-5033,PROP-1086,VEND-514,Snow Removal,2025-10-31,990.75,33346,snow_service_sqft,Contracted Recurring
+INV-10432,CNT-5033,PROP-1086,VEND-514,Snow Removal,2025-11-30,990.75,33346,snow_service_sqft,Contracted Recurring
+INV-10433,CNT-5033,PROP-1086,VEND-514,Snow Removal,2025-12-31,990.75,33346,snow_service_sqft,Contracted Recurring
+INV-10434,CNT-5033,PROP-1086,VEND-514,Snow Removal,2026-01-03,95.88,33346,snow_service_sqft,Contracted Recurring
+INV-10435,CNT-5034,PROP-1095,VEND-501,Janitorial Services,2025-02-28,12758.63,213864,gross_sqft,Contracted Recurring
+INV-10436,CNT-5034,PROP-1095,VEND-501,Janitorial Services,2025-03-31,14289.67,213864,gross_sqft,Contracted Recurring
+INV-10437,CNT-5034,PROP-1095,VEND-501,Janitorial Services,2025-04-30,14289.67,213864,gross_sqft,Contracted Recurring
+INV-10438,CNT-5034,PROP-1095,VEND-501,Janitorial Services,2025-05-31,14289.67,213864,gross_sqft,Contracted Recurring
+INV-10439,CNT-5034,PROP-1095,VEND-501,Janitorial Services,2025-06-30,14289.67,213864,gross_sqft,Contracted Recurring
+INV-10440,CNT-5034,PROP-1095,VEND-501,Janitorial Services,2025-07-31,14289.67,213864,gross_sqft,Contracted Recurring
+INV-10441,CNT-5034,PROP-1095,VEND-501,Janitorial Services,2025-08-31,14289.67,213864,gross_sqft,Contracted Recurring
+INV-10442,CNT-5034,PROP-1095,VEND-501,Janitorial Services,2025-09-30,14289.67,213864,gross_sqft,Contracted Recurring
+INV-10443,CNT-5034,PROP-1095,VEND-501,Janitorial Services,2025-10-31,14289.67,213864,gross_sqft,Contracted Recurring
+INV-10444,CNT-5034,PROP-1095,VEND-501,Janitorial Services,2025-11-30,14289.67,213864,gross_sqft,Contracted Recurring
+INV-10445,CNT-5034,PROP-1095,VEND-501,Janitorial Services,2025-12-31,14289.67,213864,gross_sqft,Contracted Recurring
+INV-10446,CNT-5034,PROP-1095,VEND-501,Janitorial Services,2026-01-31,14289.67,213864,gross_sqft,Contracted Recurring
+INV-10447,CNT-5034,PROP-1095,VEND-501,Janitorial Services,2026-02-04,2041.38,213864,gross_sqft,Contracted Recurring
+INV-10448,CNT-5035,PROP-1021,VEND-505,Elevator Maintenance,2024-12-31,653.31,2,elevators,Contracted Recurring
+INV-10449,CNT-5035,PROP-1021,VEND-505,Elevator Maintenance,2025-01-31,2531.58,2,elevators,Contracted Recurring
+INV-10450,CNT-5035,PROP-1021,VEND-505,Elevator Maintenance,2025-02-28,2531.58,2,elevators,Contracted Recurring
+INV-10451,CNT-5035,PROP-1021,VEND-505,Elevator Maintenance,2025-03-31,2531.58,2,elevators,Contracted Recurring
+INV-10452,CNT-5035,PROP-1021,VEND-505,Elevator Maintenance,2025-04-30,2531.58,2,elevators,Contracted Recurring
+INV-10453,CNT-5035,PROP-1021,VEND-505,Elevator Maintenance,2025-05-31,2531.58,2,elevators,Contracted Recurring
+INV-10454,CNT-5035,PROP-1021,VEND-505,Elevator Maintenance,2025-06-30,2531.58,2,elevators,Contracted Recurring
+INV-10455,CNT-5035,PROP-1021,VEND-505,Elevator Maintenance,2025-07-31,2531.58,2,elevators,Contracted Recurring
+INV-10456,CNT-5035,PROP-1021,VEND-505,Elevator Maintenance,2025-08-31,2531.58,2,elevators,Contracted Recurring
+INV-10457,CNT-5035,PROP-1021,VEND-505,Elevator Maintenance,2025-09-30,2531.58,2,elevators,Contracted Recurring
+INV-10458,CNT-5035,PROP-1021,VEND-505,Elevator Maintenance,2025-10-31,2531.58,2,elevators,Contracted Recurring
+INV-10459,CNT-5035,PROP-1021,VEND-505,Elevator Maintenance,2025-11-30,2531.58,2,elevators,Contracted Recurring
+INV-10460,CNT-5035,PROP-1021,VEND-505,Elevator Maintenance,2025-12-31,2531.58,2,elevators,Contracted Recurring
+INV-10461,CNT-5035,PROP-1021,VEND-505,Elevator Maintenance,2026-01-31,2531.58,2,elevators,Contracted Recurring
+INV-10462,CNT-5035,PROP-1021,VEND-505,Elevator Maintenance,2026-02-28,2531.58,2,elevators,Contracted Recurring
+INV-10463,CNT-5035,PROP-1021,VEND-505,Elevator Maintenance,2026-03-31,2531.58,2,elevators,Contracted Recurring
+INV-10464,CNT-5035,PROP-1021,VEND-505,Elevator Maintenance,2026-04-30,2531.58,2,elevators,Contracted Recurring
+INV-10465,CNT-5035,PROP-1021,VEND-505,Elevator Maintenance,2026-05-31,2531.58,2,elevators,Contracted Recurring
+INV-10466,CNT-5035,PROP-1021,VEND-505,Elevator Maintenance,2026-06-30,2531.58,2,elevators,Contracted Recurring
+INV-10467,CNT-5035,PROP-1021,VEND-505,Elevator Maintenance,2026-07-31,2531.58,2,elevators,Contracted Recurring
+INV-10468,CNT-5035,PROP-1021,VEND-505,Elevator Maintenance,2026-08-02,163.33,2,elevators,Contracted Recurring
+INV-10469,CNT-5036,PROP-1095,VEND-518,Janitorial Services,2026-05-16,36243.25,213864,gross_sqft,Contracted Recurring
+INV-10470,CNT-5036,PROP-1095,VEND-518,Janitorial Services,2026-08-02,31065.64,213864,gross_sqft,Contracted Recurring
+INV-10471,CNT-5037,PROP-1007,VEND-502,HVAC Maintenance,2025-01-31,2058.51,154905,gross_sqft,Contracted Recurring
+INV-10472,CNT-5037,PROP-1007,VEND-502,HVAC Maintenance,2025-02-28,5801.25,154905,gross_sqft,Contracted Recurring
+INV-10473,CNT-5037,PROP-1007,VEND-502,HVAC Maintenance,2025-03-31,5801.25,154905,gross_sqft,Contracted Recurring
+INV-10474,CNT-5037,PROP-1007,VEND-502,HVAC Maintenance,2025-04-30,5801.25,154905,gross_sqft,Contracted Recurring
+INV-10475,CNT-5037,PROP-1007,VEND-502,HVAC Maintenance,2025-05-31,5801.25,154905,gross_sqft,Contracted Recurring
+INV-10476,CNT-5037,PROP-1007,VEND-502,HVAC Maintenance,2025-06-30,5801.25,154905,gross_sqft,Contracted Recurring
+INV-10477,CNT-5037,PROP-1007,VEND-502,HVAC Maintenance,2025-07-31,5801.25,154905,gross_sqft,Contracted Recurring
+INV-10478,CNT-5037,PROP-1007,VEND-502,HVAC Maintenance,2025-08-31,5801.25,154905,gross_sqft,Contracted Recurring
+INV-10479,CNT-5037,PROP-1007,VEND-502,HVAC Maintenance,2025-09-30,5801.25,154905,gross_sqft,Contracted Recurring
+INV-10480,CNT-5037,PROP-1007,VEND-502,HVAC Maintenance,2025-10-31,5801.25,154905,gross_sqft,Contracted Recurring
+INV-10481,CNT-5037,PROP-1007,VEND-502,HVAC Maintenance,2025-11-30,5801.25,154905,gross_sqft,Contracted Recurring
+INV-10482,CNT-5037,PROP-1007,VEND-502,HVAC Maintenance,2025-12-31,5801.25,154905,gross_sqft,Contracted Recurring
+INV-10483,CNT-5037,PROP-1007,VEND-502,HVAC Maintenance,2026-01-31,5801.25,154905,gross_sqft,Contracted Recurring
+INV-10484,CNT-5037,PROP-1007,VEND-502,HVAC Maintenance,2026-02-28,5801.25,154905,gross_sqft,Contracted Recurring
+INV-10485,CNT-5037,PROP-1007,VEND-502,HVAC Maintenance,2026-03-31,5801.25,154905,gross_sqft,Contracted Recurring
+INV-10486,CNT-5037,PROP-1007,VEND-502,HVAC Maintenance,2026-04-30,5801.25,154905,gross_sqft,Contracted Recurring
+INV-10487,CNT-5037,PROP-1007,VEND-502,HVAC Maintenance,2026-05-31,5801.25,154905,gross_sqft,Contracted Recurring
+INV-10488,CNT-5037,PROP-1007,VEND-502,HVAC Maintenance,2026-06-30,5801.25,154905,gross_sqft,Contracted Recurring
+INV-10489,CNT-5037,PROP-1007,VEND-502,HVAC Maintenance,2026-07-31,5801.25,154905,gross_sqft,Contracted Recurring
+INV-10490,CNT-5037,PROP-1007,VEND-502,HVAC Maintenance,2026-08-02,374.27,154905,gross_sqft,Contracted Recurring
+INV-10491,CNT-5038,PROP-1030,VEND-501,HVAC Maintenance,2025-01-31,5278.6,388536,gross_sqft,Contracted Recurring
+INV-10492,CNT-5038,PROP-1030,VEND-501,HVAC Maintenance,2025-02-28,11688.33,388536,gross_sqft,Contracted Recurring
+INV-10493,CNT-5038,PROP-1030,VEND-501,HVAC Maintenance,2025-03-31,11688.33,388536,gross_sqft,Contracted Recurring
+INV-10494,CNT-5038,PROP-1030,VEND-501,HVAC Maintenance,2025-04-30,11688.33,388536,gross_sqft,Contracted Recurring
+INV-10495,CNT-5038,PROP-1030,VEND-501,HVAC Maintenance,2025-05-31,11688.33,388536,gross_sqft,Contracted Recurring
+INV-10496,CNT-5038,PROP-1030,VEND-501,HVAC Maintenance,2025-06-30,11688.33,388536,gross_sqft,Contracted Recurring
+INV-10497,CNT-5038,PROP-1030,VEND-501,HVAC Maintenance,2025-07-31,11688.33,388536,gross_sqft,Contracted Recurring
+INV-10498,CNT-5038,PROP-1030,VEND-501,HVAC Maintenance,2025-08-31,11688.33,388536,gross_sqft,Contracted Recurring
+INV-10499,CNT-5038,PROP-1030,VEND-501,HVAC Maintenance,2025-09-30,11688.33,388536,gross_sqft,Contracted Recurring
+INV-10500,CNT-5038,PROP-1030,VEND-501,HVAC Maintenance,2025-10-31,11688.33,388536,gross_sqft,Contracted Recurring
+INV-10501,CNT-5038,PROP-1030,VEND-501,HVAC Maintenance,2025-11-30,11688.33,388536,gross_sqft,Contracted Recurring
+INV-10502,CNT-5038,PROP-1030,VEND-501,HVAC Maintenance,2025-12-31,11688.33,388536,gross_sqft,Contracted Recurring
+INV-10503,CNT-5038,PROP-1030,VEND-501,HVAC Maintenance,2026-01-31,11688.33,388536,gross_sqft,Contracted Recurring
+INV-10504,CNT-5038,PROP-1030,VEND-501,HVAC Maintenance,2026-02-28,11688.33,388536,gross_sqft,Contracted Recurring
+INV-10505,CNT-5038,PROP-1030,VEND-501,HVAC Maintenance,2026-03-31,11688.33,388536,gross_sqft,Contracted Recurring
+INV-10506,CNT-5038,PROP-1030,VEND-501,HVAC Maintenance,2026-04-30,11688.33,388536,gross_sqft,Contracted Recurring
+INV-10507,CNT-5038,PROP-1030,VEND-501,HVAC Maintenance,2026-05-31,11688.33,388536,gross_sqft,Contracted Recurring
+INV-10508,CNT-5038,PROP-1030,VEND-501,HVAC Maintenance,2026-06-30,11688.33,388536,gross_sqft,Contracted Recurring
+INV-10509,CNT-5038,PROP-1030,VEND-501,HVAC Maintenance,2026-07-31,11688.33,388536,gross_sqft,Contracted Recurring
+INV-10510,CNT-5038,PROP-1030,VEND-501,HVAC Maintenance,2026-08-02,754.09,388536,gross_sqft,Contracted Recurring
+INV-10511,CNT-5039,PROP-1089,VEND-518,Elevator Maintenance,2025-06-13,4527.0,1,elevators,Contracted Recurring
+INV-10512,CNT-5039,PROP-1089,VEND-518,Elevator Maintenance,2025-09-12,4527.0,1,elevators,Contracted Recurring
+INV-10513,CNT-5039,PROP-1089,VEND-518,Elevator Maintenance,2025-12-12,4527.0,1,elevators,Contracted Recurring
+INV-10514,CNT-5039,PROP-1089,VEND-518,Elevator Maintenance,2026-03-13,4527.0,1,elevators,Contracted Recurring
+INV-10515,CNT-5039,PROP-1089,VEND-518,Elevator Maintenance,2026-06-12,4527.0,1,elevators,Contracted Recurring
+INV-10516,CNT-5039,PROP-1089,VEND-518,Elevator Maintenance,2026-08-02,2537.11,1,elevators,Contracted Recurring
+INV-10517,CNT-5040,PROP-1022,VEND-514,Snow Removal,2025-02-28,567.71,41020,snow_service_sqft,Contracted Recurring
+INV-10518,CNT-5040,PROP-1022,VEND-514,Snow Removal,2025-03-31,1324.67,41020,snow_service_sqft,Contracted Recurring
+INV-10519,CNT-5040,PROP-1022,VEND-514,Snow Removal,2025-04-30,1324.67,41020,snow_service_sqft,Contracted Recurring
+INV-10520,CNT-5040,PROP-1022,VEND-514,Snow Removal,2025-05-31,1324.67,41020,snow_service_sqft,Contracted Recurring
+INV-10521,CNT-5040,PROP-1022,VEND-514,Snow Removal,2025-06-30,1324.67,41020,snow_service_sqft,Contracted Recurring
+INV-10522,CNT-5040,PROP-1022,VEND-514,Snow Removal,2025-07-31,1324.67,41020,snow_service_sqft,Contracted Recurring
+INV-10523,CNT-5040,PROP-1022,VEND-514,Snow Removal,2025-08-31,1324.67,41020,snow_service_sqft,Contracted Recurring
+INV-10524,CNT-5040,PROP-1022,VEND-514,Snow Removal,2025-09-30,1324.67,41020,snow_service_sqft,Contracted Recurring
+INV-10525,CNT-5040,PROP-1022,VEND-514,Snow Removal,2025-10-31,1324.67,41020,snow_service_sqft,Contracted Recurring
+INV-10526,CNT-5040,PROP-1022,VEND-514,Snow Removal,2025-11-30,1324.67,41020,snow_service_sqft,Contracted Recurring
+INV-10527,CNT-5040,PROP-1022,VEND-514,Snow Removal,2025-12-31,1324.67,41020,snow_service_sqft,Contracted Recurring
+INV-10528,CNT-5040,PROP-1022,VEND-514,Snow Removal,2026-01-31,1324.67,41020,snow_service_sqft,Contracted Recurring
+INV-10529,CNT-5040,PROP-1022,VEND-514,Snow Removal,2026-02-17,804.26,41020,snow_service_sqft,Contracted Recurring
+INV-10530,CNT-5041,PROP-1046,VEND-504,Snow Removal,2025-02-28,418.54,30656,snow_service_sqft,Contracted Recurring
+INV-10531,CNT-5041,PROP-1046,VEND-504,Snow Removal,2025-03-31,837.08,30656,snow_service_sqft,Contracted Recurring
+INV-10532,CNT-5041,PROP-1046,VEND-504,Snow Removal,2025-04-30,837.08,30656,snow_service_sqft,Contracted Recurring
+INV-10533,CNT-5041,PROP-1046,VEND-504,Snow Removal,2025-05-31,837.08,30656,snow_service_sqft,Contracted Recurring
+INV-10534,CNT-5041,PROP-1046,VEND-504,Snow Removal,2025-06-30,837.08,30656,snow_service_sqft,Contracted Recurring
+INV-10535,CNT-5041,PROP-1046,VEND-504,Snow Removal,2025-07-31,837.08,30656,snow_service_sqft,Contracted Recurring
+INV-10536,CNT-5041,PROP-1046,VEND-504,Snow Removal,2025-08-31,837.08,30656,snow_service_sqft,Contracted Recurring
+INV-10537,CNT-5041,PROP-1046,VEND-504,Snow Removal,2025-09-30,837.08,30656,snow_service_sqft,Contracted Recurring
+INV-10538,CNT-5041,PROP-1046,VEND-504,Snow Removal,2025-10-31,837.08,30656,snow_service_sqft,Contracted Recurring
+INV-10539,CNT-5041,PROP-1046,VEND-504,Snow Removal,2025-11-30,837.08,30656,snow_service_sqft,Contracted Recurring
+INV-10540,CNT-5041,PROP-1046,VEND-504,Snow Removal,2025-12-31,837.08,30656,snow_service_sqft,Contracted Recurring
+INV-10541,CNT-5041,PROP-1046,VEND-504,Snow Removal,2026-01-31,837.08,30656,snow_service_sqft,Contracted Recurring
+INV-10542,CNT-5041,PROP-1046,VEND-504,Snow Removal,2026-02-15,448.44,30656,snow_service_sqft,Contracted Recurring
+INV-10543,CNT-5042,PROP-1088,VEND-505,Elevator Maintenance,2025-04-18,31759.25,8,elevators,Contracted Recurring
+INV-10544,CNT-5042,PROP-1088,VEND-505,Elevator Maintenance,2025-07-18,31759.25,8,elevators,Contracted Recurring
+INV-10545,CNT-5042,PROP-1088,VEND-505,Elevator Maintenance,2025-10-17,31759.25,8,elevators,Contracted Recurring
+INV-10546,CNT-5042,PROP-1088,VEND-505,Elevator Maintenance,2026-01-16,31759.25,8,elevators,Contracted Recurring
+INV-10547,CNT-5042,PROP-1088,VEND-505,Elevator Maintenance,2026-04-17,31759.25,8,elevators,Contracted Recurring
+INV-10548,CNT-5042,PROP-1088,VEND-505,Elevator Maintenance,2026-07-17,31759.25,8,elevators,Contracted Recurring
+INV-10549,CNT-5042,PROP-1088,VEND-505,Elevator Maintenance,2026-08-02,5584.04,8,elevators,Contracted Recurring
+INV-10550,CNT-5043,PROP-1067,VEND-514,Snow Removal,2025-06-12,1596.5,22362,snow_service_sqft,Contracted Recurring
+INV-10551,CNT-5043,PROP-1067,VEND-514,Snow Removal,2025-09-11,1596.5,22362,snow_service_sqft,Contracted Recurring
+INV-10552,CNT-5043,PROP-1067,VEND-514,Snow Removal,2025-12-11,1596.5,22362,snow_service_sqft,Contracted Recurring
+INV-10553,CNT-5043,PROP-1067,VEND-514,Snow Removal,2026-03-12,1596.5,22362,snow_service_sqft,Contracted Recurring
+INV-10554,CNT-5043,PROP-1067,VEND-514,Snow Removal,2026-03-14,35.09,22362,snow_service_sqft,Contracted Recurring
+INV-10555,CNT-5044,PROP-1053,VEND-518,Janitorial Services,2025-01-31,4803.33,187051,gross_sqft,Contracted Recurring
+INV-10556,CNT-5044,PROP-1053,VEND-518,Janitorial Services,2025-02-28,11454.08,187051,gross_sqft,Contracted Recurring
+INV-10557,CNT-5044,PROP-1053,VEND-518,Janitorial Services,2025-03-31,11454.08,187051,gross_sqft,Contracted Recurring
+INV-10558,CNT-5044,PROP-1053,VEND-518,Janitorial Services,2025-04-30,11454.08,187051,gross_sqft,Contracted Recurring
+INV-10559,CNT-5044,PROP-1053,VEND-518,Janitorial Services,2025-05-31,11454.08,187051,gross_sqft,Contracted Recurring
+INV-10560,CNT-5044,PROP-1053,VEND-518,Janitorial Services,2025-06-30,11454.08,187051,gross_sqft,Contracted Recurring
+INV-10561,CNT-5044,PROP-1053,VEND-518,Janitorial Services,2025-07-31,11454.08,187051,gross_sqft,Contracted Recurring
+INV-10562,CNT-5044,PROP-1053,VEND-518,Janitorial Services,2025-08-31,11454.08,187051,gross_sqft,Contracted Recurring
+INV-10563,CNT-5044,PROP-1053,VEND-518,Janitorial Services,2025-09-30,11454.08,187051,gross_sqft,Contracted Recurring
+INV-10564,CNT-5044,PROP-1053,VEND-518,Janitorial Services,2025-10-31,11454.08,187051,gross_sqft,Contracted Recurring
+INV-10565,CNT-5044,PROP-1053,VEND-518,Janitorial Services,2025-11-30,11454.08,187051,gross_sqft,Contracted Recurring
+INV-10566,CNT-5044,PROP-1053,VEND-518,Janitorial Services,2025-12-31,11454.08,187051,gross_sqft,Contracted Recurring
+INV-10567,CNT-5044,PROP-1053,VEND-518,Janitorial Services,2026-01-31,11454.08,187051,gross_sqft,Contracted Recurring
+INV-10568,CNT-5044,PROP-1053,VEND-518,Janitorial Services,2026-02-28,11454.08,187051,gross_sqft,Contracted Recurring
+INV-10569,CNT-5044,PROP-1053,VEND-518,Janitorial Services,2026-03-31,11454.08,187051,gross_sqft,Contracted Recurring
+INV-10570,CNT-5044,PROP-1053,VEND-518,Janitorial Services,2026-04-30,11454.08,187051,gross_sqft,Contracted Recurring
+INV-10571,CNT-5044,PROP-1053,VEND-518,Janitorial Services,2026-05-31,11454.08,187051,gross_sqft,Contracted Recurring
+INV-10572,CNT-5044,PROP-1053,VEND-518,Janitorial Services,2026-06-30,11454.08,187051,gross_sqft,Contracted Recurring
+INV-10573,CNT-5044,PROP-1053,VEND-518,Janitorial Services,2026-07-31,11454.08,187051,gross_sqft,Contracted Recurring
+INV-10574,CNT-5044,PROP-1053,VEND-518,Janitorial Services,2026-08-02,738.97,187051,gross_sqft,Contracted Recurring
+INV-10575,CNT-5045,PROP-1013,VEND-518,Elevator Maintenance,2025-05-25,27942.25,6,elevators,Contracted Recurring
+INV-10576,CNT-5045,PROP-1013,VEND-518,Elevator Maintenance,2025-08-24,27942.25,6,elevators,Contracted Recurring
+INV-10577,CNT-5045,PROP-1013,VEND-518,Elevator Maintenance,2025-11-23,27942.25,6,elevators,Contracted Recurring
+INV-10578,CNT-5045,PROP-1013,VEND-518,Elevator Maintenance,2026-02-22,27942.25,6,elevators,Contracted Recurring
+INV-10579,CNT-5045,PROP-1013,VEND-518,Elevator Maintenance,2026-05-24,27942.25,6,elevators,Contracted Recurring
+INV-10580,CNT-5045,PROP-1013,VEND-518,Elevator Maintenance,2026-08-02,21494.04,6,elevators,Contracted Recurring
+INV-10581,CNT-5046,PROP-1021,VEND-509,Landscaping,2025-02-28,93.88,34130,landscaped_sqft,Contracted Recurring
+INV-10582,CNT-5046,PROP-1021,VEND-509,Landscaping,2025-03-31,438.08,34130,landscaped_sqft,Contracted Recurring
+INV-10583,CNT-5046,PROP-1021,VEND-509,Landscaping,2025-04-30,438.08,34130,landscaped_sqft,Contracted Recurring
+INV-10584,CNT-5046,PROP-1021,VEND-509,Landscaping,2025-05-31,438.08,34130,landscaped_sqft,Contracted Recurring
+INV-10585,CNT-5046,PROP-1021,VEND-509,Landscaping,2025-06-30,438.08,34130,landscaped_sqft,Contracted Recurring
+INV-10586,CNT-5046,PROP-1021,VEND-509,Landscaping,2025-07-31,438.08,34130,landscaped_sqft,Contracted Recurring
+INV-10587,CNT-5046,PROP-1021,VEND-509,Landscaping,2025-08-31,438.08,34130,landscaped_sqft,Contracted Recurring
+INV-10588,CNT-5046,PROP-1021,VEND-509,Landscaping,2025-09-30,438.08,34130,landscaped_sqft,Contracted Recurring
+INV-10589,CNT-5046,PROP-1021,VEND-509,Landscaping,2025-10-31,438.08,34130,landscaped_sqft,Contracted Recurring
+INV-10590,CNT-5046,PROP-1021,VEND-509,Landscaping,2025-11-30,438.08,34130,landscaped_sqft,Contracted Recurring
+INV-10591,CNT-5046,PROP-1021,VEND-509,Landscaping,2025-12-31,438.08,34130,landscaped_sqft,Contracted Recurring
+INV-10592,CNT-5046,PROP-1021,VEND-509,Landscaping,2026-01-31,438.08,34130,landscaped_sqft,Contracted Recurring
+INV-10593,CNT-5046,PROP-1021,VEND-509,Landscaping,2026-02-23,359.85,34130,landscaped_sqft,Contracted Recurring
+INV-10594,CNT-5047,PROP-1009,VEND-519,Elevator Maintenance,2025-05-21,12178.75,3,elevators,Contracted Recurring
+INV-10595,CNT-5047,PROP-1009,VEND-519,Elevator Maintenance,2025-08-20,12178.75,3,elevators,Contracted Recurring
+INV-10596,CNT-5047,PROP-1009,VEND-519,Elevator Maintenance,2025-11-19,12178.75,3,elevators,Contracted Recurring
+INV-10597,CNT-5047,PROP-1009,VEND-519,Elevator Maintenance,2026-02-18,12178.75,3,elevators,Contracted Recurring
+INV-10598,CNT-5047,PROP-1009,VEND-519,Elevator Maintenance,2026-05-20,12178.75,3,elevators,Contracted Recurring
+INV-10599,CNT-5047,PROP-1009,VEND-519,Elevator Maintenance,2026-08-02,9903.6,3,elevators,Contracted Recurring
+INV-10600,CNT-5048,PROP-1030,VEND-506,Waste Management,2025-04-26,12150.5,8,dumpsters,Contracted Recurring
+INV-10601,CNT-5048,PROP-1030,VEND-506,Waste Management,2025-07-26,12150.5,8,dumpsters,Contracted Recurring
+INV-10602,CNT-5048,PROP-1030,VEND-506,Waste Management,2025-10-25,12150.5,8,dumpsters,Contracted Recurring
+INV-10603,CNT-5048,PROP-1030,VEND-506,Waste Management,2026-01-24,12150.5,8,dumpsters,Contracted Recurring
+INV-10604,CNT-5048,PROP-1030,VEND-506,Waste Management,2026-01-26,267.04,8,dumpsters,Contracted Recurring
+INV-10605,CNT-5049,PROP-1095,VEND-509,Landscaping,2025-03-31,133.87,13348,landscaped_sqft,Contracted Recurring
+INV-10606,CNT-5049,PROP-1095,VEND-509,Landscaping,2025-04-30,166.0,13348,landscaped_sqft,Contracted Recurring
+INV-10607,CNT-5049,PROP-1095,VEND-509,Landscaping,2025-05-31,166.0,13348,landscaped_sqft,Contracted Recurring
+INV-10608,CNT-5049,PROP-1095,VEND-509,Landscaping,2025-06-30,166.0,13348,landscaped_sqft,Contracted Recurring
+INV-10609,CNT-5049,PROP-1095,VEND-509,Landscaping,2025-07-31,166.0,13348,landscaped_sqft,Contracted Recurring
+INV-10610,CNT-5049,PROP-1095,VEND-509,Landscaping,2025-08-31,166.0,13348,landscaped_sqft,Contracted Recurring
+INV-10611,CNT-5049,PROP-1095,VEND-509,Landscaping,2025-09-30,166.0,13348,landscaped_sqft,Contracted Recurring
+INV-10612,CNT-5049,PROP-1095,VEND-509,Landscaping,2025-10-31,166.0,13348,landscaped_sqft,Contracted Recurring
+INV-10613,CNT-5049,PROP-1095,VEND-509,Landscaping,2025-11-30,166.0,13348,landscaped_sqft,Contracted Recurring
+INV-10614,CNT-5049,PROP-1095,VEND-509,Landscaping,2025-12-31,166.0,13348,landscaped_sqft,Contracted Recurring
+INV-10615,CNT-5049,PROP-1095,VEND-509,Landscaping,2026-01-31,166.0,13348,landscaped_sqft,Contracted Recurring
+INV-10616,CNT-5049,PROP-1095,VEND-509,Landscaping,2026-02-28,166.0,13348,landscaped_sqft,Contracted Recurring
+INV-10617,CNT-5049,PROP-1095,VEND-509,Landscaping,2026-03-31,166.0,13348,landscaped_sqft,Contracted Recurring
+INV-10618,CNT-5049,PROP-1095,VEND-509,Landscaping,2026-04-30,166.0,13348,landscaped_sqft,Contracted Recurring
+INV-10619,CNT-5049,PROP-1095,VEND-509,Landscaping,2026-05-31,166.0,13348,landscaped_sqft,Contracted Recurring
+INV-10620,CNT-5049,PROP-1095,VEND-509,Landscaping,2026-06-30,166.0,13348,landscaped_sqft,Contracted Recurring
+INV-10621,CNT-5049,PROP-1095,VEND-509,Landscaping,2026-07-31,166.0,13348,landscaped_sqft,Contracted Recurring
+INV-10622,CNT-5049,PROP-1095,VEND-509,Landscaping,2026-08-02,10.71,13348,landscaped_sqft,Contracted Recurring
+INV-10623,CNT-5050,PROP-1075,VEND-519,Elevator Maintenance,2025-06-11,4010.0,1,elevators,Contracted Recurring
+INV-10624,CNT-5050,PROP-1075,VEND-519,Elevator Maintenance,2025-09-10,4010.0,1,elevators,Contracted Recurring
+INV-10625,CNT-5050,PROP-1075,VEND-519,Elevator Maintenance,2025-12-10,4010.0,1,elevators,Contracted Recurring
+INV-10626,CNT-5050,PROP-1075,VEND-519,Elevator Maintenance,2026-03-11,4010.0,1,elevators,Contracted Recurring
+INV-10627,CNT-5050,PROP-1075,VEND-519,Elevator Maintenance,2026-06-10,4010.0,1,elevators,Contracted Recurring
+INV-10628,CNT-5050,PROP-1075,VEND-519,Elevator Maintenance,2026-08-02,2335.49,1,elevators,Contracted Recurring
+INV-10629,CNT-5051,PROP-1044,VEND-513,Snow Removal,2025-07-25,4775.0,63694,snow_service_sqft,Contracted Recurring
+INV-10630,CNT-5051,PROP-1044,VEND-513,Snow Removal,2025-10-24,4775.0,63694,snow_service_sqft,Contracted Recurring
+INV-10631,CNT-5051,PROP-1044,VEND-513,Snow Removal,2026-01-23,4775.0,63694,snow_service_sqft,Contracted Recurring
+INV-10632,CNT-5051,PROP-1044,VEND-513,Snow Removal,2026-04-24,4775.0,63694,snow_service_sqft,Contracted Recurring
+INV-10633,CNT-5051,PROP-1044,VEND-513,Snow Removal,2026-04-26,104.95,63694,snow_service_sqft,Contracted Recurring
+INV-10634,CNT-5052,PROP-1005,VEND-507,HVAC Maintenance,2025-07-04,31443.25,304058,gross_sqft,Contracted Recurring
+INV-10635,CNT-5052,PROP-1005,VEND-507,HVAC Maintenance,2025-10-03,31443.25,304058,gross_sqft,Contracted Recurring
+INV-10636,CNT-5052,PROP-1005,VEND-507,HVAC Maintenance,2026-01-02,31443.25,304058,gross_sqft,Contracted Recurring
+INV-10637,CNT-5052,PROP-1005,VEND-507,HVAC Maintenance,2026-04-03,31443.25,304058,gross_sqft,Contracted Recurring
+INV-10638,CNT-5052,PROP-1005,VEND-507,HVAC Maintenance,2026-07-03,31443.25,304058,gross_sqft,Contracted Recurring
+INV-10639,CNT-5052,PROP-1005,VEND-507,HVAC Maintenance,2026-08-02,10365.91,304058,gross_sqft,Contracted Recurring
+INV-10640,CNT-5053,PROP-1026,VEND-505,Elevator Maintenance,2025-03-31,1445.81,1,elevators,Contracted Recurring
+INV-10641,CNT-5053,PROP-1026,VEND-505,Elevator Maintenance,2025-04-30,1660.0,1,elevators,Contracted Recurring
+INV-10642,CNT-5053,PROP-1026,VEND-505,Elevator Maintenance,2025-05-31,1660.0,1,elevators,Contracted Recurring
+INV-10643,CNT-5053,PROP-1026,VEND-505,Elevator Maintenance,2025-06-30,1660.0,1,elevators,Contracted Recurring
+INV-10644,CNT-5053,PROP-1026,VEND-505,Elevator Maintenance,2025-07-31,1660.0,1,elevators,Contracted Recurring
+INV-10645,CNT-5053,PROP-1026,VEND-505,Elevator Maintenance,2025-08-31,1660.0,1,elevators,Contracted Recurring
+INV-10646,CNT-5053,PROP-1026,VEND-505,Elevator Maintenance,2025-09-30,1660.0,1,elevators,Contracted Recurring
+INV-10647,CNT-5053,PROP-1026,VEND-505,Elevator Maintenance,2025-10-31,1660.0,1,elevators,Contracted Recurring
+INV-10648,CNT-5053,PROP-1026,VEND-505,Elevator Maintenance,2025-11-30,1660.0,1,elevators,Contracted Recurring
+INV-10649,CNT-5053,PROP-1026,VEND-505,Elevator Maintenance,2025-12-31,1660.0,1,elevators,Contracted Recurring
+INV-10650,CNT-5053,PROP-1026,VEND-505,Elevator Maintenance,2026-01-31,1660.0,1,elevators,Contracted Recurring
+INV-10651,CNT-5053,PROP-1026,VEND-505,Elevator Maintenance,2026-02-28,1660.0,1,elevators,Contracted Recurring
+INV-10652,CNT-5053,PROP-1026,VEND-505,Elevator Maintenance,2026-03-31,1660.0,1,elevators,Contracted Recurring
+INV-10653,CNT-5053,PROP-1026,VEND-505,Elevator Maintenance,2026-04-30,1660.0,1,elevators,Contracted Recurring
+INV-10654,CNT-5053,PROP-1026,VEND-505,Elevator Maintenance,2026-05-31,1660.0,1,elevators,Contracted Recurring
+INV-10655,CNT-5053,PROP-1026,VEND-505,Elevator Maintenance,2026-06-30,1660.0,1,elevators,Contracted Recurring
+INV-10656,CNT-5053,PROP-1026,VEND-505,Elevator Maintenance,2026-07-31,1660.0,1,elevators,Contracted Recurring
+INV-10657,CNT-5053,PROP-1026,VEND-505,Elevator Maintenance,2026-08-02,107.1,1,elevators,Contracted Recurring
+INV-10658,CNT-5054,PROP-1003,VEND-507,HVAC Maintenance,2025-03-31,10396.16,449398,gross_sqft,Contracted Recurring
+INV-10659,CNT-5054,PROP-1003,VEND-507,HVAC Maintenance,2025-04-30,17904.5,449398,gross_sqft,Contracted Recurring
+INV-10660,CNT-5054,PROP-1003,VEND-507,HVAC Maintenance,2025-05-31,17904.5,449398,gross_sqft,Contracted Recurring
+INV-10661,CNT-5054,PROP-1003,VEND-507,HVAC Maintenance,2025-06-30,17904.5,449398,gross_sqft,Contracted Recurring
+INV-10662,CNT-5054,PROP-1003,VEND-507,HVAC Maintenance,2025-07-31,17904.5,449398,gross_sqft,Contracted Recurring
+INV-10663,CNT-5054,PROP-1003,VEND-507,HVAC Maintenance,2025-08-31,17904.5,449398,gross_sqft,Contracted Recurring
+INV-10664,CNT-5054,PROP-1003,VEND-507,HVAC Maintenance,2025-09-30,17904.5,449398,gross_sqft,Contracted Recurring
+INV-10665,CNT-5054,PROP-1003,VEND-507,HVAC Maintenance,2025-10-31,17904.5,449398,gross_sqft,Contracted Recurring
+INV-10666,CNT-5054,PROP-1003,VEND-507,HVAC Maintenance,2025-11-30,17904.5,449398,gross_sqft,Contracted Recurring
+INV-10667,CNT-5054,PROP-1003,VEND-507,HVAC Maintenance,2025-12-31,17904.5,449398,gross_sqft,Contracted Recurring
+INV-10668,CNT-5054,PROP-1003,VEND-507,HVAC Maintenance,2026-01-31,17904.5,449398,gross_sqft,Contracted Recurring
+INV-10669,CNT-5054,PROP-1003,VEND-507,HVAC Maintenance,2026-02-28,17904.5,449398,gross_sqft,Contracted Recurring
+INV-10670,CNT-5054,PROP-1003,VEND-507,HVAC Maintenance,2026-03-31,17904.5,449398,gross_sqft,Contracted Recurring
+INV-10671,CNT-5054,PROP-1003,VEND-507,HVAC Maintenance,2026-04-30,17904.5,449398,gross_sqft,Contracted Recurring
+INV-10672,CNT-5054,PROP-1003,VEND-507,HVAC Maintenance,2026-05-31,17904.5,449398,gross_sqft,Contracted Recurring
+INV-10673,CNT-5054,PROP-1003,VEND-507,HVAC Maintenance,2026-06-30,17904.5,449398,gross_sqft,Contracted Recurring
+INV-10674,CNT-5054,PROP-1003,VEND-507,HVAC Maintenance,2026-07-31,17904.5,449398,gross_sqft,Contracted Recurring
+INV-10675,CNT-5054,PROP-1003,VEND-507,HVAC Maintenance,2026-08-02,1155.13,449398,gross_sqft,Contracted Recurring
+INV-10676,CNT-5055,PROP-1058,VEND-514,Snow Removal,2025-02-28,42.88,16403,snow_service_sqft,Contracted Recurring
+INV-10677,CNT-5055,PROP-1058,VEND-514,Snow Removal,2025-03-31,400.25,16403,snow_service_sqft,Contracted Recurring
+INV-10678,CNT-5055,PROP-1058,VEND-514,Snow Removal,2025-04-30,400.25,16403,snow_service_sqft,Contracted Recurring
+INV-10679,CNT-5055,PROP-1058,VEND-514,Snow Removal,2025-05-31,400.25,16403,snow_service_sqft,Contracted Recurring
+INV-10680,CNT-5055,PROP-1058,VEND-514,Snow Removal,2025-06-30,400.25,16403,snow_service_sqft,Contracted Recurring
+INV-10681,CNT-5055,PROP-1058,VEND-514,Snow Removal,2025-07-31,400.25,16403,snow_service_sqft,Contracted Recurring
+INV-10682,CNT-5055,PROP-1058,VEND-514,Snow Removal,2025-08-31,400.25,16403,snow_service_sqft,Contracted Recurring
+INV-10683,CNT-5055,PROP-1058,VEND-514,Snow Removal,2025-09-30,400.25,16403,snow_service_sqft,Contracted Recurring
+INV-10684,CNT-5055,PROP-1058,VEND-514,Snow Removal,2025-10-31,400.25,16403,snow_service_sqft,Contracted Recurring
+INV-10685,CNT-5055,PROP-1058,VEND-514,Snow Removal,2025-11-30,400.25,16403,snow_service_sqft,Contracted Recurring
+INV-10686,CNT-5055,PROP-1058,VEND-514,Snow Removal,2025-12-31,400.25,16403,snow_service_sqft,Contracted Recurring
+INV-10687,CNT-5055,PROP-1058,VEND-514,Snow Removal,2026-01-31,400.25,16403,snow_service_sqft,Contracted Recurring
+INV-10688,CNT-5055,PROP-1058,VEND-514,Snow Removal,2026-02-26,371.66,16403,snow_service_sqft,Contracted Recurring
+INV-10689,CNT-5056,PROP-1025,VEND-509,Landscaping,2025-04-30,245.25,19068,landscaped_sqft,Contracted Recurring
+INV-10690,CNT-5056,PROP-1025,VEND-509,Landscaping,2025-05-31,245.25,19068,landscaped_sqft,Contracted Recurring
+INV-10691,CNT-5056,PROP-1025,VEND-509,Landscaping,2025-06-30,245.25,19068,landscaped_sqft,Contracted Recurring
+INV-10692,CNT-5056,PROP-1025,VEND-509,Landscaping,2025-07-31,245.25,19068,landscaped_sqft,Contracted Recurring
+INV-10693,CNT-5056,PROP-1025,VEND-509,Landscaping,2025-08-31,245.25,19068,landscaped_sqft,Contracted Recurring
+INV-10694,CNT-5056,PROP-1025,VEND-509,Landscaping,2025-09-30,245.25,19068,landscaped_sqft,Contracted Recurring
+INV-10695,CNT-5056,PROP-1025,VEND-509,Landscaping,2025-10-31,245.25,19068,landscaped_sqft,Contracted Recurring
+INV-10696,CNT-5056,PROP-1025,VEND-509,Landscaping,2025-11-30,245.25,19068,landscaped_sqft,Contracted Recurring
+INV-10697,CNT-5056,PROP-1025,VEND-509,Landscaping,2025-12-31,245.25,19068,landscaped_sqft,Contracted Recurring
+INV-10698,CNT-5056,PROP-1025,VEND-509,Landscaping,2026-01-31,245.25,19068,landscaped_sqft,Contracted Recurring
+INV-10699,CNT-5056,PROP-1025,VEND-509,Landscaping,2026-02-28,245.25,19068,landscaped_sqft,Contracted Recurring
+INV-10700,CNT-5056,PROP-1025,VEND-509,Landscaping,2026-03-31,245.25,19068,landscaped_sqft,Contracted Recurring
+INV-10701,CNT-5056,PROP-1025,VEND-509,Landscaping,2026-04-30,245.25,19068,landscaped_sqft,Contracted Recurring
+INV-10702,CNT-5056,PROP-1025,VEND-509,Landscaping,2026-05-31,245.25,19068,landscaped_sqft,Contracted Recurring
+INV-10703,CNT-5056,PROP-1025,VEND-509,Landscaping,2026-06-30,245.25,19068,landscaped_sqft,Contracted Recurring
+INV-10704,CNT-5056,PROP-1025,VEND-509,Landscaping,2026-07-31,245.25,19068,landscaped_sqft,Contracted Recurring
+INV-10705,CNT-5056,PROP-1025,VEND-509,Landscaping,2026-08-02,15.82,19068,landscaped_sqft,Contracted Recurring
+INV-10706,CNT-5057,PROP-1054,VEND-504,Snow Removal,2025-07-18,1131.0,15262,snow_service_sqft,Contracted Recurring
+INV-10707,CNT-5057,PROP-1054,VEND-504,Snow Removal,2025-10-17,1131.0,15262,snow_service_sqft,Contracted Recurring
+INV-10708,CNT-5057,PROP-1054,VEND-504,Snow Removal,2026-01-16,1131.0,15262,snow_service_sqft,Contracted Recurring
+INV-10709,CNT-5057,PROP-1054,VEND-504,Snow Removal,2026-04-17,1131.0,15262,snow_service_sqft,Contracted Recurring
+INV-10710,CNT-5057,PROP-1054,VEND-504,Snow Removal,2026-04-19,24.86,15262,snow_service_sqft,Contracted Recurring
+INV-10711,CNT-5058,PROP-1029,VEND-519,Elevator Maintenance,2025-05-31,3026.63,5,elevators,Contracted Recurring
+INV-10712,CNT-5058,PROP-1029,VEND-519,Elevator Maintenance,2025-06-30,8529.58,5,elevators,Contracted Recurring
+INV-10713,CNT-5058,PROP-1029,VEND-519,Elevator Maintenance,2025-07-31,8529.58,5,elevators,Contracted Recurring
+INV-10714,CNT-5058,PROP-1029,VEND-519,Elevator Maintenance,2025-08-31,8529.58,5,elevators,Contracted Recurring
+INV-10715,CNT-5058,PROP-1029,VEND-519,Elevator Maintenance,2025-09-30,8529.58,5,elevators,Contracted Recurring
+INV-10716,CNT-5058,PROP-1029,VEND-519,Elevator Maintenance,2025-10-31,8529.58,5,elevators,Contracted Recurring
+INV-10717,CNT-5058,PROP-1029,VEND-519,Elevator Maintenance,2025-11-30,8529.58,5,elevators,Contracted Recurring
+INV-10718,CNT-5058,PROP-1029,VEND-519,Elevator Maintenance,2025-12-31,8529.58,5,elevators,Contracted Recurring
+INV-10719,CNT-5058,PROP-1029,VEND-519,Elevator Maintenance,2026-01-31,8529.58,5,elevators,Contracted Recurring
+INV-10720,CNT-5058,PROP-1029,VEND-519,Elevator Maintenance,2026-02-28,8529.58,5,elevators,Contracted Recurring
+INV-10721,CNT-5058,PROP-1029,VEND-519,Elevator Maintenance,2026-03-31,8529.58,5,elevators,Contracted Recurring
+INV-10722,CNT-5058,PROP-1029,VEND-519,Elevator Maintenance,2026-04-30,8529.58,5,elevators,Contracted Recurring
+INV-10723,CNT-5058,PROP-1029,VEND-519,Elevator Maintenance,2026-05-31,8529.58,5,elevators,Contracted Recurring
+INV-10724,CNT-5058,PROP-1029,VEND-519,Elevator Maintenance,2026-06-30,8529.58,5,elevators,Contracted Recurring
+INV-10725,CNT-5058,PROP-1029,VEND-519,Elevator Maintenance,2026-07-31,8529.58,5,elevators,Contracted Recurring
+INV-10726,CNT-5058,PROP-1029,VEND-519,Elevator Maintenance,2026-08-02,550.3,5,elevators,Contracted Recurring
+INV-10727,CNT-5059,PROP-1023,VEND-514,Snow Removal,2025-06-27,1124.75,13277,snow_service_sqft,Contracted Recurring
+INV-10728,CNT-5059,PROP-1023,VEND-514,Snow Removal,2025-09-26,1124.75,13277,snow_service_sqft,Contracted Recurring
+INV-10729,CNT-5059,PROP-1023,VEND-514,Snow Removal,2025-12-26,1124.75,13277,snow_service_sqft,Contracted Recurring
+INV-10730,CNT-5059,PROP-1023,VEND-514,Snow Removal,2026-03-27,1124.75,13277,snow_service_sqft,Contracted Recurring
+INV-10731,CNT-5059,PROP-1023,VEND-514,Snow Removal,2026-03-29,24.72,13277,snow_service_sqft,Contracted Recurring
+INV-10732,CNT-5060,PROP-1086,VEND-516,Snow Removal,2026-01-31,777.63,33346,snow_service_sqft,Contracted Recurring
+INV-10733,CNT-5060,PROP-1086,VEND-516,Snow Removal,2026-02-28,892.83,33346,snow_service_sqft,Contracted Recurring
+INV-10734,CNT-5060,PROP-1086,VEND-516,Snow Removal,2026-03-31,892.83,33346,snow_service_sqft,Contracted Recurring
+INV-10735,CNT-5060,PROP-1086,VEND-516,Snow Removal,2026-04-30,892.83,33346,snow_service_sqft,Contracted Recurring
+INV-10736,CNT-5060,PROP-1086,VEND-516,Snow Removal,2026-05-31,892.83,33346,snow_service_sqft,Contracted Recurring
+INV-10737,CNT-5060,PROP-1086,VEND-516,Snow Removal,2026-06-30,892.83,33346,snow_service_sqft,Contracted Recurring
+INV-10738,CNT-5060,PROP-1086,VEND-516,Snow Removal,2026-07-31,892.83,33346,snow_service_sqft,Contracted Recurring
+INV-10739,CNT-5060,PROP-1086,VEND-516,Snow Removal,2026-08-02,57.6,33346,snow_service_sqft,Contracted Recurring
+INV-10740,CNT-5061,PROP-1023,VEND-516,Snow Removal,2026-07-09,870.25,13277,snow_service_sqft,Contracted Recurring
+INV-10741,CNT-5061,PROP-1023,VEND-516,Snow Removal,2026-08-02,229.52,13277,snow_service_sqft,Contracted Recurring
+INV-10742,CNT-5062,PROP-1014,VEND-507,HVAC Maintenance,2025-04-30,3464.03,319105,gross_sqft,Contracted Recurring
+INV-10743,CNT-5062,PROP-1014,VEND-507,HVAC Maintenance,2025-05-31,11546.75,319105,gross_sqft,Contracted Recurring
+INV-10744,CNT-5062,PROP-1014,VEND-507,HVAC Maintenance,2025-06-30,11546.75,319105,gross_sqft,Contracted Recurring
+INV-10745,CNT-5062,PROP-1014,VEND-507,HVAC Maintenance,2025-07-31,11546.75,319105,gross_sqft,Contracted Recurring
+INV-10746,CNT-5062,PROP-1014,VEND-507,HVAC Maintenance,2025-08-31,11546.75,319105,gross_sqft,Contracted Recurring
+INV-10747,CNT-5062,PROP-1014,VEND-507,HVAC Maintenance,2025-09-30,11546.75,319105,gross_sqft,Contracted Recurring
+INV-10748,CNT-5062,PROP-1014,VEND-507,HVAC Maintenance,2025-10-31,11546.75,319105,gross_sqft,Contracted Recurring
+INV-10749,CNT-5062,PROP-1014,VEND-507,HVAC Maintenance,2025-11-30,11546.75,319105,gross_sqft,Contracted Recurring
+INV-10750,CNT-5062,PROP-1014,VEND-507,HVAC Maintenance,2025-12-31,11546.75,319105,gross_sqft,Contracted Recurring
+INV-10751,CNT-5062,PROP-1014,VEND-507,HVAC Maintenance,2026-01-31,11546.75,319105,gross_sqft,Contracted Recurring
+INV-10752,CNT-5062,PROP-1014,VEND-507,HVAC Maintenance,2026-02-28,11546.75,319105,gross_sqft,Contracted Recurring
+INV-10753,CNT-5062,PROP-1014,VEND-507,HVAC Maintenance,2026-03-31,11546.75,319105,gross_sqft,Contracted Recurring
+INV-10754,CNT-5062,PROP-1014,VEND-507,HVAC Maintenance,2026-04-30,11546.75,319105,gross_sqft,Contracted Recurring
+INV-10755,CNT-5062,PROP-1014,VEND-507,HVAC Maintenance,2026-05-31,11546.75,319105,gross_sqft,Contracted Recurring
+INV-10756,CNT-5062,PROP-1014,VEND-507,HVAC Maintenance,2026-06-30,11546.75,319105,gross_sqft,Contracted Recurring
+INV-10757,CNT-5062,PROP-1014,VEND-507,HVAC Maintenance,2026-07-31,11546.75,319105,gross_sqft,Contracted Recurring
+INV-10758,CNT-5062,PROP-1014,VEND-507,HVAC Maintenance,2026-08-02,744.95,319105,gross_sqft,Contracted Recurring
+INV-10759,CNT-5063,PROP-1035,VEND-503,Janitorial Services,2025-04-30,2314.93,72606,gross_sqft,Contracted Recurring
+INV-10760,CNT-5063,PROP-1035,VEND-503,Janitorial Services,2025-05-31,4085.17,72606,gross_sqft,Contracted Recurring
+INV-10761,CNT-5063,PROP-1035,VEND-503,Janitorial Services,2025-06-30,4085.17,72606,gross_sqft,Contracted Recurring
+INV-10762,CNT-5063,PROP-1035,VEND-503,Janitorial Services,2025-07-31,4085.17,72606,gross_sqft,Contracted Recurring
+INV-10763,CNT-5063,PROP-1035,VEND-503,Janitorial Services,2025-08-31,4085.17,72606,gross_sqft,Contracted Recurring
+INV-10764,CNT-5063,PROP-1035,VEND-503,Janitorial Services,2025-09-30,4085.17,72606,gross_sqft,Contracted Recurring
+INV-10765,CNT-5063,PROP-1035,VEND-503,Janitorial Services,2025-10-31,4085.17,72606,gross_sqft,Contracted Recurring
+INV-10766,CNT-5063,PROP-1035,VEND-503,Janitorial Services,2025-11-30,4085.17,72606,gross_sqft,Contracted Recurring
+INV-10767,CNT-5063,PROP-1035,VEND-503,Janitorial Services,2025-12-31,4085.17,72606,gross_sqft,Contracted Recurring
+INV-10768,CNT-5063,PROP-1035,VEND-503,Janitorial Services,2026-01-31,4085.17,72606,gross_sqft,Contracted Recurring
+INV-10769,CNT-5063,PROP-1035,VEND-503,Janitorial Services,2026-02-28,4085.17,72606,gross_sqft,Contracted Recurring
+INV-10770,CNT-5063,PROP-1035,VEND-503,Janitorial Services,2026-03-31,4085.17,72606,gross_sqft,Contracted Recurring
+INV-10771,CNT-5063,PROP-1035,VEND-503,Janitorial Services,2026-04-30,4085.17,72606,gross_sqft,Contracted Recurring
+INV-10772,CNT-5063,PROP-1035,VEND-503,Janitorial Services,2026-05-31,4085.17,72606,gross_sqft,Contracted Recurring
+INV-10773,CNT-5063,PROP-1035,VEND-503,Janitorial Services,2026-06-30,4085.17,72606,gross_sqft,Contracted Recurring
+INV-10774,CNT-5063,PROP-1035,VEND-503,Janitorial Services,2026-07-31,4085.17,72606,gross_sqft,Contracted Recurring
+INV-10775,CNT-5063,PROP-1035,VEND-503,Janitorial Services,2026-08-02,263.56,72606,gross_sqft,Contracted Recurring
+INV-10776,CNT-5064,PROP-1090,VEND-502,HVAC Maintenance,2025-08-30,21559.75,227819,gross_sqft,Contracted Recurring
+INV-10777,CNT-5064,PROP-1090,VEND-502,HVAC Maintenance,2025-11-29,21559.75,227819,gross_sqft,Contracted Recurring
+INV-10778,CNT-5064,PROP-1090,VEND-502,HVAC Maintenance,2026-02-28,21559.75,227819,gross_sqft,Contracted Recurring
+INV-10779,CNT-5064,PROP-1090,VEND-502,HVAC Maintenance,2026-05-30,21559.75,227819,gross_sqft,Contracted Recurring
+INV-10780,CNT-5064,PROP-1090,VEND-502,HVAC Maintenance,2026-06-01,473.84,227819,gross_sqft,Contracted Recurring
+INV-10781,CNT-5065,PROP-1089,VEND-515,Landscaping,2025-04-30,65.43,5395,landscaped_sqft,Contracted Recurring
+INV-10782,CNT-5065,PROP-1089,VEND-515,Landscaping,2025-05-31,75.5,5395,landscaped_sqft,Contracted Recurring
+INV-10783,CNT-5065,PROP-1089,VEND-515,Landscaping,2025-06-30,75.5,5395,landscaped_sqft,Contracted Recurring
+INV-10784,CNT-5065,PROP-1089,VEND-515,Landscaping,2025-07-31,75.5,5395,landscaped_sqft,Contracted Recurring
+INV-10785,CNT-5065,PROP-1089,VEND-515,Landscaping,2025-08-31,75.5,5395,landscaped_sqft,Contracted Recurring
+INV-10786,CNT-5065,PROP-1089,VEND-515,Landscaping,2025-09-30,75.5,5395,landscaped_sqft,Contracted Recurring
+INV-10787,CNT-5065,PROP-1089,VEND-515,Landscaping,2025-10-31,75.5,5395,landscaped_sqft,Contracted Recurring
+INV-10788,CNT-5065,PROP-1089,VEND-515,Landscaping,2025-11-30,75.5,5395,landscaped_sqft,Contracted Recurring
+INV-10789,CNT-5065,PROP-1089,VEND-515,Landscaping,2025-12-31,75.5,5395,landscaped_sqft,Contracted Recurring
+INV-10790,CNT-5065,PROP-1089,VEND-515,Landscaping,2026-01-31,75.5,5395,landscaped_sqft,Contracted Recurring
+INV-10791,CNT-5065,PROP-1089,VEND-515,Landscaping,2026-02-28,75.5,5395,landscaped_sqft,Contracted Recurring
+INV-10792,CNT-5065,PROP-1089,VEND-515,Landscaping,2026-03-31,75.5,5395,landscaped_sqft,Contracted Recurring
+INV-10793,CNT-5065,PROP-1089,VEND-515,Landscaping,2026-04-05,12.58,5395,landscaped_sqft,Contracted Recurring
+INV-10794,CNT-5066,PROP-1079,VEND-505,Elevator Maintenance,2025-06-30,2014.59,4,elevators,Contracted Recurring
+INV-10795,CNT-5066,PROP-1079,VEND-505,Elevator Maintenance,2025-07-31,5494.33,4,elevators,Contracted Recurring
+INV-10796,CNT-5066,PROP-1079,VEND-505,Elevator Maintenance,2025-08-31,5494.33,4,elevators,Contracted Recurring
+INV-10797,CNT-5066,PROP-1079,VEND-505,Elevator Maintenance,2025-09-30,5494.33,4,elevators,Contracted Recurring
+INV-10798,CNT-5066,PROP-1079,VEND-505,Elevator Maintenance,2025-10-31,5494.33,4,elevators,Contracted Recurring
+INV-10799,CNT-5066,PROP-1079,VEND-505,Elevator Maintenance,2025-11-30,5494.33,4,elevators,Contracted Recurring
+INV-10800,CNT-5066,PROP-1079,VEND-505,Elevator Maintenance,2025-12-31,5494.33,4,elevators,Contracted Recurring
+INV-10801,CNT-5066,PROP-1079,VEND-505,Elevator Maintenance,2026-01-31,5494.33,4,elevators,Contracted Recurring
+INV-10802,CNT-5066,PROP-1079,VEND-505,Elevator Maintenance,2026-02-28,5494.33,4,elevators,Contracted Recurring
+INV-10803,CNT-5066,PROP-1079,VEND-505,Elevator Maintenance,2026-03-31,5494.33,4,elevators,Contracted Recurring
+INV-10804,CNT-5066,PROP-1079,VEND-505,Elevator Maintenance,2026-04-30,5494.33,4,elevators,Contracted Recurring
+INV-10805,CNT-5066,PROP-1079,VEND-505,Elevator Maintenance,2026-05-31,5494.33,4,elevators,Contracted Recurring
+INV-10806,CNT-5066,PROP-1079,VEND-505,Elevator Maintenance,2026-06-30,5494.33,4,elevators,Contracted Recurring
+INV-10807,CNT-5066,PROP-1079,VEND-505,Elevator Maintenance,2026-07-31,5494.33,4,elevators,Contracted Recurring
+INV-10808,CNT-5066,PROP-1079,VEND-505,Elevator Maintenance,2026-08-02,354.47,4,elevators,Contracted Recurring
+INV-10809,CNT-5067,PROP-1098,VEND-502,HVAC Maintenance,2026-02-25,9031.25,84245,gross_sqft,Contracted Recurring
+INV-10810,CNT-5067,PROP-1098,VEND-502,HVAC Maintenance,2026-05-27,9031.25,84245,gross_sqft,Contracted Recurring
+INV-10811,CNT-5067,PROP-1098,VEND-502,HVAC Maintenance,2026-08-02,6649.38,84245,gross_sqft,Contracted Recurring
+INV-10812,CNT-5068,PROP-1044,VEND-509,Waste Management,2025-09-13,4314.75,3,dumpsters,Contracted Recurring
+INV-10813,CNT-5068,PROP-1044,VEND-509,Waste Management,2025-12-13,4314.75,3,dumpsters,Contracted Recurring
+INV-10814,CNT-5068,PROP-1044,VEND-509,Waste Management,2026-03-14,4314.75,3,dumpsters,Contracted Recurring
+INV-10815,CNT-5068,PROP-1044,VEND-509,Waste Management,2026-06-13,4314.75,3,dumpsters,Contracted Recurring
+INV-10816,CNT-5068,PROP-1044,VEND-509,Waste Management,2026-06-15,94.83,3,dumpsters,Contracted Recurring
+INV-10817,CNT-5069,PROP-1008,VEND-513,Landscaping,2025-09-21,1605.0,30546,landscaped_sqft,Contracted Recurring
+INV-10818,CNT-5069,PROP-1008,VEND-513,Landscaping,2025-12-21,1605.0,30546,landscaped_sqft,Contracted Recurring
+INV-10819,CNT-5069,PROP-1008,VEND-513,Landscaping,2026-03-22,1605.0,30546,landscaped_sqft,Contracted Recurring
+INV-10820,CNT-5069,PROP-1008,VEND-513,Landscaping,2026-06-21,1605.0,30546,landscaped_sqft,Contracted Recurring
+INV-10821,CNT-5069,PROP-1008,VEND-513,Landscaping,2026-06-23,35.27,30546,landscaped_sqft,Contracted Recurring
+INV-10822,CNT-5070,PROP-1040,VEND-516,Snow Removal,2025-06-30,240.69,36667,snow_service_sqft,Contracted Recurring
+INV-10823,CNT-5070,PROP-1040,VEND-516,Snow Removal,2025-07-31,902.58,36667,snow_service_sqft,Contracted Recurring
+INV-10824,CNT-5070,PROP-1040,VEND-516,Snow Removal,2025-08-31,902.58,36667,snow_service_sqft,Contracted Recurring
+INV-10825,CNT-5070,PROP-1040,VEND-516,Snow Removal,2025-09-30,902.58,36667,snow_service_sqft,Contracted Recurring
+INV-10826,CNT-5070,PROP-1040,VEND-516,Snow Removal,2025-10-31,902.58,36667,snow_service_sqft,Contracted Recurring
+INV-10827,CNT-5070,PROP-1040,VEND-516,Snow Removal,2025-11-30,902.58,36667,snow_service_sqft,Contracted Recurring
+INV-10828,CNT-5070,PROP-1040,VEND-516,Snow Removal,2025-12-31,902.58,36667,snow_service_sqft,Contracted Recurring
+INV-10829,CNT-5070,PROP-1040,VEND-516,Snow Removal,2026-01-31,902.58,36667,snow_service_sqft,Contracted Recurring
+INV-10830,CNT-5070,PROP-1040,VEND-516,Snow Removal,2026-02-28,902.58,36667,snow_service_sqft,Contracted Recurring
+INV-10831,CNT-5070,PROP-1040,VEND-516,Snow Removal,2026-03-31,902.58,36667,snow_service_sqft,Contracted Recurring
+INV-10832,CNT-5070,PROP-1040,VEND-516,Snow Removal,2026-04-30,902.58,36667,snow_service_sqft,Contracted Recurring
+INV-10833,CNT-5070,PROP-1040,VEND-516,Snow Removal,2026-05-31,902.58,36667,snow_service_sqft,Contracted Recurring
+INV-10834,CNT-5070,PROP-1040,VEND-516,Snow Removal,2026-06-23,691.98,36667,snow_service_sqft,Contracted Recurring
+INV-10835,CNT-5071,PROP-1002,VEND-515,Landscaping,2025-09-25,2090.5,50635,landscaped_sqft,Contracted Recurring
+INV-10836,CNT-5071,PROP-1002,VEND-515,Landscaping,2025-12-25,2090.5,50635,landscaped_sqft,Contracted Recurring
+INV-10837,CNT-5071,PROP-1002,VEND-515,Landscaping,2026-03-26,2090.5,50635,landscaped_sqft,Contracted Recurring
+INV-10838,CNT-5071,PROP-1002,VEND-515,Landscaping,2026-06-25,2090.5,50635,landscaped_sqft,Contracted Recurring
+INV-10839,CNT-5071,PROP-1002,VEND-515,Landscaping,2026-06-27,45.95,50635,landscaped_sqft,Contracted Recurring
+INV-10840,CNT-5072,PROP-1053,VEND-517,Waste Management,2025-06-30,1537.42,4,dumpsters,Contracted Recurring
+INV-10841,CNT-5072,PROP-1053,VEND-517,Waste Management,2025-07-31,2005.33,4,dumpsters,Contracted Recurring
+INV-10842,CNT-5072,PROP-1053,VEND-517,Waste Management,2025-08-31,2005.33,4,dumpsters,Contracted Recurring
+INV-10843,CNT-5072,PROP-1053,VEND-517,Waste Management,2025-09-30,2005.33,4,dumpsters,Contracted Recurring
+INV-10844,CNT-5072,PROP-1053,VEND-517,Waste Management,2025-10-31,2005.33,4,dumpsters,Contracted Recurring
+INV-10845,CNT-5072,PROP-1053,VEND-517,Waste Management,2025-11-30,2005.33,4,dumpsters,Contracted Recurring
+INV-10846,CNT-5072,PROP-1053,VEND-517,Waste Management,2025-12-31,2005.33,4,dumpsters,Contracted Recurring
+INV-10847,CNT-5072,PROP-1053,VEND-517,Waste Management,2026-01-31,2005.33,4,dumpsters,Contracted Recurring
+INV-10848,CNT-5072,PROP-1053,VEND-517,Waste Management,2026-02-28,2005.33,4,dumpsters,Contracted Recurring
+INV-10849,CNT-5072,PROP-1053,VEND-517,Waste Management,2026-03-31,2005.33,4,dumpsters,Contracted Recurring
+INV-10850,CNT-5072,PROP-1053,VEND-517,Waste Management,2026-04-30,2005.33,4,dumpsters,Contracted Recurring
+INV-10851,CNT-5072,PROP-1053,VEND-517,Waste Management,2026-05-31,2005.33,4,dumpsters,Contracted Recurring
+INV-10852,CNT-5072,PROP-1053,VEND-517,Waste Management,2026-06-30,2005.33,4,dumpsters,Contracted Recurring
+INV-10853,CNT-5072,PROP-1053,VEND-517,Waste Management,2026-07-31,2005.33,4,dumpsters,Contracted Recurring
+INV-10854,CNT-5072,PROP-1053,VEND-517,Waste Management,2026-08-02,129.38,4,dumpsters,Contracted Recurring
+INV-10855,CNT-5073,PROP-1045,VEND-509,Landscaping,2025-06-30,281.4,21041,landscaped_sqft,Contracted Recurring
+INV-10856,CNT-5073,PROP-1045,VEND-509,Landscaping,2025-07-31,301.5,21041,landscaped_sqft,Contracted Recurring
+INV-10857,CNT-5073,PROP-1045,VEND-509,Landscaping,2025-08-31,301.5,21041,landscaped_sqft,Contracted Recurring
+INV-10858,CNT-5073,PROP-1045,VEND-509,Landscaping,2025-09-30,301.5,21041,landscaped_sqft,Contracted Recurring
+INV-10859,CNT-5073,PROP-1045,VEND-509,Landscaping,2025-10-31,301.5,21041,landscaped_sqft,Contracted Recurring
+INV-10860,CNT-5073,PROP-1045,VEND-509,Landscaping,2025-11-30,301.5,21041,landscaped_sqft,Contracted Recurring
+INV-10861,CNT-5073,PROP-1045,VEND-509,Landscaping,2025-12-31,301.5,21041,landscaped_sqft,Contracted Recurring
+INV-10862,CNT-5073,PROP-1045,VEND-509,Landscaping,2026-01-31,301.5,21041,landscaped_sqft,Contracted Recurring
+INV-10863,CNT-5073,PROP-1045,VEND-509,Landscaping,2026-02-28,301.5,21041,landscaped_sqft,Contracted Recurring
+INV-10864,CNT-5073,PROP-1045,VEND-509,Landscaping,2026-03-31,301.5,21041,landscaped_sqft,Contracted Recurring
+INV-10865,CNT-5073,PROP-1045,VEND-509,Landscaping,2026-04-30,301.5,21041,landscaped_sqft,Contracted Recurring
+INV-10866,CNT-5073,PROP-1045,VEND-509,Landscaping,2026-05-31,301.5,21041,landscaped_sqft,Contracted Recurring
+INV-10867,CNT-5073,PROP-1045,VEND-509,Landscaping,2026-06-03,30.15,21041,landscaped_sqft,Contracted Recurring
+INV-10868,CNT-5074,PROP-1013,VEND-506,Waste Management,2025-10-24,9881.0,7,dumpsters,Contracted Recurring
+INV-10869,CNT-5074,PROP-1013,VEND-506,Waste Management,2026-01-23,9881.0,7,dumpsters,Contracted Recurring
+INV-10870,CNT-5074,PROP-1013,VEND-506,Waste Management,2026-04-24,9881.0,7,dumpsters,Contracted Recurring
+INV-10871,CNT-5074,PROP-1013,VEND-506,Waste Management,2026-07-24,9881.0,7,dumpsters,Contracted Recurring
+INV-10872,CNT-5074,PROP-1013,VEND-506,Waste Management,2026-08-02,977.24,7,dumpsters,Contracted Recurring
+INV-10873,CNT-5075,PROP-1085,VEND-501,HVAC Maintenance,2025-06-30,4943.0,394246,gross_sqft,Contracted Recurring
+INV-10874,CNT-5075,PROP-1085,VEND-501,HVAC Maintenance,2025-07-31,13480.92,394246,gross_sqft,Contracted Recurring
+INV-10875,CNT-5075,PROP-1085,VEND-501,HVAC Maintenance,2025-08-31,13480.92,394246,gross_sqft,Contracted Recurring
+INV-10876,CNT-5075,PROP-1085,VEND-501,HVAC Maintenance,2025-09-30,13480.92,394246,gross_sqft,Contracted Recurring
+INV-10877,CNT-5075,PROP-1085,VEND-501,HVAC Maintenance,2025-10-31,13480.92,394246,gross_sqft,Contracted Recurring
+INV-10878,CNT-5075,PROP-1085,VEND-501,HVAC Maintenance,2025-11-30,13480.92,394246,gross_sqft,Contracted Recurring
+INV-10879,CNT-5075,PROP-1085,VEND-501,HVAC Maintenance,2025-12-31,13480.92,394246,gross_sqft,Contracted Recurring
+INV-10880,CNT-5075,PROP-1085,VEND-501,HVAC Maintenance,2026-01-31,13480.92,394246,gross_sqft,Contracted Recurring
+INV-10881,CNT-5075,PROP-1085,VEND-501,HVAC Maintenance,2026-02-28,13480.92,394246,gross_sqft,Contracted Recurring
+INV-10882,CNT-5075,PROP-1085,VEND-501,HVAC Maintenance,2026-03-31,13480.92,394246,gross_sqft,Contracted Recurring
+INV-10883,CNT-5075,PROP-1085,VEND-501,HVAC Maintenance,2026-04-30,13480.92,394246,gross_sqft,Contracted Recurring
+INV-10884,CNT-5075,PROP-1085,VEND-501,HVAC Maintenance,2026-05-31,13480.92,394246,gross_sqft,Contracted Recurring
+INV-10885,CNT-5075,PROP-1085,VEND-501,HVAC Maintenance,2026-06-20,8987.28,394246,gross_sqft,Contracted Recurring
+INV-10886,CNT-5076,PROP-1099,VEND-505,Elevator Maintenance,2025-08-31,1085.29,1,elevators,Contracted Recurring
+INV-10887,CNT-5076,PROP-1099,VEND-505,Elevator Maintenance,2025-09-30,1401.83,1,elevators,Contracted Recurring
+INV-10888,CNT-5076,PROP-1099,VEND-505,Elevator Maintenance,2025-10-31,1401.83,1,elevators,Contracted Recurring
+INV-10889,CNT-5076,PROP-1099,VEND-505,Elevator Maintenance,2025-11-30,1401.83,1,elevators,Contracted Recurring
+INV-10890,CNT-5076,PROP-1099,VEND-505,Elevator Maintenance,2025-12-31,1401.83,1,elevators,Contracted Recurring
+INV-10891,CNT-5076,PROP-1099,VEND-505,Elevator Maintenance,2026-01-31,1401.83,1,elevators,Contracted Recurring
+INV-10892,CNT-5076,PROP-1099,VEND-505,Elevator Maintenance,2026-02-28,1401.83,1,elevators,Contracted Recurring
+INV-10893,CNT-5076,PROP-1099,VEND-505,Elevator Maintenance,2026-03-31,1401.83,1,elevators,Contracted Recurring
+INV-10894,CNT-5076,PROP-1099,VEND-505,Elevator Maintenance,2026-04-30,1401.83,1,elevators,Contracted Recurring
+INV-10895,CNT-5076,PROP-1099,VEND-505,Elevator Maintenance,2026-05-31,1401.83,1,elevators,Contracted Recurring
+INV-10896,CNT-5076,PROP-1099,VEND-505,Elevator Maintenance,2026-06-30,1401.83,1,elevators,Contracted Recurring
+INV-10897,CNT-5076,PROP-1099,VEND-505,Elevator Maintenance,2026-07-31,1401.83,1,elevators,Contracted Recurring
+INV-10898,CNT-5076,PROP-1099,VEND-505,Elevator Maintenance,2026-08-02,90.44,1,elevators,Contracted Recurring
+INV-10899,CNT-5077,PROP-1019,VEND-504,Snow Removal,2025-10-08,2992.25,31768,snow_service_sqft,Contracted Recurring
+INV-10900,CNT-5077,PROP-1019,VEND-504,Snow Removal,2026-01-07,2992.25,31768,snow_service_sqft,Contracted Recurring
+INV-10901,CNT-5077,PROP-1019,VEND-504,Snow Removal,2026-04-08,2992.25,31768,snow_service_sqft,Contracted Recurring
+INV-10902,CNT-5077,PROP-1019,VEND-504,Snow Removal,2026-07-08,2992.25,31768,snow_service_sqft,Contracted Recurring
+INV-10903,CNT-5077,PROP-1019,VEND-504,Snow Removal,2026-07-10,65.76,31768,snow_service_sqft,Contracted Recurring
+INV-10904,CNT-5078,PROP-1072,VEND-513,Landscaping,2025-06-30,1031.43,100882,landscaped_sqft,Contracted Recurring
+INV-10905,CNT-5078,PROP-1072,VEND-513,Landscaping,2025-07-31,1406.5,100882,landscaped_sqft,Contracted Recurring
+INV-10906,CNT-5078,PROP-1072,VEND-513,Landscaping,2025-08-31,1406.5,100882,landscaped_sqft,Contracted Recurring
+INV-10907,CNT-5078,PROP-1072,VEND-513,Landscaping,2025-09-30,1406.5,100882,landscaped_sqft,Contracted Recurring
+INV-10908,CNT-5078,PROP-1072,VEND-513,Landscaping,2025-10-31,1406.5,100882,landscaped_sqft,Contracted Recurring
+INV-10909,CNT-5078,PROP-1072,VEND-513,Landscaping,2025-11-30,1406.5,100882,landscaped_sqft,Contracted Recurring
+INV-10910,CNT-5078,PROP-1072,VEND-513,Landscaping,2025-12-31,1406.5,100882,landscaped_sqft,Contracted Recurring
+INV-10911,CNT-5078,PROP-1072,VEND-513,Landscaping,2026-01-31,1406.5,100882,landscaped_sqft,Contracted Recurring
+INV-10912,CNT-5078,PROP-1072,VEND-513,Landscaping,2026-02-28,1406.5,100882,landscaped_sqft,Contracted Recurring
+INV-10913,CNT-5078,PROP-1072,VEND-513,Landscaping,2026-03-31,1406.5,100882,landscaped_sqft,Contracted Recurring
+INV-10914,CNT-5078,PROP-1072,VEND-513,Landscaping,2026-04-30,1406.5,100882,landscaped_sqft,Contracted Recurring
+INV-10915,CNT-5078,PROP-1072,VEND-513,Landscaping,2026-05-31,1406.5,100882,landscaped_sqft,Contracted Recurring
+INV-10916,CNT-5078,PROP-1072,VEND-513,Landscaping,2026-06-09,421.95,100882,landscaped_sqft,Contracted Recurring
+INV-10917,CNT-5080,PROP-1093,VEND-509,Waste Management,2025-09-10,5480.0,3,dumpsters,Contracted Recurring
+INV-10918,CNT-5080,PROP-1093,VEND-509,Waste Management,2025-12-10,5480.0,3,dumpsters,Contracted Recurring
+INV-10919,CNT-5080,PROP-1093,VEND-509,Waste Management,2026-03-11,5480.0,3,dumpsters,Contracted Recurring
+INV-10920,CNT-5080,PROP-1093,VEND-509,Waste Management,2026-06-10,5480.0,3,dumpsters,Contracted Recurring
+INV-10921,CNT-5080,PROP-1093,VEND-509,Waste Management,2026-08-02,3191.65,3,dumpsters,Contracted Recurring
+INV-10922,CNT-5082,PROP-1025,VEND-519,Elevator Maintenance,2025-10-21,15588.75,4,elevators,Contracted Recurring
+INV-10923,CNT-5082,PROP-1025,VEND-519,Elevator Maintenance,2026-01-20,15588.75,4,elevators,Contracted Recurring
+INV-10924,CNT-5082,PROP-1025,VEND-519,Elevator Maintenance,2026-04-21,15588.75,4,elevators,Contracted Recurring
+INV-10925,CNT-5082,PROP-1025,VEND-519,Elevator Maintenance,2026-07-21,15588.75,4,elevators,Contracted Recurring
+INV-10926,CNT-5082,PROP-1025,VEND-519,Elevator Maintenance,2026-08-02,2055.66,4,elevators,Contracted Recurring
+INV-10927,CNT-5083,PROP-1036,VEND-514,Snow Removal,2025-07-31,919.71,59090,snow_service_sqft,Contracted Recurring
+INV-10928,CNT-5083,PROP-1036,VEND-514,Snow Removal,2025-08-31,1500.58,59090,snow_service_sqft,Contracted Recurring
+INV-10929,CNT-5083,PROP-1036,VEND-514,Snow Removal,2025-09-30,1500.58,59090,snow_service_sqft,Contracted Recurring
+INV-10930,CNT-5083,PROP-1036,VEND-514,Snow Removal,2025-10-31,1500.58,59090,snow_service_sqft,Contracted Recurring
+INV-10931,CNT-5083,PROP-1036,VEND-514,Snow Removal,2025-11-30,1500.58,59090,snow_service_sqft,Contracted Recurring
+INV-10932,CNT-5083,PROP-1036,VEND-514,Snow Removal,2025-12-31,1500.58,59090,snow_service_sqft,Contracted Recurring
+INV-10933,CNT-5083,PROP-1036,VEND-514,Snow Removal,2026-01-31,1500.58,59090,snow_service_sqft,Contracted Recurring
+INV-10934,CNT-5083,PROP-1036,VEND-514,Snow Removal,2026-02-28,1500.58,59090,snow_service_sqft,Contracted Recurring
+INV-10935,CNT-5083,PROP-1036,VEND-514,Snow Removal,2026-03-31,1500.58,59090,snow_service_sqft,Contracted Recurring
+INV-10936,CNT-5083,PROP-1036,VEND-514,Snow Removal,2026-04-30,1500.58,59090,snow_service_sqft,Contracted Recurring
+INV-10937,CNT-5083,PROP-1036,VEND-514,Snow Removal,2026-05-31,1500.58,59090,snow_service_sqft,Contracted Recurring
+INV-10938,CNT-5083,PROP-1036,VEND-514,Snow Removal,2026-06-30,1500.58,59090,snow_service_sqft,Contracted Recurring
+INV-10939,CNT-5083,PROP-1036,VEND-514,Snow Removal,2026-07-13,629.28,59090,snow_service_sqft,Contracted Recurring
+INV-10940,CNT-5084,PROP-1090,VEND-507,HVAC Maintenance,2026-08-02,13363.94,227819,gross_sqft,Contracted Recurring
+INV-10941,CNT-5085,PROP-1040,VEND-516,Snow Removal,2026-08-02,955.98,36667,snow_service_sqft,Contracted Recurring
+INV-10942,CNT-5086,PROP-1042,VEND-519,Elevator Maintenance,2025-07-31,3841.29,3,elevators,Contracted Recurring
+INV-10943,CNT-5086,PROP-1042,VEND-519,Elevator Maintenance,2025-08-31,4961.67,3,elevators,Contracted Recurring
+INV-10944,CNT-5086,PROP-1042,VEND-519,Elevator Maintenance,2025-09-30,4961.67,3,elevators,Contracted Recurring
+INV-10945,CNT-5086,PROP-1042,VEND-519,Elevator Maintenance,2025-10-31,4961.67,3,elevators,Contracted Recurring
+INV-10946,CNT-5086,PROP-1042,VEND-519,Elevator Maintenance,2025-11-30,4961.67,3,elevators,Contracted Recurring
+INV-10947,CNT-5086,PROP-1042,VEND-519,Elevator Maintenance,2025-12-31,4961.67,3,elevators,Contracted Recurring
+INV-10948,CNT-5086,PROP-1042,VEND-519,Elevator Maintenance,2026-01-31,4961.67,3,elevators,Contracted Recurring
+INV-10949,CNT-5086,PROP-1042,VEND-519,Elevator Maintenance,2026-02-28,4961.67,3,elevators,Contracted Recurring
+INV-10950,CNT-5086,PROP-1042,VEND-519,Elevator Maintenance,2026-03-31,4961.67,3,elevators,Contracted Recurring
+INV-10951,CNT-5086,PROP-1042,VEND-519,Elevator Maintenance,2026-04-30,4961.67,3,elevators,Contracted Recurring
+INV-10952,CNT-5086,PROP-1042,VEND-519,Elevator Maintenance,2026-05-31,4961.67,3,elevators,Contracted Recurring
+INV-10953,CNT-5086,PROP-1042,VEND-519,Elevator Maintenance,2026-06-30,4961.67,3,elevators,Contracted Recurring
+INV-10954,CNT-5086,PROP-1042,VEND-519,Elevator Maintenance,2026-07-31,4961.67,3,elevators,Contracted Recurring
+INV-10955,CNT-5086,PROP-1042,VEND-519,Elevator Maintenance,2026-08-02,320.11,3,elevators,Contracted Recurring
+INV-10956,CNT-5087,PROP-1074,VEND-519,Elevator Maintenance,2025-07-31,967.85,1,elevators,Contracted Recurring
+INV-10957,CNT-5087,PROP-1074,VEND-519,Elevator Maintenance,2025-08-31,1304.5,1,elevators,Contracted Recurring
+INV-10958,CNT-5087,PROP-1074,VEND-519,Elevator Maintenance,2025-09-30,1304.5,1,elevators,Contracted Recurring
+INV-10959,CNT-5087,PROP-1074,VEND-519,Elevator Maintenance,2025-10-31,1304.5,1,elevators,Contracted Recurring
+INV-10960,CNT-5087,PROP-1074,VEND-519,Elevator Maintenance,2025-11-30,1304.5,1,elevators,Contracted Recurring
+INV-10961,CNT-5087,PROP-1074,VEND-519,Elevator Maintenance,2025-12-31,1304.5,1,elevators,Contracted Recurring
+INV-10962,CNT-5087,PROP-1074,VEND-519,Elevator Maintenance,2026-01-31,1304.5,1,elevators,Contracted Recurring
+INV-10963,CNT-5087,PROP-1074,VEND-519,Elevator Maintenance,2026-02-28,1304.5,1,elevators,Contracted Recurring
+INV-10964,CNT-5087,PROP-1074,VEND-519,Elevator Maintenance,2026-03-31,1304.5,1,elevators,Contracted Recurring
+INV-10965,CNT-5087,PROP-1074,VEND-519,Elevator Maintenance,2026-04-30,1304.5,1,elevators,Contracted Recurring
+INV-10966,CNT-5087,PROP-1074,VEND-519,Elevator Maintenance,2026-05-31,1304.5,1,elevators,Contracted Recurring
+INV-10967,CNT-5087,PROP-1074,VEND-519,Elevator Maintenance,2026-06-30,1304.5,1,elevators,Contracted Recurring
+INV-10968,CNT-5087,PROP-1074,VEND-519,Elevator Maintenance,2026-07-31,1304.5,1,elevators,Contracted Recurring
+INV-10969,CNT-5087,PROP-1074,VEND-519,Elevator Maintenance,2026-08-02,84.16,1,elevators,Contracted Recurring
+INV-10970,CNT-5090,PROP-1066,VEND-509,Waste Management,2025-10-31,1821.65,10,dumpsters,Contracted Recurring
+INV-10971,CNT-5090,PROP-1066,VEND-509,Waste Management,2025-11-30,5133.75,10,dumpsters,Contracted Recurring
+INV-10972,CNT-5090,PROP-1066,VEND-509,Waste Management,2025-12-31,5133.75,10,dumpsters,Contracted Recurring
+INV-10973,CNT-5090,PROP-1066,VEND-509,Waste Management,2026-01-31,5133.75,10,dumpsters,Contracted Recurring
+INV-10974,CNT-5090,PROP-1066,VEND-509,Waste Management,2026-02-28,5133.75,10,dumpsters,Contracted Recurring
+INV-10975,CNT-5090,PROP-1066,VEND-509,Waste Management,2026-03-31,5133.75,10,dumpsters,Contracted Recurring
+INV-10976,CNT-5090,PROP-1066,VEND-509,Waste Management,2026-04-30,5133.75,10,dumpsters,Contracted Recurring
+INV-10977,CNT-5090,PROP-1066,VEND-509,Waste Management,2026-05-31,5133.75,10,dumpsters,Contracted Recurring
+INV-10978,CNT-5090,PROP-1066,VEND-509,Waste Management,2026-06-30,5133.75,10,dumpsters,Contracted Recurring
+INV-10979,CNT-5090,PROP-1066,VEND-509,Waste Management,2026-07-31,5133.75,10,dumpsters,Contracted Recurring
+INV-10980,CNT-5090,PROP-1066,VEND-509,Waste Management,2026-08-02,331.21,10,dumpsters,Contracted Recurring
+INV-10981,CNT-5091,PROP-1068,VEND-501,Janitorial Services,2025-09-30,6926.75,269205,gross_sqft,Contracted Recurring
+INV-10982,CNT-5091,PROP-1068,VEND-501,Janitorial Services,2025-10-31,20780.25,269205,gross_sqft,Contracted Recurring
+INV-10983,CNT-5091,PROP-1068,VEND-501,Janitorial Services,2025-11-30,20780.25,269205,gross_sqft,Contracted Recurring
+INV-10984,CNT-5091,PROP-1068,VEND-501,Janitorial Services,2025-12-31,20780.25,269205,gross_sqft,Contracted Recurring
+INV-10985,CNT-5091,PROP-1068,VEND-501,Janitorial Services,2026-01-31,20780.25,269205,gross_sqft,Contracted Recurring
+INV-10986,CNT-5091,PROP-1068,VEND-501,Janitorial Services,2026-02-28,20780.25,269205,gross_sqft,Contracted Recurring
+INV-10987,CNT-5091,PROP-1068,VEND-501,Janitorial Services,2026-03-31,20780.25,269205,gross_sqft,Contracted Recurring
+INV-10988,CNT-5091,PROP-1068,VEND-501,Janitorial Services,2026-04-30,20780.25,269205,gross_sqft,Contracted Recurring
+INV-10989,CNT-5091,PROP-1068,VEND-501,Janitorial Services,2026-05-31,20780.25,269205,gross_sqft,Contracted Recurring
+INV-10990,CNT-5091,PROP-1068,VEND-501,Janitorial Services,2026-06-30,20780.25,269205,gross_sqft,Contracted Recurring
+INV-10991,CNT-5091,PROP-1068,VEND-501,Janitorial Services,2026-07-31,20780.25,269205,gross_sqft,Contracted Recurring
+INV-10992,CNT-5091,PROP-1068,VEND-501,Janitorial Services,2026-08-02,1340.66,269205,gross_sqft,Contracted Recurring
+INV-10993,CNT-5092,PROP-1088,VEND-509,Landscaping,2025-08-31,321.44,23707,landscaped_sqft,Contracted Recurring
+INV-10994,CNT-5092,PROP-1088,VEND-509,Landscaping,2025-09-30,474.5,23707,landscaped_sqft,Contracted Recurring
+INV-10995,CNT-5092,PROP-1088,VEND-509,Landscaping,2025-10-31,474.5,23707,landscaped_sqft,Contracted Recurring
+INV-10996,CNT-5092,PROP-1088,VEND-509,Landscaping,2025-11-30,474.5,23707,landscaped_sqft,Contracted Recurring
+INV-10997,CNT-5092,PROP-1088,VEND-509,Landscaping,2025-12-31,474.5,23707,landscaped_sqft,Contracted Recurring
+INV-10998,CNT-5092,PROP-1088,VEND-509,Landscaping,2026-01-31,474.5,23707,landscaped_sqft,Contracted Recurring
+INV-10999,CNT-5092,PROP-1088,VEND-509,Landscaping,2026-02-28,474.5,23707,landscaped_sqft,Contracted Recurring
+INV-11000,CNT-5092,PROP-1088,VEND-509,Landscaping,2026-03-31,474.5,23707,landscaped_sqft,Contracted Recurring
+INV-11001,CNT-5092,PROP-1088,VEND-509,Landscaping,2026-04-30,474.5,23707,landscaped_sqft,Contracted Recurring
+INV-11002,CNT-5092,PROP-1088,VEND-509,Landscaping,2026-05-31,474.5,23707,landscaped_sqft,Contracted Recurring
+INV-11003,CNT-5092,PROP-1088,VEND-509,Landscaping,2026-06-30,474.5,23707,landscaped_sqft,Contracted Recurring
+INV-11004,CNT-5092,PROP-1088,VEND-509,Landscaping,2026-07-31,474.5,23707,landscaped_sqft,Contracted Recurring
+INV-11005,CNT-5092,PROP-1088,VEND-509,Landscaping,2026-08-02,30.61,23707,landscaped_sqft,Contracted Recurring
+INV-11006,CNT-5093,PROP-1015,VEND-519,Elevator Maintenance,2025-12-19,17369.5,4,elevators,Contracted Recurring
+INV-11007,CNT-5093,PROP-1015,VEND-519,Elevator Maintenance,2026-03-20,17369.5,4,elevators,Contracted Recurring
+INV-11008,CNT-5093,PROP-1015,VEND-519,Elevator Maintenance,2026-06-19,17369.5,4,elevators,Contracted Recurring
+INV-11009,CNT-5093,PROP-1015,VEND-519,Elevator Maintenance,2026-08-02,8398.44,4,elevators,Contracted Recurring
+INV-11010,CNT-5094,PROP-1099,VEND-502,HVAC Maintenance,2026-01-04,9577.25,100918,gross_sqft,Contracted Recurring
+INV-11011,CNT-5094,PROP-1099,VEND-502,HVAC Maintenance,2026-04-05,9577.25,100918,gross_sqft,Contracted Recurring
+INV-11012,CNT-5094,PROP-1099,VEND-502,HVAC Maintenance,2026-07-05,9577.25,100918,gross_sqft,Contracted Recurring
+INV-11013,CNT-5094,PROP-1099,VEND-502,HVAC Maintenance,2026-08-02,2946.85,100918,gross_sqft,Contracted Recurring
+INV-11014,CNT-5095,PROP-1079,VEND-509,Waste Management,2025-08-31,1456.9,7,dumpsters,Contracted Recurring
+INV-11015,CNT-5095,PROP-1079,VEND-509,Waste Management,2025-09-30,3763.67,7,dumpsters,Contracted Recurring
+INV-11016,CNT-5095,PROP-1079,VEND-509,Waste Management,2025-10-31,3763.67,7,dumpsters,Contracted Recurring
+INV-11017,CNT-5095,PROP-1079,VEND-509,Waste Management,2025-11-30,3763.67,7,dumpsters,Contracted Recurring
+INV-11018,CNT-5095,PROP-1079,VEND-509,Waste Management,2025-12-31,3763.67,7,dumpsters,Contracted Recurring
+INV-11019,CNT-5095,PROP-1079,VEND-509,Waste Management,2026-01-31,3763.67,7,dumpsters,Contracted Recurring
+INV-11020,CNT-5095,PROP-1079,VEND-509,Waste Management,2026-02-28,3763.67,7,dumpsters,Contracted Recurring
+INV-11021,CNT-5095,PROP-1079,VEND-509,Waste Management,2026-03-31,3763.67,7,dumpsters,Contracted Recurring
+INV-11022,CNT-5095,PROP-1079,VEND-509,Waste Management,2026-04-30,3763.67,7,dumpsters,Contracted Recurring
+INV-11023,CNT-5095,PROP-1079,VEND-509,Waste Management,2026-05-31,3763.67,7,dumpsters,Contracted Recurring
+INV-11024,CNT-5095,PROP-1079,VEND-509,Waste Management,2026-06-30,3763.67,7,dumpsters,Contracted Recurring
+INV-11025,CNT-5095,PROP-1079,VEND-509,Waste Management,2026-07-31,3763.67,7,dumpsters,Contracted Recurring
+INV-11026,CNT-5095,PROP-1079,VEND-509,Waste Management,2026-08-02,242.82,7,dumpsters,Contracted Recurring
+INV-11027,CNT-5096,PROP-1049,VEND-513,Landscaping,2026-01-26,1237.75,24991,landscaped_sqft,Contracted Recurring
+INV-11028,CNT-5096,PROP-1049,VEND-513,Landscaping,2026-04-27,1237.75,24991,landscaped_sqft,Contracted Recurring
+INV-11029,CNT-5096,PROP-1049,VEND-513,Landscaping,2026-07-27,1237.75,24991,landscaped_sqft,Contracted Recurring
+INV-11030,CNT-5096,PROP-1049,VEND-513,Landscaping,2026-08-02,81.61,24991,landscaped_sqft,Contracted Recurring
+INV-11031,CNT-5097,PROP-1001,VEND-504,Snow Removal,2025-09-30,213.1,21780,snow_service_sqft,Contracted Recurring
+INV-11032,CNT-5097,PROP-1001,VEND-504,Snow Removal,2025-10-31,710.33,21780,snow_service_sqft,Contracted Recurring
+INV-11033,CNT-5097,PROP-1001,VEND-504,Snow Removal,2025-11-30,710.33,21780,snow_service_sqft,Contracted Recurring
+INV-11034,CNT-5097,PROP-1001,VEND-504,Snow Removal,2025-12-31,710.33,21780,snow_service_sqft,Contracted Recurring
+INV-11035,CNT-5097,PROP-1001,VEND-504,Snow Removal,2026-01-31,710.33,21780,snow_service_sqft,Contracted Recurring
+INV-11036,CNT-5097,PROP-1001,VEND-504,Snow Removal,2026-02-28,710.33,21780,snow_service_sqft,Contracted Recurring
+INV-11037,CNT-5097,PROP-1001,VEND-504,Snow Removal,2026-03-31,710.33,21780,snow_service_sqft,Contracted Recurring
+INV-11038,CNT-5097,PROP-1001,VEND-504,Snow Removal,2026-04-30,710.33,21780,snow_service_sqft,Contracted Recurring
+INV-11039,CNT-5097,PROP-1001,VEND-504,Snow Removal,2026-05-31,710.33,21780,snow_service_sqft,Contracted Recurring
+INV-11040,CNT-5097,PROP-1001,VEND-504,Snow Removal,2026-06-30,710.33,21780,snow_service_sqft,Contracted Recurring
+INV-11041,CNT-5097,PROP-1001,VEND-504,Snow Removal,2026-07-31,710.33,21780,snow_service_sqft,Contracted Recurring
+INV-11042,CNT-5097,PROP-1001,VEND-504,Snow Removal,2026-08-02,45.83,21780,snow_service_sqft,Contracted Recurring
+INV-11043,CNT-5098,PROP-1075,VEND-507,HVAC Maintenance,2025-12-24,6075.0,65069,gross_sqft,Contracted Recurring
+INV-11044,CNT-5098,PROP-1075,VEND-507,HVAC Maintenance,2026-03-25,6075.0,65069,gross_sqft,Contracted Recurring
+INV-11045,CNT-5098,PROP-1075,VEND-507,HVAC Maintenance,2026-06-24,6075.0,65069,gross_sqft,Contracted Recurring
+INV-11046,CNT-5098,PROP-1075,VEND-507,HVAC Maintenance,2026-08-02,2603.57,65069,gross_sqft,Contracted Recurring
+INV-11047,CNT-5099,PROP-1044,VEND-504,Landscaping,2025-10-31,175.23,19305,landscaped_sqft,Contracted Recurring
+INV-11048,CNT-5099,PROP-1044,VEND-504,Landscaping,2025-11-30,246.92,19305,landscaped_sqft,Contracted Recurring
+INV-11049,CNT-5099,PROP-1044,VEND-504,Landscaping,2025-12-31,246.92,19305,landscaped_sqft,Contracted Recurring
+INV-11050,CNT-5099,PROP-1044,VEND-504,Landscaping,2026-01-31,246.92,19305,landscaped_sqft,Contracted Recurring
+INV-11051,CNT-5099,PROP-1044,VEND-504,Landscaping,2026-02-28,246.92,19305,landscaped_sqft,Contracted Recurring
+INV-11052,CNT-5099,PROP-1044,VEND-504,Landscaping,2026-03-31,246.92,19305,landscaped_sqft,Contracted Recurring
+INV-11053,CNT-5099,PROP-1044,VEND-504,Landscaping,2026-04-30,246.92,19305,landscaped_sqft,Contracted Recurring
+INV-11054,CNT-5099,PROP-1044,VEND-504,Landscaping,2026-05-31,246.92,19305,landscaped_sqft,Contracted Recurring
+INV-11055,CNT-5099,PROP-1044,VEND-504,Landscaping,2026-06-30,246.92,19305,landscaped_sqft,Contracted Recurring
+INV-11056,CNT-5099,PROP-1044,VEND-504,Landscaping,2026-07-31,246.92,19305,landscaped_sqft,Contracted Recurring
+INV-11057,CNT-5099,PROP-1044,VEND-504,Landscaping,2026-08-02,15.93,19305,landscaped_sqft,Contracted Recurring
+INV-11058,CNT-5100,PROP-1075,VEND-517,Waste Management,2026-01-03,2920.25,2,dumpsters,Contracted Recurring
+INV-11059,CNT-5100,PROP-1075,VEND-517,Waste Management,2026-04-04,2920.25,2,dumpsters,Contracted Recurring
+INV-11060,CNT-5100,PROP-1075,VEND-517,Waste Management,2026-07-04,2920.25,2,dumpsters,Contracted Recurring
+INV-11061,CNT-5100,PROP-1075,VEND-517,Waste Management,2026-08-02,930.63,2,dumpsters,Contracted Recurring
+INV-11062,CNT-5101,PROP-1045,VEND-503,Janitorial Services,2025-09-30,8470.51,166266,gross_sqft,Contracted Recurring
+INV-11063,CNT-5101,PROP-1045,VEND-503,Janitorial Services,2025-10-31,9773.67,166266,gross_sqft,Contracted Recurring
+INV-11064,CNT-5101,PROP-1045,VEND-503,Janitorial Services,2025-11-30,9773.67,166266,gross_sqft,Contracted Recurring
+INV-11065,CNT-5101,PROP-1045,VEND-503,Janitorial Services,2025-12-31,9773.67,166266,gross_sqft,Contracted Recurring
+INV-11066,CNT-5101,PROP-1045,VEND-503,Janitorial Services,2026-01-31,9773.67,166266,gross_sqft,Contracted Recurring
+INV-11067,CNT-5101,PROP-1045,VEND-503,Janitorial Services,2026-02-28,9773.67,166266,gross_sqft,Contracted Recurring
+INV-11068,CNT-5101,PROP-1045,VEND-503,Janitorial Services,2026-03-31,9773.67,166266,gross_sqft,Contracted Recurring
+INV-11069,CNT-5101,PROP-1045,VEND-503,Janitorial Services,2026-04-30,9773.67,166266,gross_sqft,Contracted Recurring
+INV-11070,CNT-5101,PROP-1045,VEND-503,Janitorial Services,2026-05-31,9773.67,166266,gross_sqft,Contracted Recurring
+INV-11071,CNT-5101,PROP-1045,VEND-503,Janitorial Services,2026-06-30,9773.67,166266,gross_sqft,Contracted Recurring
+INV-11072,CNT-5101,PROP-1045,VEND-503,Janitorial Services,2026-07-31,9773.67,166266,gross_sqft,Contracted Recurring
+INV-11073,CNT-5101,PROP-1045,VEND-503,Janitorial Services,2026-08-02,630.56,166266,gross_sqft,Contracted Recurring
+INV-11074,CNT-5102,PROP-1072,VEND-519,Elevator Maintenance,2025-12-29,13690.25,3,elevators,Contracted Recurring
+INV-11075,CNT-5102,PROP-1072,VEND-519,Elevator Maintenance,2026-03-30,13690.25,3,elevators,Contracted Recurring
+INV-11076,CNT-5102,PROP-1072,VEND-519,Elevator Maintenance,2026-06-29,13690.25,3,elevators,Contracted Recurring
+INV-11077,CNT-5102,PROP-1072,VEND-519,Elevator Maintenance,2026-08-02,5115.04,3,elevators,Contracted Recurring
+INV-11078,CNT-5103,PROP-1062,VEND-504,Landscaping,2025-11-30,221.07,21810,landscaped_sqft,Contracted Recurring
+INV-11079,CNT-5103,PROP-1062,VEND-504,Landscaping,2025-12-31,255.08,21810,landscaped_sqft,Contracted Recurring
+INV-11080,CNT-5103,PROP-1062,VEND-504,Landscaping,2026-01-31,255.08,21810,landscaped_sqft,Contracted Recurring
+INV-11081,CNT-5103,PROP-1062,VEND-504,Landscaping,2026-02-28,255.08,21810,landscaped_sqft,Contracted Recurring
+INV-11082,CNT-5103,PROP-1062,VEND-504,Landscaping,2026-03-31,255.08,21810,landscaped_sqft,Contracted Recurring
+INV-11083,CNT-5103,PROP-1062,VEND-504,Landscaping,2026-04-30,255.08,21810,landscaped_sqft,Contracted Recurring
+INV-11084,CNT-5103,PROP-1062,VEND-504,Landscaping,2026-05-31,255.08,21810,landscaped_sqft,Contracted Recurring
+INV-11085,CNT-5103,PROP-1062,VEND-504,Landscaping,2026-06-30,255.08,21810,landscaped_sqft,Contracted Recurring
+INV-11086,CNT-5103,PROP-1062,VEND-504,Landscaping,2026-07-31,255.08,21810,landscaped_sqft,Contracted Recurring
+INV-11087,CNT-5103,PROP-1062,VEND-504,Landscaping,2026-08-02,16.46,21810,landscaped_sqft,Contracted Recurring
+INV-11088,CNT-5105,PROP-1067,VEND-516,Snow Removal,2026-06-22,1650.0,22362,snow_service_sqft,Contracted Recurring
+INV-11089,CNT-5105,PROP-1067,VEND-516,Snow Removal,2026-08-02,743.41,22362,snow_service_sqft,Contracted Recurring
+INV-11090,CNT-5106,PROP-1004,VEND-515,Landscaping,2026-02-28,1568.75,27978,landscaped_sqft,Contracted Recurring
+INV-11091,CNT-5106,PROP-1004,VEND-515,Landscaping,2026-05-30,1568.75,27978,landscaped_sqft,Contracted Recurring
+INV-11092,CNT-5106,PROP-1004,VEND-515,Landscaping,2026-08-02,1103.3,27978,landscaped_sqft,Contracted Recurring
+INV-11093,CNT-5107,PROP-1028,VEND-519,Elevator Maintenance,2025-11-30,2055.6,2,elevators,Contracted Recurring
+INV-11094,CNT-5107,PROP-1028,VEND-519,Elevator Maintenance,2025-12-31,2569.5,2,elevators,Contracted Recurring
+INV-11095,CNT-5107,PROP-1028,VEND-519,Elevator Maintenance,2026-01-31,2569.5,2,elevators,Contracted Recurring
+INV-11096,CNT-5107,PROP-1028,VEND-519,Elevator Maintenance,2026-02-28,2569.5,2,elevators,Contracted Recurring
+INV-11097,CNT-5107,PROP-1028,VEND-519,Elevator Maintenance,2026-03-31,2569.5,2,elevators,Contracted Recurring
+INV-11098,CNT-5107,PROP-1028,VEND-519,Elevator Maintenance,2026-04-30,2569.5,2,elevators,Contracted Recurring
+INV-11099,CNT-5107,PROP-1028,VEND-519,Elevator Maintenance,2026-05-31,2569.5,2,elevators,Contracted Recurring
+INV-11100,CNT-5107,PROP-1028,VEND-519,Elevator Maintenance,2026-06-30,2569.5,2,elevators,Contracted Recurring
+INV-11101,CNT-5107,PROP-1028,VEND-519,Elevator Maintenance,2026-07-31,2569.5,2,elevators,Contracted Recurring
+INV-11102,CNT-5107,PROP-1028,VEND-519,Elevator Maintenance,2026-08-02,165.77,2,elevators,Contracted Recurring
+INV-11103,CNT-5108,PROP-1031,VEND-519,Elevator Maintenance,2026-01-24,4176.75,1,elevators,Contracted Recurring
+INV-11104,CNT-5108,PROP-1031,VEND-519,Elevator Maintenance,2026-04-25,4176.75,1,elevators,Contracted Recurring
+INV-11105,CNT-5108,PROP-1031,VEND-519,Elevator Maintenance,2026-07-25,4176.75,1,elevators,Contracted Recurring
+INV-11106,CNT-5108,PROP-1031,VEND-519,Elevator Maintenance,2026-08-02,367.19,1,elevators,Contracted Recurring
+INV-11107,CNT-5109,PROP-1050,VEND-518,Elevator Maintenance,2025-11-30,829.21,8,elevators,Contracted Recurring
+INV-11108,CNT-5109,PROP-1050,VEND-518,Elevator Maintenance,2025-12-31,12438.08,8,elevators,Contracted Recurring
+INV-11109,CNT-5109,PROP-1050,VEND-518,Elevator Maintenance,2026-01-31,12438.08,8,elevators,Contracted Recurring
+INV-11110,CNT-5109,PROP-1050,VEND-518,Elevator Maintenance,2026-02-28,12438.08,8,elevators,Contracted Recurring
+INV-11111,CNT-5109,PROP-1050,VEND-518,Elevator Maintenance,2026-03-31,12438.08,8,elevators,Contracted Recurring
+INV-11112,CNT-5109,PROP-1050,VEND-518,Elevator Maintenance,2026-04-30,12438.08,8,elevators,Contracted Recurring
+INV-11113,CNT-5109,PROP-1050,VEND-518,Elevator Maintenance,2026-05-31,12438.08,8,elevators,Contracted Recurring
+INV-11114,CNT-5109,PROP-1050,VEND-518,Elevator Maintenance,2026-06-30,12438.08,8,elevators,Contracted Recurring
+INV-11115,CNT-5109,PROP-1050,VEND-518,Elevator Maintenance,2026-07-31,12438.08,8,elevators,Contracted Recurring
+INV-11116,CNT-5109,PROP-1050,VEND-518,Elevator Maintenance,2026-08-02,802.46,8,elevators,Contracted Recurring
+INV-11117,CNT-5110,PROP-1044,VEND-504,Snow Removal,2026-07-28,5050.0,63694,snow_service_sqft,Contracted Recurring
+INV-11118,CNT-5110,PROP-1044,VEND-504,Snow Removal,2026-08-02,277.47,63694,snow_service_sqft,Contracted Recurring
+INV-11119,CNT-5111,PROP-1047,VEND-519,HVAC Maintenance,2026-01-21,39610.75,474147,gross_sqft,Contracted Recurring
+INV-11120,CNT-5111,PROP-1047,VEND-519,HVAC Maintenance,2026-04-22,39610.75,474147,gross_sqft,Contracted Recurring
+INV-11121,CNT-5111,PROP-1047,VEND-519,HVAC Maintenance,2026-07-22,39610.75,474147,gross_sqft,Contracted Recurring
+INV-11122,CNT-5111,PROP-1047,VEND-519,HVAC Maintenance,2026-08-02,4788.11,474147,gross_sqft,Contracted Recurring
+INV-11123,CNT-5112,PROP-1016,VEND-504,Landscaping,2026-02-02,1652.5,31533,landscaped_sqft,Contracted Recurring
+INV-11124,CNT-5112,PROP-1016,VEND-504,Landscaping,2026-05-04,1652.5,31533,landscaped_sqft,Contracted Recurring
+INV-11125,CNT-5112,PROP-1016,VEND-504,Landscaping,2026-08-02,1634.34,31533,landscaped_sqft,Contracted Recurring
+INV-11126,CNT-5113,PROP-1072,VEND-513,Snow Removal,2026-02-06,4613.0,72704,snow_service_sqft,Contracted Recurring
+INV-11127,CNT-5113,PROP-1072,VEND-513,Snow Removal,2026-05-08,4613.0,72704,snow_service_sqft,Contracted Recurring
+INV-11128,CNT-5113,PROP-1072,VEND-513,Snow Removal,2026-08-02,4359.54,72704,snow_service_sqft,Contracted Recurring
+INV-11129,CNT-5115,PROP-1061,VEND-504,Landscaping,2025-11-30,345.87,24394,landscaped_sqft,Contracted Recurring
+INV-11130,CNT-5115,PROP-1061,VEND-504,Landscaping,2025-12-31,432.33,24394,landscaped_sqft,Contracted Recurring
+INV-11131,CNT-5115,PROP-1061,VEND-504,Landscaping,2026-01-31,432.33,24394,landscaped_sqft,Contracted Recurring
+INV-11132,CNT-5115,PROP-1061,VEND-504,Landscaping,2026-02-28,432.33,24394,landscaped_sqft,Contracted Recurring
+INV-11133,CNT-5115,PROP-1061,VEND-504,Landscaping,2026-03-31,432.33,24394,landscaped_sqft,Contracted Recurring
+INV-11134,CNT-5115,PROP-1061,VEND-504,Landscaping,2026-04-30,432.33,24394,landscaped_sqft,Contracted Recurring
+INV-11135,CNT-5115,PROP-1061,VEND-504,Landscaping,2026-05-31,432.33,24394,landscaped_sqft,Contracted Recurring
+INV-11136,CNT-5115,PROP-1061,VEND-504,Landscaping,2026-06-30,432.33,24394,landscaped_sqft,Contracted Recurring
+INV-11137,CNT-5115,PROP-1061,VEND-504,Landscaping,2026-07-31,432.33,24394,landscaped_sqft,Contracted Recurring
+INV-11138,CNT-5115,PROP-1061,VEND-504,Landscaping,2026-08-02,27.89,24394,landscaped_sqft,Contracted Recurring
+INV-11139,CNT-5117,PROP-1100,VEND-506,Waste Management,2026-04-18,5460.75,4,dumpsters,Contracted Recurring
+INV-11140,CNT-5117,PROP-1100,VEND-506,Waste Management,2026-07-18,5460.75,4,dumpsters,Contracted Recurring
+INV-11141,CNT-5117,PROP-1100,VEND-506,Waste Management,2026-08-02,900.12,4,dumpsters,Contracted Recurring
+INV-11142,CNT-5118,PROP-1055,VEND-509,Landscaping,2026-04-15,1542.0,36460,landscaped_sqft,Contracted Recurring
+INV-11143,CNT-5118,PROP-1055,VEND-509,Landscaping,2026-07-15,1542.0,36460,landscaped_sqft,Contracted Recurring
+INV-11144,CNT-5118,PROP-1055,VEND-509,Landscaping,2026-08-02,305.01,36460,landscaped_sqft,Contracted Recurring
+INV-11145,CNT-5119,PROP-1035,VEND-517,Waste Management,2026-04-21,3133.0,2,dumpsters,Contracted Recurring
+INV-11146,CNT-5119,PROP-1035,VEND-517,Waste Management,2026-07-21,3133.0,2,dumpsters,Contracted Recurring
+INV-11147,CNT-5119,PROP-1035,VEND-517,Waste Management,2026-08-02,413.14,2,dumpsters,Contracted Recurring
+INV-11148,CNT-5121,PROP-1080,VEND-509,Waste Management,2026-02-28,3279.82,10,dumpsters,Contracted Recurring
+INV-11149,CNT-5121,PROP-1080,VEND-509,Waste Management,2026-03-31,4591.75,10,dumpsters,Contracted Recurring
+INV-11150,CNT-5121,PROP-1080,VEND-509,Waste Management,2026-04-30,4591.75,10,dumpsters,Contracted Recurring
+INV-11151,CNT-5121,PROP-1080,VEND-509,Waste Management,2026-05-31,4591.75,10,dumpsters,Contracted Recurring
+INV-11152,CNT-5121,PROP-1080,VEND-509,Waste Management,2026-06-30,4591.75,10,dumpsters,Contracted Recurring
+INV-11153,CNT-5121,PROP-1080,VEND-509,Waste Management,2026-07-31,4591.75,10,dumpsters,Contracted Recurring
+INV-11154,CNT-5121,PROP-1080,VEND-509,Waste Management,2026-08-02,296.24,10,dumpsters,Contracted Recurring
+INV-11155,CNT-5124,PROP-1031,VEND-504,Landscaping,2026-05-10,2049.0,51425,landscaped_sqft,Contracted Recurring
+INV-11156,CNT-5124,PROP-1031,VEND-504,Landscaping,2026-08-02,1891.38,51425,landscaped_sqft,Contracted Recurring
+INV-11157,CNT-5125,PROP-1081,VEND-515,Landscaping,2026-06-09,1091.25,24195,landscaped_sqft,Contracted Recurring
+INV-11158,CNT-5125,PROP-1081,VEND-515,Landscaping,2026-08-02,647.55,24195,landscaped_sqft,Contracted Recurring
+INV-11159,CNT-5126,PROP-1041,VEND-503,Janitorial Services,2026-06-04,58856.75,367276,gross_sqft,Contracted Recurring
+INV-11160,CNT-5126,PROP-1041,VEND-503,Janitorial Services,2026-08-02,38159.87,367276,gross_sqft,Contracted Recurring
+INV-11161,CNT-5127,PROP-1063,VEND-515,Landscaping,2026-05-15,1481.0,27110,landscaped_sqft,Contracted Recurring
+INV-11162,CNT-5127,PROP-1063,VEND-515,Landscaping,2026-08-02,1285.7,27110,landscaped_sqft,Contracted Recurring
+INV-11163,CNT-5128,PROP-1064,VEND-505,Elevator Maintenance,2026-01-31,401.87,2,elevators,Contracted Recurring
+INV-11164,CNT-5128,PROP-1064,VEND-505,Elevator Maintenance,2026-02-28,2491.58,2,elevators,Contracted Recurring
+INV-11165,CNT-5128,PROP-1064,VEND-505,Elevator Maintenance,2026-03-31,2491.58,2,elevators,Contracted Recurring
+INV-11166,CNT-5128,PROP-1064,VEND-505,Elevator Maintenance,2026-04-30,2491.58,2,elevators,Contracted Recurring
+INV-11167,CNT-5128,PROP-1064,VEND-505,Elevator Maintenance,2026-05-31,2491.58,2,elevators,Contracted Recurring
+INV-11168,CNT-5128,PROP-1064,VEND-505,Elevator Maintenance,2026-06-30,2491.58,2,elevators,Contracted Recurring
+INV-11169,CNT-5128,PROP-1064,VEND-505,Elevator Maintenance,2026-07-31,2491.58,2,elevators,Contracted Recurring
+INV-11170,CNT-5128,PROP-1064,VEND-505,Elevator Maintenance,2026-08-02,160.75,2,elevators,Contracted Recurring
+INV-11171,CNT-5129,PROP-1020,VEND-516,Snow Removal,2026-03-31,5235.32,157140,snow_service_sqft,Contracted Recurring
+INV-11172,CNT-5129,PROP-1020,VEND-516,Snow Removal,2026-04-30,5409.83,157140,snow_service_sqft,Contracted Recurring
+INV-11173,CNT-5129,PROP-1020,VEND-516,Snow Removal,2026-05-31,5409.83,157140,snow_service_sqft,Contracted Recurring
+INV-11174,CNT-5129,PROP-1020,VEND-516,Snow Removal,2026-06-30,5409.83,157140,snow_service_sqft,Contracted Recurring
+INV-11175,CNT-5129,PROP-1020,VEND-516,Snow Removal,2026-07-31,5409.83,157140,snow_service_sqft,Contracted Recurring
+INV-11176,CNT-5129,PROP-1020,VEND-516,Snow Removal,2026-08-02,349.02,157140,snow_service_sqft,Contracted Recurring
+INV-11177,CNT-5130,PROP-1055,VEND-509,Waste Management,2026-02-28,399.93,2,dumpsters,Contracted Recurring
+INV-11178,CNT-5130,PROP-1055,VEND-509,Waste Management,2026-03-31,933.17,2,dumpsters,Contracted Recurring
+INV-11179,CNT-5130,PROP-1055,VEND-509,Waste Management,2026-04-30,933.17,2,dumpsters,Contracted Recurring
+INV-11180,CNT-5130,PROP-1055,VEND-509,Waste Management,2026-05-31,933.17,2,dumpsters,Contracted Recurring
+INV-11181,CNT-5130,PROP-1055,VEND-509,Waste Management,2026-06-30,933.17,2,dumpsters,Contracted Recurring
+INV-11182,CNT-5130,PROP-1055,VEND-509,Waste Management,2026-07-31,933.17,2,dumpsters,Contracted Recurring
+INV-11183,CNT-5130,PROP-1055,VEND-509,Waste Management,2026-08-02,60.2,2,dumpsters,Contracted Recurring
+INV-11184,CNT-5131,PROP-1008,VEND-507,HVAC Maintenance,2026-03-31,2402.1,194987,gross_sqft,Contracted Recurring
+INV-11185,CNT-5131,PROP-1008,VEND-507,HVAC Maintenance,2026-04-30,6205.42,194987,gross_sqft,Contracted Recurring
+INV-11186,CNT-5131,PROP-1008,VEND-507,HVAC Maintenance,2026-05-31,6205.42,194987,gross_sqft,Contracted Recurring
+INV-11187,CNT-5131,PROP-1008,VEND-507,HVAC Maintenance,2026-06-30,6205.42,194987,gross_sqft,Contracted Recurring
+INV-11188,CNT-5131,PROP-1008,VEND-507,HVAC Maintenance,2026-07-31,6205.42,194987,gross_sqft,Contracted Recurring
+INV-11189,CNT-5131,PROP-1008,VEND-507,HVAC Maintenance,2026-08-02,400.35,194987,gross_sqft,Contracted Recurring
+INV-11190,CNT-5132,PROP-1084,VEND-515,Landscaping,2026-07-08,655.0,13880,landscaped_sqft,Contracted Recurring
+INV-11191,CNT-5132,PROP-1084,VEND-515,Landscaping,2026-08-02,179.95,13880,landscaped_sqft,Contracted Recurring
+INV-11192,CNT-5133,PROP-1046,VEND-502,HVAC Maintenance,2026-03-31,1274.66,401206,gross_sqft,Contracted Recurring
+INV-11193,CNT-5133,PROP-1046,VEND-502,HVAC Maintenance,2026-04-30,13171.5,401206,gross_sqft,Contracted Recurring
+INV-11194,CNT-5133,PROP-1046,VEND-502,HVAC Maintenance,2026-05-31,13171.5,401206,gross_sqft,Contracted Recurring
+INV-11195,CNT-5133,PROP-1046,VEND-502,HVAC Maintenance,2026-06-30,13171.5,401206,gross_sqft,Contracted Recurring
+INV-11196,CNT-5133,PROP-1046,VEND-502,HVAC Maintenance,2026-07-31,13171.5,401206,gross_sqft,Contracted Recurring
+INV-11197,CNT-5133,PROP-1046,VEND-502,HVAC Maintenance,2026-08-02,849.77,401206,gross_sqft,Contracted Recurring
+INV-11198,CNT-5134,PROP-1036,VEND-509,Landscaping,2026-03-31,106.6,30249,landscaped_sqft,Contracted Recurring
+INV-11199,CNT-5134,PROP-1036,VEND-509,Landscaping,2026-04-30,413.08,30249,landscaped_sqft,Contracted Recurring
+INV-11200,CNT-5134,PROP-1036,VEND-509,Landscaping,2026-05-31,413.08,30249,landscaped_sqft,Contracted Recurring
+INV-11201,CNT-5134,PROP-1036,VEND-509,Landscaping,2026-06-30,413.08,30249,landscaped_sqft,Contracted Recurring
+INV-11202,CNT-5134,PROP-1036,VEND-509,Landscaping,2026-07-31,413.08,30249,landscaped_sqft,Contracted Recurring
+INV-11203,CNT-5134,PROP-1036,VEND-509,Landscaping,2026-08-02,26.65,30249,landscaped_sqft,Contracted Recurring
+INV-11204,CNT-5135,PROP-1007,VEND-501,Janitorial Services,2026-03-31,1498.48,154905,gross_sqft,Contracted Recurring
+INV-11205,CNT-5135,PROP-1007,VEND-501,Janitorial Services,2026-04-30,9290.58,154905,gross_sqft,Contracted Recurring
+INV-11206,CNT-5135,PROP-1007,VEND-501,Janitorial Services,2026-05-31,9290.58,154905,gross_sqft,Contracted Recurring
+INV-11207,CNT-5135,PROP-1007,VEND-501,Janitorial Services,2026-06-30,9290.58,154905,gross_sqft,Contracted Recurring
+INV-11208,CNT-5135,PROP-1007,VEND-501,Janitorial Services,2026-07-31,9290.58,154905,gross_sqft,Contracted Recurring
+INV-11209,CNT-5135,PROP-1007,VEND-501,Janitorial Services,2026-08-02,599.39,154905,gross_sqft,Contracted Recurring
+INV-11210,CNT-5136,PROP-1029,VEND-516,Snow Removal,2026-08-02,7385.69,82961,snow_service_sqft,Contracted Recurring
+INV-11211,CNT-5137,PROP-1001,VEND-501,Janitorial Services,2026-05-31,8097.33,132005,gross_sqft,Contracted Recurring
+INV-11212,CNT-5137,PROP-1001,VEND-501,Janitorial Services,2026-06-30,8097.33,132005,gross_sqft,Contracted Recurring
+INV-11213,CNT-5137,PROP-1001,VEND-501,Janitorial Services,2026-07-31,8097.33,132005,gross_sqft,Contracted Recurring
+INV-11214,CNT-5137,PROP-1001,VEND-501,Janitorial Services,2026-08-02,522.41,132005,gross_sqft,Contracted Recurring
+INV-11215,CNT-5138,PROP-1027,VEND-509,Landscaping,2026-05-31,224.73,21653,landscaped_sqft,Contracted Recurring
+INV-11216,CNT-5138,PROP-1027,VEND-509,Landscaping,2026-06-30,348.33,21653,landscaped_sqft,Contracted Recurring
+INV-11217,CNT-5138,PROP-1027,VEND-509,Landscaping,2026-07-31,348.33,21653,landscaped_sqft,Contracted Recurring
+INV-11218,CNT-5138,PROP-1027,VEND-509,Landscaping,2026-08-02,22.47,21653,landscaped_sqft,Contracted Recurring
+INV-11219,CNT-5139,PROP-1061,VEND-518,Janitorial Services,2026-07-20,61738.0,308366,gross_sqft,Contracted Recurring
+INV-11220,CNT-5139,PROP-1061,VEND-518,Janitorial Services,2026-08-02,8819.71,308366,gross_sqft,Contracted Recurring
+INV-11221,CNT-5140,PROP-1049,VEND-503,Janitorial Services,2026-08-02,70194.11,450367,gross_sqft,Contracted Recurring
+INV-11222,CNT-5141,PROP-1082,VEND-509,Waste Management,2026-05-31,734.48,4,dumpsters,Contracted Recurring
+INV-11223,CNT-5141,PROP-1082,VEND-509,Waste Management,2026-06-30,1897.42,4,dumpsters,Contracted Recurring
+INV-11224,CNT-5141,PROP-1082,VEND-509,Waste Management,2026-07-31,1897.42,4,dumpsters,Contracted Recurring
+INV-11225,CNT-5141,PROP-1082,VEND-509,Waste Management,2026-08-02,122.41,4,dumpsters,Contracted Recurring
+INV-11226,CNT-5142,PROP-1046,VEND-519,Elevator Maintenance,2026-07-08,25547.0,5,elevators,Contracted Recurring
+INV-11227,CNT-5142,PROP-1046,VEND-519,Elevator Maintenance,2026-08-02,7018.41,5,elevators,Contracted Recurring
+INV-11228,CNT-5143,PROP-1049,VEND-507,HVAC Maintenance,2026-05-31,1040.35,450367,gross_sqft,Contracted Recurring
+INV-11229,CNT-5143,PROP-1049,VEND-507,HVAC Maintenance,2026-06-30,16125.42,450367,gross_sqft,Contracted Recurring
+INV-11230,CNT-5143,PROP-1049,VEND-507,HVAC Maintenance,2026-07-31,16125.42,450367,gross_sqft,Contracted Recurring
+INV-11231,CNT-5143,PROP-1049,VEND-507,HVAC Maintenance,2026-08-02,1040.35,450367,gross_sqft,Contracted Recurring
+INV-11232,CNT-5144,PROP-1044,VEND-518,Janitorial Services,2026-06-30,8231.64,192473,gross_sqft,Contracted Recurring
+INV-11233,CNT-5144,PROP-1044,VEND-518,Janitorial Services,2026-07-31,12997.33,192473,gross_sqft,Contracted Recurring
+INV-11234,CNT-5144,PROP-1044,VEND-518,Janitorial Services,2026-08-02,838.54,192473,gross_sqft,Contracted Recurring
+INV-11235,CNT-5146,PROP-1081,VEND-502,HVAC Maintenance,2026-07-18,8372.75,80603,gross_sqft,Contracted Recurring
+INV-11236,CNT-5146,PROP-1081,VEND-502,HVAC Maintenance,2026-08-02,1380.12,80603,gross_sqft,Contracted Recurring
+INV-11237,CNT-5147,PROP-1018,VEND-505,Elevator Maintenance,2026-05-31,8685.44,6,elevators,Contracted Recurring
+INV-11238,CNT-5147,PROP-1018,VEND-505,Elevator Maintenance,2026-06-30,9972.17,6,elevators,Contracted Recurring
+INV-11239,CNT-5147,PROP-1018,VEND-505,Elevator Maintenance,2026-07-31,9972.17,6,elevators,Contracted Recurring
+INV-11240,CNT-5147,PROP-1018,VEND-505,Elevator Maintenance,2026-08-02,643.37,6,elevators,Contracted Recurring
+INV-11241,CNT-5148,PROP-1056,VEND-518,Elevator Maintenance,2026-04-30,607.38,4,elevators,Contracted Recurring
+INV-11242,CNT-5148,PROP-1056,VEND-518,Elevator Maintenance,2026-05-31,6073.75,4,elevators,Contracted Recurring
+INV-11243,CNT-5148,PROP-1056,VEND-518,Elevator Maintenance,2026-06-30,6073.75,4,elevators,Contracted Recurring
+INV-11244,CNT-5148,PROP-1056,VEND-518,Elevator Maintenance,2026-07-31,6073.75,4,elevators,Contracted Recurring
+INV-11245,CNT-5148,PROP-1056,VEND-518,Elevator Maintenance,2026-08-02,391.85,4,elevators,Contracted Recurring
+INV-11246,CNT-5149,PROP-1080,VEND-516,Snow Removal,2026-04-30,142.46,56922,snow_service_sqft,Contracted Recurring
+INV-11247,CNT-5149,PROP-1080,VEND-516,Snow Removal,2026-05-31,1424.58,56922,snow_service_sqft,Contracted Recurring
+INV-11248,CNT-5149,PROP-1080,VEND-516,Snow Removal,2026-06-30,1424.58,56922,snow_service_sqft,Contracted Recurring
+INV-11249,CNT-5149,PROP-1080,VEND-516,Snow Removal,2026-07-31,1424.58,56922,snow_service_sqft,Contracted Recurring
+INV-11250,CNT-5149,PROP-1080,VEND-516,Snow Removal,2026-08-02,91.91,56922,snow_service_sqft,Contracted Recurring
+INV-11251,CNT-5150,PROP-1014,VEND-517,Waste Management,2026-08-02,2899.42,5,dumpsters,Contracted Recurring
+INV-11252,CNT-5151,PROP-1073,VEND-505,Elevator Maintenance,2026-05-31,3571.13,4,elevators,Contracted Recurring
+INV-11253,CNT-5151,PROP-1073,VEND-505,Elevator Maintenance,2026-06-30,5535.25,4,elevators,Contracted Recurring
+INV-11254,CNT-5151,PROP-1073,VEND-505,Elevator Maintenance,2026-07-31,5535.25,4,elevators,Contracted Recurring
+INV-11255,CNT-5151,PROP-1073,VEND-505,Elevator Maintenance,2026-08-02,357.11,4,elevators,Contracted Recurring
+INV-11256,CNT-5152,PROP-1072,VEND-515,Landscaping,2026-08-02,2369.77,100882,landscaped_sqft,Contracted Recurring
+INV-11257,CNT-5153,PROP-1065,VEND-502,HVAC Maintenance,2026-06-30,910.76,240540,gross_sqft,Contracted Recurring
+INV-11258,CNT-5153,PROP-1065,VEND-502,HVAC Maintenance,2026-07-31,9107.58,240540,gross_sqft,Contracted Recurring
+INV-11259,CNT-5153,PROP-1065,VEND-502,HVAC Maintenance,2026-08-02,587.59,240540,gross_sqft,Contracted Recurring
+INV-11260,CNT-5154,PROP-1002,VEND-515,Landscaping,2026-07-31,616.43,50635,landscaped_sqft,Contracted Recurring
+INV-11261,CNT-5154,PROP-1002,VEND-515,Landscaping,2026-08-02,45.66,50635,landscaped_sqft,Contracted Recurring
+INV-11262,CNT-5156,PROP-1093,VEND-515,Landscaping,2026-08-02,190.96,18939,landscaped_sqft,Contracted Recurring
+INV-11263,CNT-5157,PROP-1051,VEND-505,Elevator Maintenance,2026-06-30,1878.49,2,elevators,Contracted Recurring
+INV-11264,CNT-5157,PROP-1051,VEND-505,Elevator Maintenance,2026-07-31,2561.58,2,elevators,Contracted Recurring
+INV-11265,CNT-5157,PROP-1051,VEND-505,Elevator Maintenance,2026-08-02,165.26,2,elevators,Contracted Recurring
+INV-11266,CNT-5159,PROP-1093,VEND-519,HVAC Maintenance,2026-07-31,3902.82,104112,gross_sqft,Contracted Recurring
+INV-11267,CNT-5159,PROP-1093,VEND-519,HVAC Maintenance,2026-08-02,260.19,104112,gross_sqft,Contracted Recurring
+INV-11268,CNT-5160,PROP-1034,VEND-504,Snow Removal,2026-08-02,1236.33,30514,snow_service_sqft,Contracted Recurring
+INV-11269,CNT-5161,PROP-1020,VEND-520,Waste Management,2026-07-31,1812.82,7,dumpsters,Contracted Recurring
+INV-11270,CNT-5161,PROP-1020,VEND-520,Waste Management,2026-08-02,241.71,7,dumpsters,Contracted Recurring
+INV-11271,CNT-5162,PROP-1098,VEND-514,Snow Removal,2026-06-30,654.08,60064,snow_service_sqft,Contracted Recurring
+INV-11272,CNT-5162,PROP-1098,VEND-514,Snow Removal,2026-07-31,1308.17,60064,snow_service_sqft,Contracted Recurring
+INV-11273,CNT-5162,PROP-1098,VEND-514,Snow Removal,2026-08-02,84.4,60064,snow_service_sqft,Contracted Recurring
+INV-11274,CNT-5163,PROP-1073,VEND-503,Janitorial Services,2026-08-02,10725.42,356653,gross_sqft,Contracted Recurring
+INV-11275,CNT-5165,PROP-1049,VEND-519,Elevator Maintenance,2026-06-30,4075.5,8,elevators,Contracted Recurring
+INV-11276,CNT-5165,PROP-1049,VEND-519,Elevator Maintenance,2026-07-31,12226.5,8,elevators,Contracted Recurring
+INV-11277,CNT-5165,PROP-1049,VEND-519,Elevator Maintenance,2026-08-02,788.81,8,elevators,Contracted Recurring
+INV-11278,CNT-5167,PROP-1090,VEND-510,Elevator Maintenance,2026-07-31,2859.59,3,elevators,Contracted Recurring
+INV-11279,CNT-5167,PROP-1090,VEND-510,Elevator Maintenance,2026-08-02,259.96,3,elevators,Contracted Recurring
+INV-11280,CNT-5001,PROP-1074,VEND-502,HVAC Maintenance,2025-07-26,2082.97,97112,gross_sqft,Contracted Extra Service
+INV-11281,CNT-5003,PROP-1077,VEND-519,Elevator Maintenance,2025-05-31,1704.43,2,elevators,Contracted Extra Service
+INV-11282,CNT-5003,PROP-1077,VEND-519,Elevator Maintenance,2026-06-15,1611.5,2,elevators,Contracted Extra Service
+INV-11283,CNT-5006,PROP-1023,VEND-509,Landscaping,2026-04-25,130.26,25076,landscaped_sqft,Contracted Extra Service
+INV-11284,CNT-5006,PROP-1023,VEND-509,Landscaping,2025-04-24,90.19,25076,landscaped_sqft,Contracted Extra Service
+INV-11285,CNT-5007,PROP-1066,VEND-501,Janitorial Services,2025-12-18,27652.23,448498,gross_sqft,Contracted Extra Service
+INV-11286,CNT-5007,PROP-1066,VEND-501,Janitorial Services,2026-06-10,22549.25,448498,gross_sqft,Contracted Extra Service
+INV-11287,CNT-5008,PROP-1067,VEND-505,Elevator Maintenance,2025-09-02,585.28,2,elevators,Contracted Extra Service
+INV-11288,CNT-5008,PROP-1067,VEND-505,Elevator Maintenance,2025-03-22,1300.16,2,elevators,Contracted Extra Service
+INV-11289,CNT-5009,PROP-1021,VEND-517,Waste Management,2025-12-17,187.39,2,dumpsters,Contracted Extra Service
+INV-11290,CNT-5009,PROP-1021,VEND-517,Waste Management,2025-01-26,326.71,2,dumpsters,Contracted Extra Service
+INV-11291,CNT-5011,PROP-1005,VEND-513,Landscaping,2025-10-05,264.44,29732,landscaped_sqft,Contracted Extra Service
+INV-11292,CNT-5013,PROP-1066,VEND-520,Waste Management,2025-01-01,6675.62,10,dumpsters,Contracted Extra Service
+INV-11293,CNT-5013,PROP-1066,VEND-520,Waste Management,2025-02-11,3370.49,10,dumpsters,Contracted Extra Service
+INV-11294,CNT-5014,PROP-1024,VEND-501,HVAC Maintenance,2025-01-30,2691.96,74598,gross_sqft,Contracted Extra Service
+INV-11295,CNT-5014,PROP-1024,VEND-501,HVAC Maintenance,2025-06-06,2697.56,74598,gross_sqft,Contracted Extra Service
+INV-11296,CNT-5014,PROP-1024,VEND-501,HVAC Maintenance,2025-02-06,4228.65,74598,gross_sqft,Contracted Extra Service
+INV-11297,CNT-5014,PROP-1024,VEND-501,HVAC Maintenance,2025-02-25,1928.79,74598,gross_sqft,Contracted Extra Service
+INV-11298,CNT-5017,PROP-1087,VEND-509,Waste Management,2025-11-10,805.56,4,dumpsters,Contracted Extra Service
+INV-11299,CNT-5017,PROP-1087,VEND-509,Waste Management,2026-05-17,374.65,4,dumpsters,Contracted Extra Service
+INV-11300,CNT-5017,PROP-1087,VEND-509,Waste Management,2025-12-24,903.08,4,dumpsters,Contracted Extra Service
+INV-11301,CNT-5019,PROP-1004,VEND-518,Janitorial Services,2025-09-06,25260.03,317717,gross_sqft,Contracted Extra Service
+INV-11302,CNT-5020,PROP-1098,VEND-519,HVAC Maintenance,2025-09-29,1768.29,84245,gross_sqft,Contracted Extra Service
+INV-11303,CNT-5020,PROP-1098,VEND-519,HVAC Maintenance,2024-12-16,2061.43,84245,gross_sqft,Contracted Extra Service
+INV-11304,CNT-5021,PROP-1056,VEND-516,Snow Removal,2025-12-23,1826.34,43349,snow_service_sqft,Contracted Extra Service
+INV-11305,CNT-5021,PROP-1056,VEND-516,Snow Removal,2025-11-10,1705.67,43349,snow_service_sqft,Contracted Extra Service
+INV-11306,CNT-5021,PROP-1056,VEND-516,Snow Removal,2025-11-09,646.85,43349,snow_service_sqft,Contracted Extra Service
+INV-11307,CNT-5022,PROP-1095,VEND-517,Waste Management,2025-01-10,728.81,4,dumpsters,Contracted Extra Service
+INV-11308,CNT-5022,PROP-1095,VEND-517,Waste Management,2025-06-09,708.02,4,dumpsters,Contracted Extra Service
+INV-11309,CNT-5022,PROP-1095,VEND-517,Waste Management,2025-05-27,508.84,4,dumpsters,Contracted Extra Service
+INV-11310,CNT-5022,PROP-1095,VEND-517,Waste Management,2025-10-01,275.95,4,dumpsters,Contracted Extra Service
+INV-11311,CNT-5022,PROP-1095,VEND-517,Waste Management,2026-01-15,743.7,4,dumpsters,Contracted Extra Service
+INV-11312,CNT-5022,PROP-1095,VEND-517,Waste Management,2025-09-13,722.78,4,dumpsters,Contracted Extra Service
+INV-11313,CNT-5024,PROP-1031,VEND-501,Janitorial Services,2025-08-27,2246.31,85069,gross_sqft,Contracted Extra Service
+INV-11314,CNT-5024,PROP-1031,VEND-501,Janitorial Services,2025-04-28,1667.89,85069,gross_sqft,Contracted Extra Service
+INV-11315,CNT-5025,PROP-1095,VEND-507,HVAC Maintenance,2025-06-19,10412.1,213864,gross_sqft,Contracted Extra Service
+INV-11316,CNT-5026,PROP-1039,VEND-519,Elevator Maintenance,2026-06-10,2037.97,2,elevators,Contracted Extra Service
+INV-11317,CNT-5026,PROP-1039,VEND-519,Elevator Maintenance,2026-03-26,2806.21,2,elevators,Contracted Extra Service
+INV-11318,CNT-5026,PROP-1039,VEND-519,Elevator Maintenance,2025-09-03,2098.33,2,elevators,Contracted Extra Service
+INV-11319,CNT-5026,PROP-1039,VEND-519,Elevator Maintenance,2025-04-11,4208.97,2,elevators,Contracted Extra Service
+INV-11320,CNT-5027,PROP-1071,VEND-504,Snow Removal,2026-02-21,3117.99,73298,snow_service_sqft,Contracted Extra Service
+INV-11321,CNT-5028,PROP-1083,VEND-518,Elevator Maintenance,2025-03-06,661.23,2,elevators,Contracted Extra Service
+INV-11322,CNT-5029,PROP-1051,VEND-516,Snow Removal,2025-02-23,102.97,17290,snow_service_sqft,Contracted Extra Service
+INV-11323,CNT-5030,PROP-1058,VEND-509,Landscaping,2025-04-06,378.3,18374,landscaped_sqft,Contracted Extra Service
+INV-11324,CNT-5030,PROP-1058,VEND-509,Landscaping,2026-07-31,443.71,18374,landscaped_sqft,Contracted Extra Service
+INV-11325,CNT-5032,PROP-1080,VEND-504,Landscaping,2025-08-03,311.18,46951,landscaped_sqft,Contracted Extra Service
+INV-11326,CNT-5032,PROP-1080,VEND-504,Landscaping,2025-08-31,255.98,46951,landscaped_sqft,Contracted Extra Service
+INV-11327,CNT-5033,PROP-1086,VEND-514,Snow Removal,2025-12-19,593.54,33346,snow_service_sqft,Contracted Extra Service
+INV-11328,CNT-5033,PROP-1086,VEND-514,Snow Removal,2025-12-26,204.2,33346,snow_service_sqft,Contracted Extra Service
+INV-11329,CNT-5033,PROP-1086,VEND-514,Snow Removal,2025-01-10,423.38,33346,snow_service_sqft,Contracted Extra Service
+INV-11330,CNT-5035,PROP-1021,VEND-505,Elevator Maintenance,2024-12-31,1193.32,2,elevators,Contracted Extra Service
+INV-11331,CNT-5035,PROP-1021,VEND-505,Elevator Maintenance,2026-06-24,1233.77,2,elevators,Contracted Extra Service
+INV-11332,CNT-5035,PROP-1021,VEND-505,Elevator Maintenance,2025-08-31,1512.37,2,elevators,Contracted Extra Service
+INV-11333,CNT-5035,PROP-1021,VEND-505,Elevator Maintenance,2026-06-17,1159.05,2,elevators,Contracted Extra Service
+INV-11334,CNT-5037,PROP-1007,VEND-502,HVAC Maintenance,2025-03-05,2455.77,154905,gross_sqft,Contracted Extra Service
+INV-11335,CNT-5037,PROP-1007,VEND-502,HVAC Maintenance,2025-07-12,2631.07,154905,gross_sqft,Contracted Extra Service
+INV-11336,CNT-5038,PROP-1030,VEND-501,HVAC Maintenance,2026-07-08,6507.0,388536,gross_sqft,Contracted Extra Service
+INV-11337,CNT-5038,PROP-1030,VEND-501,HVAC Maintenance,2025-07-16,2148.37,388536,gross_sqft,Contracted Extra Service
+INV-11338,CNT-5041,PROP-1046,VEND-504,Snow Removal,2025-11-05,258.64,30656,snow_service_sqft,Contracted Extra Service
+INV-11339,CNT-5041,PROP-1046,VEND-504,Snow Removal,2025-03-13,284.8,30656,snow_service_sqft,Contracted Extra Service
+INV-11340,CNT-5041,PROP-1046,VEND-504,Snow Removal,2026-01-28,219.65,30656,snow_service_sqft,Contracted Extra Service
+INV-11341,CNT-5042,PROP-1088,VEND-505,Elevator Maintenance,2026-07-24,16922.91,8,elevators,Contracted Extra Service
+INV-11342,CNT-5043,PROP-1067,VEND-514,Snow Removal,2025-11-16,450.37,22362,snow_service_sqft,Contracted Extra Service
+INV-11343,CNT-5044,PROP-1053,VEND-518,Janitorial Services,2025-08-25,1729.63,187051,gross_sqft,Contracted Extra Service
+INV-11344,CNT-5044,PROP-1053,VEND-518,Janitorial Services,2026-02-26,2838.99,187051,gross_sqft,Contracted Extra Service
+INV-11345,CNT-5045,PROP-1013,VEND-518,Elevator Maintenance,2026-01-02,15873.97,6,elevators,Contracted Extra Service
+INV-11346,CNT-5045,PROP-1013,VEND-518,Elevator Maintenance,2025-04-01,15953.25,6,elevators,Contracted Extra Service
+INV-11347,CNT-5045,PROP-1013,VEND-518,Elevator Maintenance,2026-07-08,4914.3,6,elevators,Contracted Extra Service
+INV-11348,CNT-5047,PROP-1009,VEND-519,Elevator Maintenance,2025-02-26,5200.19,3,elevators,Contracted Extra Service
+INV-11349,CNT-5047,PROP-1009,VEND-519,Elevator Maintenance,2026-01-22,3461.9,3,elevators,Contracted Extra Service
+INV-11350,CNT-5048,PROP-1030,VEND-506,Waste Management,2025-03-21,1850.76,8,dumpsters,Contracted Extra Service
+INV-11351,CNT-5048,PROP-1030,VEND-506,Waste Management,2025-05-01,4020.97,8,dumpsters,Contracted Extra Service
+INV-11352,CNT-5048,PROP-1030,VEND-506,Waste Management,2025-01-30,2376.66,8,dumpsters,Contracted Extra Service
+INV-11353,CNT-5049,PROP-1095,VEND-509,Landscaping,2026-07-23,39.66,13348,landscaped_sqft,Contracted Extra Service
+INV-11354,CNT-5050,PROP-1075,VEND-519,Elevator Maintenance,2025-12-08,1529.59,1,elevators,Contracted Extra Service
+INV-11355,CNT-5050,PROP-1075,VEND-519,Elevator Maintenance,2025-05-30,1342.64,1,elevators,Contracted Extra Service
+INV-11356,CNT-5051,PROP-1044,VEND-513,Snow Removal,2025-12-31,731.1,63694,snow_service_sqft,Contracted Extra Service
+INV-11357,CNT-5052,PROP-1005,VEND-507,HVAC Maintenance,2026-05-03,14007.5,304058,gross_sqft,Contracted Extra Service
+INV-11358,CNT-5054,PROP-1003,VEND-507,HVAC Maintenance,2025-07-07,6478.11,449398,gross_sqft,Contracted Extra Service
+INV-11359,CNT-5054,PROP-1003,VEND-507,HVAC Maintenance,2025-09-21,5097.02,449398,gross_sqft,Contracted Extra Service
+INV-11360,CNT-5057,PROP-1054,VEND-504,Snow Removal,2025-11-24,623.73,15262,snow_service_sqft,Contracted Extra Service
+INV-11361,CNT-5057,PROP-1054,VEND-504,Snow Removal,2026-01-18,582.69,15262,snow_service_sqft,Contracted Extra Service
+INV-11362,CNT-5057,PROP-1054,VEND-504,Snow Removal,2025-11-29,503.66,15262,snow_service_sqft,Contracted Extra Service
+INV-11363,CNT-5059,PROP-1023,VEND-514,Snow Removal,2025-11-08,250.62,13277,snow_service_sqft,Contracted Extra Service
+INV-11364,CNT-5062,PROP-1014,VEND-507,HVAC Maintenance,2025-10-20,5613.93,319105,gross_sqft,Contracted Extra Service
+INV-11365,CNT-5064,PROP-1090,VEND-502,HVAC Maintenance,2025-06-03,6719.24,227819,gross_sqft,Contracted Extra Service
+INV-11366,CNT-5064,PROP-1090,VEND-502,HVAC Maintenance,2026-05-30,5159.44,227819,gross_sqft,Contracted Extra Service
+INV-11367,CNT-5066,PROP-1079,VEND-505,Elevator Maintenance,2025-09-25,1528.55,4,elevators,Contracted Extra Service
+INV-11368,CNT-5066,PROP-1079,VEND-505,Elevator Maintenance,2025-08-27,1799.65,4,elevators,Contracted Extra Service
+INV-11369,CNT-5066,PROP-1079,VEND-505,Elevator Maintenance,2026-07-05,1643.06,4,elevators,Contracted Extra Service
+INV-11370,CNT-5067,PROP-1098,VEND-502,HVAC Maintenance,2025-12-05,2006.21,84245,gross_sqft,Contracted Extra Service
+INV-11371,CNT-5068,PROP-1044,VEND-509,Waste Management,2025-09-24,2488.61,3,dumpsters,Contracted Extra Service
+INV-11372,CNT-5071,PROP-1002,VEND-515,Landscaping,2026-06-02,1238.24,50635,landscaped_sqft,Contracted Extra Service
+INV-11373,CNT-5071,PROP-1002,VEND-515,Landscaping,2025-08-26,709.71,50635,landscaped_sqft,Contracted Extra Service
+INV-11374,CNT-5072,PROP-1053,VEND-517,Waste Management,2026-03-16,748.0,4,dumpsters,Contracted Extra Service
+INV-11375,CNT-5072,PROP-1053,VEND-517,Waste Management,2026-05-23,945.4,4,dumpsters,Contracted Extra Service
+INV-11376,CNT-5072,PROP-1053,VEND-517,Waste Management,2025-11-21,978.58,4,dumpsters,Contracted Extra Service
+INV-11377,CNT-5072,PROP-1053,VEND-517,Waste Management,2026-07-12,1096.51,4,dumpsters,Contracted Extra Service
+INV-11378,CNT-5074,PROP-1013,VEND-506,Waste Management,2026-04-08,4710.25,7,dumpsters,Contracted Extra Service
+INV-11379,CNT-5075,PROP-1085,VEND-501,HVAC Maintenance,2026-01-05,2819.37,394246,gross_sqft,Contracted Extra Service
+INV-11380,CNT-5076,PROP-1099,VEND-505,Elevator Maintenance,2025-10-02,710.34,1,elevators,Contracted Extra Service
+INV-11381,CNT-5078,PROP-1072,VEND-513,Landscaping,2025-08-12,309.42,100882,landscaped_sqft,Contracted Extra Service
+INV-11382,CNT-5078,PROP-1072,VEND-513,Landscaping,2025-06-15,696.67,100882,landscaped_sqft,Contracted Extra Service
+INV-11383,CNT-5080,PROP-1093,VEND-509,Waste Management,2025-10-11,950.33,3,dumpsters,Contracted Extra Service
+INV-11384,CNT-5082,PROP-1025,VEND-519,Elevator Maintenance,2026-01-14,5352.39,4,elevators,Contracted Extra Service
+INV-11385,CNT-5082,PROP-1025,VEND-519,Elevator Maintenance,2026-05-24,7511.35,4,elevators,Contracted Extra Service
+INV-11386,CNT-5082,PROP-1025,VEND-519,Elevator Maintenance,2026-03-02,5706.84,4,elevators,Contracted Extra Service
+INV-11387,CNT-5086,PROP-1042,VEND-519,Elevator Maintenance,2025-11-29,1829.21,3,elevators,Contracted Extra Service
+INV-11388,CNT-5086,PROP-1042,VEND-519,Elevator Maintenance,2026-08-01,1701.99,3,elevators,Contracted Extra Service
+INV-11389,CNT-5087,PROP-1074,VEND-519,Elevator Maintenance,2026-05-21,285.19,1,elevators,Contracted Extra Service
+INV-11390,CNT-5090,PROP-1066,VEND-509,Waste Management,2026-07-09,1201.74,10,dumpsters,Contracted Extra Service
+INV-11391,CNT-5091,PROP-1068,VEND-501,Janitorial Services,2026-02-11,10286.79,269205,gross_sqft,Contracted Extra Service
+INV-11392,CNT-5092,PROP-1088,VEND-509,Landscaping,2026-07-18,246.4,23707,landscaped_sqft,Contracted Extra Service
+INV-11393,CNT-5094,PROP-1099,VEND-502,HVAC Maintenance,2026-01-15,3478.95,100918,gross_sqft,Contracted Extra Service
+INV-11394,CNT-5095,PROP-1079,VEND-509,Waste Management,2025-10-11,1752.04,7,dumpsters,Contracted Extra Service
+INV-11395,CNT-5095,PROP-1079,VEND-509,Waste Management,2026-05-04,1599.54,7,dumpsters,Contracted Extra Service
+INV-11396,CNT-5095,PROP-1079,VEND-509,Waste Management,2025-11-24,2245.59,7,dumpsters,Contracted Extra Service
+INV-11397,CNT-5097,PROP-1001,VEND-504,Snow Removal,2025-12-07,179.87,21780,snow_service_sqft,Contracted Extra Service
+INV-11398,CNT-5098,PROP-1075,VEND-507,HVAC Maintenance,2025-12-01,2008.26,65069,gross_sqft,Contracted Extra Service
+INV-11399,CNT-5099,PROP-1044,VEND-504,Landscaping,2026-05-16,39.0,19305,landscaped_sqft,Contracted Extra Service
+INV-11400,CNT-5101,PROP-1045,VEND-503,Janitorial Services,2025-12-16,1866.0,166266,gross_sqft,Contracted Extra Service
+INV-11401,CNT-5105,PROP-1067,VEND-516,Snow Removal,2026-03-24,286.21,22362,snow_service_sqft,Contracted Extra Service
+INV-11402,CNT-5106,PROP-1004,VEND-515,Landscaping,2026-06-08,462.37,27978,landscaped_sqft,Contracted Extra Service
+INV-11403,CNT-5108,PROP-1031,VEND-519,Elevator Maintenance,2026-03-21,1513.76,1,elevators,Contracted Extra Service
+INV-11404,CNT-5109,PROP-1050,VEND-518,Elevator Maintenance,2026-07-19,5260.5,8,elevators,Contracted Extra Service
+INV-11405,CNT-5111,PROP-1047,VEND-519,HVAC Maintenance,2026-05-31,9236.36,474147,gross_sqft,Contracted Extra Service
+INV-11406,CNT-5113,PROP-1072,VEND-513,Snow Removal,2026-01-04,893.07,72704,snow_service_sqft,Contracted Extra Service
+INV-11407,CNT-5113,PROP-1072,VEND-513,Snow Removal,2025-11-14,2109.68,72704,snow_service_sqft,Contracted Extra Service
+INV-11408,CNT-5115,PROP-1061,VEND-504,Landscaping,2026-04-25,135.0,24394,landscaped_sqft,Contracted Extra Service
+INV-11409,CNT-5115,PROP-1061,VEND-504,Landscaping,2026-05-11,209.39,24394,landscaped_sqft,Contracted Extra Service
+INV-11410,CNT-5115,PROP-1061,VEND-504,Landscaping,2026-05-16,111.2,24394,landscaped_sqft,Contracted Extra Service
+INV-11411,CNT-5117,PROP-1100,VEND-506,Waste Management,2026-03-29,1335.24,4,dumpsters,Contracted Extra Service
+INV-11412,CNT-5121,PROP-1080,VEND-509,Waste Management,2026-05-18,869.01,10,dumpsters,Contracted Extra Service
+INV-11413,CNT-5121,PROP-1080,VEND-509,Waste Management,2026-03-08,958.38,10,dumpsters,Contracted Extra Service
+INV-11414,CNT-5124,PROP-1031,VEND-504,Landscaping,2026-07-13,418.32,51425,landscaped_sqft,Contracted Extra Service
+INV-11415,CNT-5127,PROP-1063,VEND-515,Landscaping,2026-07-14,867.49,27110,landscaped_sqft,Contracted Extra Service
+INV-11416,CNT-5133,PROP-1046,VEND-502,HVAC Maintenance,2026-07-20,5854.2,401206,gross_sqft,Contracted Extra Service
+INV-11417,CNT-5134,PROP-1036,VEND-509,Landscaping,2026-05-11,97.83,30249,landscaped_sqft,Contracted Extra Service
+INV-11418,CNT-5137,PROP-1001,VEND-501,Janitorial Services,2026-06-27,4586.94,132005,gross_sqft,Contracted Extra Service
+INV-11419,CNT-5138,PROP-1027,VEND-509,Landscaping,2026-05-21,199.88,21653,landscaped_sqft,Contracted Extra Service
+INV-11420,CNT-5147,PROP-1018,VEND-505,Elevator Maintenance,2026-07-23,3034.57,6,elevators,Contracted Extra Service
+INV-11421,CNT-5152,PROP-1072,VEND-515,Landscaping,2026-07-26,1451.2,100882,landscaped_sqft,Contracted Extra Service
+INV-11422,CNT-5160,PROP-1034,VEND-504,Snow Removal,2026-07-04,581.96,30514,snow_service_sqft,Contracted Extra Service
+INV-11423,,PROP-1006,VEND-504,Snow Removal,2026-02-08,13019.7,23077,snow_service_sqft,Non-Contracted Emergency
+INV-11424,,PROP-1002,VEND-516,Snow Removal,2026-03-20,1631.48,40263,snow_service_sqft,Non-Contracted One-Time
+INV-11425,,PROP-1033,VEND-516,Snow Removal,2025-01-30,23725.01,74923,snow_service_sqft,Non-Contracted Emergency
+INV-11426,,PROP-1097,VEND-501,HVAC Maintenance,2026-06-20,24560.52,204364,gross_sqft,Non-Contracted Emergency
+INV-11427,,PROP-1087,VEND-501,HVAC Maintenance,2024-09-02,6662.13,254294,gross_sqft,Non-Contracted One-Time
+INV-11428,,PROP-1085,VEND-517,Waste Management,2024-11-25,9491.06,9,dumpsters,Non-Contracted One-Time
+INV-11429,,PROP-1057,VEND-503,Janitorial Services,2025-10-24,9034.19,383397,gross_sqft,Non-Contracted One-Time
+INV-11430,,PROP-1017,VEND-506,Waste Management,2025-08-31,7824.15,11,dumpsters,Non-Contracted Emergency
+INV-11431,,PROP-1004,VEND-501,HVAC Maintenance,2026-03-05,6744.52,317717,gross_sqft,Non-Contracted One-Time
+INV-11432,,PROP-1074,VEND-506,Waste Management,2025-09-27,9483.73,2,dumpsters,Non-Contracted One-Time
+INV-11433,,PROP-1073,VEND-510,Elevator Maintenance,2025-11-27,7854.06,4,elevators,Non-Contracted Emergency
+INV-11434,,PROP-1078,VEND-513,Snow Removal,2025-02-07,12813.23,106423,snow_service_sqft,Non-Contracted Emergency
+INV-11435,,PROP-1009,VEND-509,Landscaping,2026-04-07,5159.92,39390,landscaped_sqft,Non-Contracted One-Time
+INV-11436,,PROP-1070,VEND-505,Elevator Maintenance,2025-07-15,2047.73,2,elevators,Non-Contracted One-Time
+INV-11437,,PROP-1054,VEND-503,Janitorial Services,2024-11-11,6157.49,472704,gross_sqft,Non-Contracted Emergency
+INV-11438,,PROP-1024,VEND-515,Landscaping,2024-09-13,6231.29,11180,landscaped_sqft,Non-Contracted One-Time
+INV-11439,,PROP-1059,VEND-501,HVAC Maintenance,2026-06-22,9379.44,272479,gross_sqft,Non-Contracted One-Time
+INV-11440,,PROP-1008,VEND-518,Elevator Maintenance,2025-01-25,23649.16,2,elevators,Non-Contracted Emergency
+INV-11441,,PROP-1073,VEND-506,Waste Management,2024-12-18,5652.52,9,dumpsters,Non-Contracted One-Time
+INV-11442,,PROP-1080,VEND-506,Waste Management,2025-03-27,1822.69,10,dumpsters,Non-Contracted One-Time
+INV-11443,,PROP-1068,VEND-509,Waste Management,2025-07-12,3651.69,5,dumpsters,Non-Contracted One-Time
+INV-11444,,PROP-1077,VEND-507,HVAC Maintenance,2026-06-05,14959.48,217590,gross_sqft,Non-Contracted Emergency
+INV-11445,,PROP-1061,VEND-507,HVAC Maintenance,2024-12-15,14253.93,308366,gross_sqft,Non-Contracted Emergency
+INV-11446,,PROP-1033,VEND-502,HVAC Maintenance,2024-09-25,2653.41,320334,gross_sqft,Non-Contracted One-Time
+INV-11447,,PROP-1090,VEND-508,Janitorial Services,2025-04-20,9256.06,227819,gross_sqft,Non-Contracted One-Time
+INV-11448,,PROP-1034,VEND-505,Elevator Maintenance,2026-01-17,2110.81,1,elevators,Non-Contracted One-Time
+INV-11449,,PROP-1081,VEND-507,HVAC Maintenance,2025-09-01,4678.38,80603,gross_sqft,Non-Contracted Emergency
+INV-11450,,PROP-1037,VEND-501,Janitorial Services,2024-10-15,16299.14,140472,gross_sqft,Non-Contracted Emergency
+INV-11451,,PROP-1067,VEND-514,Snow Removal,2025-11-10,6304.84,22362,snow_service_sqft,Non-Contracted Emergency
+INV-11452,,PROP-1021,VEND-508,Janitorial Services,2025-08-23,8816.32,60000,gross_sqft,Non-Contracted One-Time
+INV-11453,,PROP-1094,VEND-516,Snow Removal,2024-11-18,20354.83,12692,snow_service_sqft,Non-Contracted Emergency
+INV-11454,,PROP-1078,VEND-509,Waste Management,2025-07-25,1903.91,8,dumpsters,Non-Contracted One-Time
+INV-11455,,PROP-1037,VEND-520,Waste Management,2024-11-08,1575.06,3,dumpsters,Non-Contracted One-Time
+INV-11456,,PROP-1055,VEND-510,Elevator Maintenance,2024-12-02,3569.01,1,elevators,Non-Contracted One-Time
+INV-11457,,PROP-1049,VEND-518,Elevator Maintenance,2025-07-24,13872.54,8,elevators,Non-Contracted Emergency
+INV-11458,,PROP-1051,VEND-517,Waste Management,2025-01-20,8120.34,2,dumpsters,Non-Contracted One-Time
+INV-11459,,PROP-1041,VEND-519,HVAC Maintenance,2026-03-17,5222.47,367276,gross_sqft,Non-Contracted One-Time
+INV-11460,,PROP-1011,VEND-514,Snow Removal,2024-11-25,6019.16,23052,snow_service_sqft,Non-Contracted One-Time
+INV-11461,,PROP-1004,VEND-514,Snow Removal,2024-11-29,2734.33,48147,snow_service_sqft,Non-Contracted One-Time
+INV-11462,,PROP-1049,VEND-506,Waste Management,2025-09-07,15284.24,11,dumpsters,Non-Contracted Emergency
+INV-11463,,PROP-1083,VEND-506,Waste Management,2025-08-24,3928.16,3,dumpsters,Non-Contracted One-Time
+INV-11464,,PROP-1050,VEND-509,Waste Management,2025-06-29,4873.69,8,dumpsters,Non-Contracted One-Time
+INV-11465,,PROP-1064,VEND-513,Snow Removal,2025-01-20,1613.74,36603,snow_service_sqft,Non-Contracted One-Time
+INV-11466,,PROP-1100,VEND-501,HVAC Maintenance,2025-11-09,4031.0,165002,gross_sqft,Non-Contracted One-Time
+INV-11467,,PROP-1032,VEND-505,Elevator Maintenance,2026-01-02,8455.65,2,elevators,Non-Contracted One-Time
+INV-11468,,PROP-1003,VEND-507,HVAC Maintenance,2025-01-23,1250.44,449398,gross_sqft,Non-Contracted One-Time
+INV-11469,,PROP-1094,VEND-513,Snow Removal,2025-02-01,19839.19,12692,snow_service_sqft,Non-Contracted Emergency
+INV-11470,,PROP-1094,VEND-507,HVAC Maintenance,2025-12-26,4409.46,80842,gross_sqft,Non-Contracted One-Time
+INV-11471,,PROP-1049,VEND-506,Waste Management,2025-06-21,5447.87,11,dumpsters,Non-Contracted Emergency
+INV-11472,,PROP-1073,VEND-510,Elevator Maintenance,2026-01-29,6527.67,4,elevators,Non-Contracted Emergency
+INV-11473,,PROP-1081,VEND-515,Landscaping,2025-05-23,9231.93,24195,landscaped_sqft,Non-Contracted One-Time
+INV-11474,,PROP-1098,VEND-519,Elevator Maintenance,2025-02-08,3082.36,2,elevators,Non-Contracted One-Time
+INV-11475,,PROP-1010,VEND-503,Janitorial Services,2025-04-05,11808.85,138485,gross_sqft,Non-Contracted Emergency
+INV-11476,,PROP-1022,VEND-501,Janitorial Services,2025-12-24,13503.16,179561,gross_sqft,Non-Contracted Emergency
+INV-11477,,PROP-1084,VEND-518,Janitorial Services,2025-02-16,1019.38,368779,gross_sqft,Non-Contracted One-Time
+INV-11478,,PROP-1061,VEND-513,Landscaping,2025-09-07,6230.31,24394,landscaped_sqft,Non-Contracted One-Time
+INV-11479,,PROP-1008,VEND-507,HVAC Maintenance,2025-02-14,5644.9,194987,gross_sqft,Non-Contracted One-Time
+INV-11480,,PROP-1006,VEND-516,Snow Removal,2025-03-12,15137.21,23077,snow_service_sqft,Non-Contracted Emergency
+INV-11481,,PROP-1048,VEND-507,HVAC Maintenance,2024-11-27,9778.3,454103,gross_sqft,Non-Contracted One-Time
+INV-11482,,PROP-1056,VEND-513,Snow Removal,2024-12-05,9463.34,43349,snow_service_sqft,Non-Contracted One-Time
+INV-11483,,PROP-1037,VEND-508,Janitorial Services,2025-10-13,14004.75,140472,gross_sqft,Non-Contracted Emergency
+INV-11484,,PROP-1059,VEND-508,Janitorial Services,2025-01-11,18458.45,272479,gross_sqft,Non-Contracted Emergency
+INV-11485,,PROP-1051,VEND-504,Landscaping,2024-09-25,15917.86,9195,landscaped_sqft,Non-Contracted Emergency
+INV-11486,,PROP-1052,VEND-504,Snow Removal,2025-02-13,1939.61,20753,snow_service_sqft,Non-Contracted One-Time
+INV-11487,,PROP-1094,VEND-506,Waste Management,2025-04-26,8901.82,2,dumpsters,Non-Contracted One-Time
+INV-11488,,PROP-1072,VEND-510,Elevator Maintenance,2026-01-27,5404.86,3,elevators,Non-Contracted One-Time
+INV-11489,,PROP-1043,VEND-518,Elevator Maintenance,2025-12-03,7960.84,1,elevators,Non-Contracted One-Time
+INV-11490,,PROP-1003,VEND-518,Janitorial Services,2024-10-11,22594.96,449398,gross_sqft,Non-Contracted Emergency
+INV-11491,,PROP-1087,VEND-503,Janitorial Services,2026-05-19,6265.33,254294,gross_sqft,Non-Contracted One-Time
+INV-11492,,PROP-1051,VEND-513,Snow Removal,2024-12-09,8144.9,17290,snow_service_sqft,Non-Contracted One-Time
+INV-11493,,PROP-1075,VEND-506,Waste Management,2026-01-24,5070.51,2,dumpsters,Non-Contracted Emergency
+INV-11494,,PROP-1071,VEND-509,Waste Management,2024-11-09,9162.58,5,dumpsters,Non-Contracted Emergency
+INV-11495,,PROP-1099,VEND-502,HVAC Maintenance,2025-12-16,2950.47,100918,gross_sqft,Non-Contracted One-Time
+INV-11496,,PROP-1030,VEND-519,HVAC Maintenance,2026-06-28,9279.53,388536,gross_sqft,Non-Contracted One-Time
+INV-11497,,PROP-1077,VEND-520,Waste Management,2024-10-11,3952.99,3,dumpsters,Non-Contracted One-Time
+INV-11498,,PROP-1008,VEND-509,Landscaping,2025-09-11,14274.54,30546,landscaped_sqft,Non-Contracted Emergency
+INV-11499,,PROP-1098,VEND-501,Janitorial Services,2026-07-31,4425.35,84245,gross_sqft,Non-Contracted One-Time
+INV-11500,,PROP-1063,VEND-506,Waste Management,2026-05-29,9785.6,4,dumpsters,Non-Contracted One-Time
+INV-11501,,PROP-1019,VEND-506,Waste Management,2025-02-06,21767.32,2,dumpsters,Non-Contracted Emergency
+INV-11502,,PROP-1095,VEND-519,HVAC Maintenance,2024-11-14,7907.13,213864,gross_sqft,Non-Contracted Emergency
+INV-11503,,PROP-1014,VEND-518,Elevator Maintenance,2025-12-22,4950.64,3,elevators,Non-Contracted One-Time
+INV-11504,,PROP-1005,VEND-506,Waste Management,2024-11-27,2212.6,5,dumpsters,Non-Contracted One-Time
+INV-11505,,PROP-1016,VEND-520,Waste Management,2025-11-18,7388.36,2,dumpsters,Non-Contracted Emergency
+INV-11506,,PROP-1017,VEND-518,Janitorial Services,2025-04-06,18450.4,491366,gross_sqft,Non-Contracted Emergency
+INV-11507,,PROP-1049,VEND-501,Janitorial Services,2026-03-13,1979.54,450367,gross_sqft,Non-Contracted One-Time
+INV-11508,,PROP-1046,VEND-518,Elevator Maintenance,2026-04-05,797.57,5,elevators,Non-Contracted One-Time
+INV-11509,,PROP-1034,VEND-508,Janitorial Services,2025-11-15,9796.33,60000,gross_sqft,Non-Contracted One-Time
+INV-11510,,PROP-1050,VEND-501,HVAC Maintenance,2026-08-02,12304.25,481392,gross_sqft,Non-Contracted Emergency
+INV-11511,,PROP-1005,VEND-502,HVAC Maintenance,2024-11-10,9025.92,304058,gross_sqft,Non-Contracted Emergency
+INV-11512,,PROP-1083,VEND-520,Waste Management,2025-11-04,14545.11,3,dumpsters,Non-Contracted Emergency
+INV-11513,,PROP-1029,VEND-501,Janitorial Services,2024-12-04,9002.09,397105,gross_sqft,Non-Contracted One-Time
+INV-11514,,PROP-1051,VEND-517,Waste Management,2025-02-16,2386.75,2,dumpsters,Non-Contracted One-Time
+INV-11515,,PROP-1086,VEND-509,Landscaping,2025-08-30,9169.68,18136,landscaped_sqft,Non-Contracted One-Time
+INV-11516,,PROP-1099,VEND-509,Waste Management,2024-11-19,7365.87,2,dumpsters,Non-Contracted One-Time
+INV-11517,,PROP-1026,VEND-507,HVAC Maintenance,2024-09-15,1929.81,84883,gross_sqft,Non-Contracted One-Time
+INV-11518,,PROP-1095,VEND-507,HVAC Maintenance,2024-12-26,8024.16,213864,gross_sqft,Non-Contracted One-Time
+INV-11519,,PROP-1005,VEND-501,Janitorial Services,2025-12-06,9461.58,304058,gross_sqft,Non-Contracted One-Time
+INV-11520,,PROP-1005,VEND-505,Elevator Maintenance,2024-10-08,2576.92,3,elevators,Non-Contracted One-Time
+INV-11521,,PROP-1018,VEND-509,Landscaping,2026-05-09,4086.79,21969,landscaped_sqft,Non-Contracted One-Time
+INV-11522,,PROP-1064,VEND-506,Waste Management,2025-09-15,20903.15,4,dumpsters,Non-Contracted Emergency
+INV-11523,,PROP-1090,VEND-506,Waste Management,2026-01-25,17276.06,4,dumpsters,Non-Contracted Emergency
+INV-11524,,PROP-1097,VEND-513,Landscaping,2025-08-10,1577.11,31001,landscaped_sqft,Non-Contracted One-Time
+INV-11525,,PROP-1046,VEND-509,Landscaping,2026-05-03,6578.46,34196,landscaped_sqft,Non-Contracted Emergency
+INV-11526,,PROP-1082,VEND-518,Janitorial Services,2026-06-12,3190.86,186723,gross_sqft,Non-Contracted One-Time
+INV-11527,,PROP-1054,VEND-506,Waste Management,2024-11-29,8156.43,8,dumpsters,Non-Contracted One-Time
+INV-11528,,PROP-1083,VEND-519,Elevator Maintenance,2024-12-16,13920.91,2,elevators,Non-Contracted Emergency
+INV-11529,,PROP-1095,VEND-506,Waste Management,2026-06-11,4718.98,4,dumpsters,Non-Contracted One-Time
+INV-11530,,PROP-1078,VEND-507,HVAC Maintenance,2025-11-05,2512.78,480088,gross_sqft,Non-Contracted One-Time
+INV-11531,,PROP-1049,VEND-504,Snow Removal,2025-03-20,8635.26,38278,snow_service_sqft,Non-Contracted One-Time
+INV-11532,,PROP-1024,VEND-518,Janitorial Services,2025-10-28,9125.94,74598,gross_sqft,Non-Contracted One-Time
+INV-11533,,PROP-1034,VEND-520,Waste Management,2024-09-08,9426.36,2,dumpsters,Non-Contracted One-Time
+INV-11534,,PROP-1039,VEND-516,Snow Removal,2025-02-05,8009.85,26554,snow_service_sqft,Non-Contracted One-Time
+INV-11535,,PROP-1068,VEND-516,Snow Removal,2025-02-22,9612.03,35105,snow_service_sqft,Non-Contracted One-Time
+INV-11536,,PROP-1045,VEND-519,HVAC Maintenance,2025-03-17,6354.55,166266,gross_sqft,Non-Contracted One-Time
+INV-11537,,PROP-1020,VEND-519,HVAC Maintenance,2025-01-10,9424.22,474892,gross_sqft,Non-Contracted One-Time
+INV-11538,,PROP-1062,VEND-519,Elevator Maintenance,2025-07-23,5414.13,4,elevators,Non-Contracted One-Time
+INV-11539,,PROP-1058,VEND-502,HVAC Maintenance,2026-01-30,1624.54,300014,gross_sqft,Non-Contracted One-Time
+INV-11540,,PROP-1034,VEND-508,Janitorial Services,2026-03-21,2011.01,60000,gross_sqft,Non-Contracted One-Time
+INV-11541,,PROP-1086,VEND-501,HVAC Maintenance,2025-11-22,3253.84,228289,gross_sqft,Non-Contracted Emergency
+INV-11542,,PROP-1073,VEND-501,HVAC Maintenance,2026-04-09,4132.85,356653,gross_sqft,Non-Contracted One-Time
+INV-11543,,PROP-1020,VEND-519,HVAC Maintenance,2026-06-12,6499.27,474892,gross_sqft,Non-Contracted One-Time
+INV-11544,,PROP-1053,VEND-502,HVAC Maintenance,2025-07-02,2341.37,187051,gross_sqft,Non-Contracted One-Time
+INV-11545,,PROP-1032,VEND-519,Elevator Maintenance,2025-05-25,6762.95,2,elevators,Non-Contracted One-Time
+INV-11546,,PROP-1047,VEND-506,Waste Management,2026-06-16,24665.55,9,dumpsters,Non-Contracted Emergency
+INV-11547,,PROP-1032,VEND-501,HVAC Maintenance,2024-12-19,1847.44,79505,gross_sqft,Non-Contracted One-Time
+INV-11548,,PROP-1036,VEND-501,HVAC Maintenance,2026-01-20,21581.72,132044,gross_sqft,Non-Contracted Emergency
+INV-11549,,PROP-1026,VEND-501,HVAC Maintenance,2026-01-16,8056.69,84883,gross_sqft,Non-Contracted One-Time
+INV-11550,,PROP-1024,VEND-504,Landscaping,2025-04-04,7029.7,11180,landscaped_sqft,Non-Contracted One-Time
+INV-11551,,PROP-1037,VEND-518,Janitorial Services,2025-02-12,2208.16,140472,gross_sqft,Non-Contracted One-Time
+INV-11552,,PROP-1022,VEND-501,HVAC Maintenance,2024-12-30,24470.15,179561,gross_sqft,Non-Contracted Emergency
+INV-11553,,PROP-1100,VEND-504,Landscaping,2025-05-19,9302.54,13622,landscaped_sqft,Non-Contracted One-Time
+INV-11554,,PROP-1073,VEND-501,HVAC Maintenance,2026-02-13,14258.38,356653,gross_sqft,Non-Contracted Emergency
+INV-11555,,PROP-1057,VEND-506,Waste Management,2025-04-11,3648.95,8,dumpsters,Non-Contracted Emergency
+INV-11556,,PROP-1025,VEND-502,HVAC Maintenance,2025-06-02,9020.66,187090,gross_sqft,Non-Contracted Emergency
+INV-11557,,PROP-1047,VEND-507,HVAC Maintenance,2025-12-23,19394.28,474147,gross_sqft,Non-Contracted Emergency
+INV-11558,,PROP-1068,VEND-513,Snow Removal,2025-03-17,2875.88,35105,snow_service_sqft,Non-Contracted One-Time
+INV-11559,,PROP-1057,VEND-517,Waste Management,2025-10-08,5263.68,8,dumpsters,Non-Contracted Emergency
+INV-11560,,PROP-1083,VEND-514,Snow Removal,2025-03-30,9560.74,21152,snow_service_sqft,Non-Contracted One-Time
+INV-11561,,PROP-1046,VEND-520,Waste Management,2026-05-04,7597.25,7,dumpsters,Non-Contracted One-Time
+INV-11562,,PROP-1068,VEND-519,Elevator Maintenance,2025-11-14,2397.35,3,elevators,Non-Contracted One-Time
+INV-11563,,PROP-1033,VEND-506,Waste Management,2025-12-05,6679.48,5,dumpsters,Non-Contracted Emergency
+INV-11564,,PROP-1081,VEND-513,Snow Removal,2026-02-26,10749.57,18585,snow_service_sqft,Non-Contracted Emergency
+INV-11565,,PROP-1093,VEND-507,HVAC Maintenance,2025-11-14,20399.72,104112,gross_sqft,Non-Contracted Emergency
+INV-11566,,PROP-1027,VEND-507,HVAC Maintenance,2025-09-16,6190.87,208075,gross_sqft,Non-Contracted Emergency
+INV-11567,,PROP-1011,VEND-501,HVAC Maintenance,2025-08-03,7702.99,72892,gross_sqft,Non-Contracted Emergency
+INV-11568,,PROP-1053,VEND-503,Janitorial Services,2026-03-30,1129.23,187051,gross_sqft,Non-Contracted One-Time
+INV-11569,,PROP-1061,VEND-502,HVAC Maintenance,2024-12-15,15341.09,308366,gross_sqft,Non-Contracted Emergency
+INV-11570,,PROP-1004,VEND-506,Waste Management,2026-04-11,8980.31,6,dumpsters,Non-Contracted One-Time
+INV-11571,,PROP-1008,VEND-518,Elevator Maintenance,2025-07-25,2382.43,2,elevators,Non-Contracted One-Time
+INV-11572,,PROP-1015,VEND-504,Snow Removal,2025-11-06,5623.7,16947,snow_service_sqft,Non-Contracted Emergency
+INV-11573,,PROP-1057,VEND-513,Snow Removal,2025-12-17,3201.48,205373,snow_service_sqft,Non-Contracted One-Time
+INV-11574,,PROP-1054,VEND-501,Janitorial Services,2025-08-12,6625.37,472704,gross_sqft,Non-Contracted One-Time
+INV-11575,,PROP-1037,VEND-519,HVAC Maintenance,2025-07-06,9042.82,140472,gross_sqft,Non-Contracted Emergency
+INV-11576,,PROP-1076,VEND-508,Janitorial Services,2026-01-19,6317.05,145197,gross_sqft,Non-Contracted One-Time
+INV-11577,,PROP-1035,VEND-519,Elevator Maintenance,2026-01-19,8562.39,1,elevators,Non-Contracted One-Time
+INV-11578,,PROP-1095,VEND-507,HVAC Maintenance,2026-05-26,1476.06,213864,gross_sqft,Non-Contracted One-Time
+INV-11579,,PROP-1067,VEND-509,Waste Management,2024-12-17,24857.89,2,dumpsters,Non-Contracted Emergency
+INV-11580,,PROP-1059,VEND-510,Elevator Maintenance,2025-02-22,1336.16,4,elevators,Non-Contracted One-Time
+INV-11581,,PROP-1027,VEND-506,Waste Management,2024-10-24,2967.03,4,dumpsters,Non-Contracted One-Time
+INV-11582,,PROP-1075,VEND-507,HVAC Maintenance,2024-11-16,3005.41,65069,gross_sqft,Non-Contracted One-Time
+INV-11583,,PROP-1018,VEND-520,Waste Management,2025-06-04,7137.32,8,dumpsters,Non-Contracted One-Time
+INV-11584,,PROP-1100,VEND-504,Snow Removal,2025-01-08,3533.66,24471,snow_service_sqft,Non-Contracted One-Time
+INV-11585,,PROP-1088,VEND-513,Snow Removal,2025-12-02,17701.18,30607,snow_service_sqft,Non-Contracted Emergency
+INV-11586,,PROP-1041,VEND-519,HVAC Maintenance,2026-07-10,5155.99,367276,gross_sqft,Non-Contracted One-Time
+INV-11587,,PROP-1093,VEND-519,Elevator Maintenance,2025-04-20,5019.59,1,elevators,Non-Contracted Emergency
+INV-11588,,PROP-1011,VEND-518,Elevator Maintenance,2026-03-26,8437.65,2,elevators,Non-Contracted One-Time
+INV-11589,,PROP-1002,VEND-510,Elevator Maintenance,2024-11-19,4653.18,6,elevators,Non-Contracted Emergency
+INV-11590,,PROP-1040,VEND-502,HVAC Maintenance,2025-12-24,8275.86,251013,gross_sqft,Non-Contracted One-Time
+INV-11591,,PROP-1044,VEND-502,HVAC Maintenance,2026-04-28,19755.26,192473,gross_sqft,Non-Contracted Emergency
+INV-11592,,PROP-1039,VEND-508,Janitorial Services,2025-12-09,6725.25,167748,gross_sqft,Non-Contracted One-Time
+INV-11593,,PROP-1006,VEND-502,HVAC Maintenance,2025-04-13,9208.62,71321,gross_sqft,Non-Contracted One-Time
+INV-11594,,PROP-1100,VEND-509,Landscaping,2025-10-15,2285.56,13622,landscaped_sqft,Non-Contracted One-Time
+INV-11595,,PROP-1079,VEND-507,HVAC Maintenance,2026-04-15,17264.43,326420,gross_sqft,Non-Contracted Emergency
+INV-11596,,PROP-1027,VEND-506,Waste Management,2025-05-05,3364.93,4,dumpsters,Non-Contracted Emergency
+INV-11597,,PROP-1071,VEND-518,Janitorial Services,2026-07-10,5543.41,210123,gross_sqft,Non-Contracted One-Time
+INV-11598,,PROP-1028,VEND-501,HVAC Maintenance,2025-08-29,12492.42,167314,gross_sqft,Non-Contracted Emergency
+INV-11599,,PROP-1034,VEND-516,Snow Removal,2025-11-26,8996.96,30514,snow_service_sqft,Non-Contracted Emergency
+INV-11600,,PROP-1064,VEND-519,Elevator Maintenance,2025-03-18,9468.13,2,elevators,Non-Contracted Emergency
+INV-11601,,PROP-1022,VEND-513,Snow Removal,2026-02-14,4618.87,41020,snow_service_sqft,Non-Contracted One-Time
+INV-11602,,PROP-1020,VEND-505,Elevator Maintenance,2025-04-13,1594.29,4,elevators,Non-Contracted One-Time
+INV-11603,,PROP-1078,VEND-514,Snow Removal,2024-11-07,5555.25,106423,snow_service_sqft,Non-Contracted One-Time
+INV-11604,,PROP-1012,VEND-520,Waste Management,2025-10-07,11643.48,4,dumpsters,Non-Contracted Emergency
+INV-11605,,PROP-1050,VEND-517,Waste Management,2026-01-21,7525.52,8,dumpsters,Non-Contracted Emergency
+INV-11606,,PROP-1091,VEND-508,Janitorial Services,2026-05-04,3235.8,408623,gross_sqft,Non-Contracted One-Time
+INV-11607,,PROP-1013,VEND-519,HVAC Maintenance,2025-07-10,21756.41,397898,gross_sqft,Non-Contracted Emergency
+INV-11608,,PROP-1099,VEND-501,HVAC Maintenance,2025-02-18,2279.77,100918,gross_sqft,Non-Contracted One-Time
+INV-11609,,PROP-1004,VEND-501,HVAC Maintenance,2026-07-15,5008.71,317717,gross_sqft,Non-Contracted One-Time
+INV-11610,,PROP-1001,VEND-507,HVAC Maintenance,2024-11-18,6755.95,132005,gross_sqft,Non-Contracted Emergency
+INV-11611,,PROP-1027,VEND-507,HVAC Maintenance,2025-12-30,6040.01,208075,gross_sqft,Non-Contracted One-Time
+INV-11612,,PROP-1061,VEND-501,HVAC Maintenance,2024-10-17,8279.8,308366,gross_sqft,Non-Contracted One-Time
+INV-11613,,PROP-1066,VEND-509,Waste Management,2026-02-20,5279.89,10,dumpsters,Non-Contracted One-Time
+INV-11614,,PROP-1072,VEND-505,Elevator Maintenance,2025-07-09,8136.98,3,elevators,Non-Contracted One-Time
+INV-11615,,PROP-1046,VEND-516,Snow Removal,2026-03-13,8661.47,30656,snow_service_sqft,Non-Contracted Emergency
+INV-11616,,PROP-1038,VEND-501,Janitorial Services,2025-08-28,3360.77,397828,gross_sqft,Non-Contracted One-Time
+INV-11617,,PROP-1061,VEND-513,Snow Removal,2024-12-25,8938.62,57216,snow_service_sqft,Non-Contracted Emergency
+INV-11618,,PROP-1041,VEND-510,Elevator Maintenance,2025-10-26,8634.52,5,elevators,Non-Contracted One-Time
+INV-11619,,PROP-1001,VEND-519,HVAC Maintenance,2024-10-02,2821.49,132005,gross_sqft,Non-Contracted One-Time
+INV-11620,,PROP-1095,VEND-517,Waste Management,2025-03-31,7571.47,4,dumpsters,Non-Contracted One-Time
+INV-11621,,PROP-1063,VEND-506,Waste Management,2025-06-08,22297.17,4,dumpsters,Non-Contracted Emergency
+INV-11622,,PROP-1024,VEND-520,Waste Management,2026-02-22,2162.05,2,dumpsters,Non-Contracted One-Time
+INV-11623,,PROP-1090,VEND-508,Janitorial Services,2025-10-06,6096.9,227819,gross_sqft,Non-Contracted One-Time
+INV-11624,,PROP-1081,VEND-503,Janitorial Services,2024-10-13,6005.41,80603,gross_sqft,Non-Contracted One-Time
+INV-11625,,PROP-1018,VEND-506,Waste Management,2025-11-18,8055.66,8,dumpsters,Non-Contracted One-Time
+INV-11626,,PROP-1039,VEND-517,Waste Management,2025-06-23,1546.81,4,dumpsters,Non-Contracted One-Time
+INV-11627,,PROP-1074,VEND-509,Waste Management,2025-12-22,17980.31,2,dumpsters,Non-Contracted Emergency
+INV-11628,,PROP-1082,VEND-503,Janitorial Services,2025-07-08,5124.84,186723,gross_sqft,Non-Contracted One-Time
+INV-11629,,PROP-1063,VEND-518,Janitorial Services,2024-10-12,7781.16,226621,gross_sqft,Non-Contracted Emergency
+INV-11630,,PROP-1093,VEND-519,HVAC Maintenance,2025-07-11,548.36,104112,gross_sqft,Non-Contracted One-Time
+INV-11631,,PROP-1089,VEND-506,Waste Management,2025-05-16,6029.81,2,dumpsters,Non-Contracted Emergency
+INV-11632,,PROP-1086,VEND-509,Waste Management,2024-11-28,7275.37,4,dumpsters,Non-Contracted One-Time
+INV-11633,,PROP-1057,VEND-519,Elevator Maintenance,2026-04-23,23201.72,6,elevators,Non-Contracted Emergency
+INV-11634,,PROP-1083,VEND-507,HVAC Maintenance,2025-05-13,20857.6,146745,gross_sqft,Non-Contracted Emergency
+INV-11635,,PROP-1069,VEND-504,Landscaping,2025-05-26,9241.84,8484,landscaped_sqft,Non-Contracted One-Time
+INV-11636,,PROP-1007,VEND-519,HVAC Maintenance,2026-07-28,8821.36,154905,gross_sqft,Non-Contracted One-Time
+INV-11637,,PROP-1061,VEND-502,HVAC Maintenance,2025-05-15,1789.06,308366,gross_sqft,Non-Contracted One-Time
+INV-11638,,PROP-1087,VEND-501,Janitorial Services,2025-07-02,5883.32,254294,gross_sqft,Non-Contracted One-Time
+INV-11639,,PROP-1074,VEND-513,Snow Removal,2025-11-22,1412.4,71905,snow_service_sqft,Non-Contracted One-Time
+INV-11640,,PROP-1014,VEND-518,Elevator Maintenance,2025-12-24,3864.84,3,elevators,Non-Contracted One-Time
+INV-11641,,PROP-1004,VEND-520,Waste Management,2024-09-29,9169.3,6,dumpsters,Non-Contracted One-Time
+INV-11642,,PROP-1045,VEND-505,Elevator Maintenance,2025-01-22,16534.59,3,elevators,Non-Contracted Emergency
+INV-11643,,PROP-1015,VEND-507,HVAC Maintenance,2025-01-09,16659.57,351358,gross_sqft,Non-Contracted Emergency
+INV-11644,,PROP-1070,VEND-506,Waste Management,2025-10-08,1696.39,4,dumpsters,Non-Contracted One-Time
+INV-11645,,PROP-1079,VEND-515,Landscaping,2024-10-26,1304.26,34688,landscaped_sqft,Non-Contracted One-Time
+INV-11646,,PROP-1049,VEND-506,Waste Management,2025-08-08,16075.47,11,dumpsters,Non-Contracted Emergency
+INV-11647,,PROP-1033,VEND-516,Snow Removal,2024-11-02,1653.71,74923,snow_service_sqft,Non-Contracted One-Time
+INV-11648,,PROP-1055,VEND-504,Snow Removal,2025-03-29,5404.51,64083,snow_service_sqft,Non-Contracted One-Time
+INV-11649,,PROP-1048,VEND-509,Waste Management,2025-04-17,9003.0,11,dumpsters,Non-Contracted One-Time
+INV-11650,,PROP-1063,VEND-507,HVAC Maintenance,2024-09-07,8153.36,226621,gross_sqft,Non-Contracted One-Time
+INV-11651,,PROP-1008,VEND-501,HVAC Maintenance,2024-09-01,1953.71,194987,gross_sqft,Non-Contracted One-Time
+INV-11652,,PROP-1003,VEND-514,Snow Removal,2025-03-29,1484.27,39050,snow_service_sqft,Non-Contracted One-Time
+INV-11653,,PROP-1044,VEND-513,Snow Removal,2025-01-03,9598.32,63694,snow_service_sqft,Non-Contracted Emergency
+INV-11654,,PROP-1016,VEND-502,HVAC Maintenance,2026-03-14,2972.58,80426,gross_sqft,Non-Contracted One-Time
+INV-11655,,PROP-1096,VEND-504,Landscaping,2026-06-14,705.75,38066,landscaped_sqft,Non-Contracted One-Time
+INV-11656,,PROP-1099,VEND-510,Elevator Maintenance,2025-02-22,14253.33,1,elevators,Non-Contracted Emergency
+INV-11657,,PROP-1014,VEND-519,HVAC Maintenance,2025-06-24,3249.77,319105,gross_sqft,Non-Contracted One-Time
+INV-11658,,PROP-1037,VEND-516,Snow Removal,2024-12-19,13207.2,18720,snow_service_sqft,Non-Contracted Emergency
+INV-11659,,PROP-1046,VEND-507,HVAC Maintenance,2025-12-13,1641.2,401206,gross_sqft,Non-Contracted One-Time
+INV-11660,,PROP-1048,VEND-504,Snow Removal,2025-11-30,905.0,56404,snow_service_sqft,Non-Contracted One-Time
+INV-11661,,PROP-1085,VEND-520,Waste Management,2025-12-14,3130.59,9,dumpsters,Non-Contracted One-Time
+INV-11662,,PROP-1066,VEND-503,Janitorial Services,2025-08-24,9074.23,448498,gross_sqft,Non-Contracted One-Time
+INV-11663,,PROP-1014,VEND-514,Snow Removal,2025-02-03,3842.74,65332,snow_service_sqft,Non-Contracted One-Time
+INV-11664,,PROP-1060,VEND-503,Janitorial Services,2025-06-13,7957.13,413229,gross_sqft,Non-Contracted One-Time
+INV-11665,,PROP-1095,VEND-506,Waste Management,2026-06-23,5095.57,4,dumpsters,Non-Contracted One-Time
+INV-11666,,PROP-1014,VEND-510,Elevator Maintenance,2026-04-13,7230.75,3,elevators,Non-Contracted One-Time
+INV-11667,,PROP-1097,VEND-518,Elevator Maintenance,2025-01-11,7128.8,3,elevators,Non-Contracted One-Time
+INV-11668,,PROP-1014,VEND-513,Snow Removal,2024-11-09,926.83,65332,snow_service_sqft,Non-Contracted One-Time
+INV-11669,,PROP-1068,VEND-501,HVAC Maintenance,2026-07-14,1509.09,269205,gross_sqft,Non-Contracted One-Time
+INV-11670,,PROP-1003,VEND-509,Landscaping,2025-05-01,1501.6,27006,landscaped_sqft,Non-Contracted One-Time
+INV-11671,,PROP-1008,VEND-519,Elevator Maintenance,2025-11-05,9262.57,2,elevators,Non-Contracted One-Time
+INV-11672,,PROP-1043,VEND-501,HVAC Maintenance,2024-11-14,12713.63,107036,gross_sqft,Non-Contracted Emergency
+INV-11673,,PROP-1020,VEND-505,Elevator Maintenance,2025-02-26,3551.01,4,elevators,Non-Contracted One-Time
+INV-11674,,PROP-1033,VEND-503,Janitorial Services,2025-03-20,2898.7,320334,gross_sqft,Non-Contracted One-Time
+INV-11675,,PROP-1095,VEND-503,Janitorial Services,2025-02-13,4623.6,213864,gross_sqft,Non-Contracted One-Time
+INV-11676,,PROP-1058,VEND-506,Waste Management,2026-04-20,730.31,5,dumpsters,Non-Contracted One-Time
+INV-11677,,PROP-1038,VEND-501,HVAC Maintenance,2025-01-22,8986.26,397828,gross_sqft,Non-Contracted One-Time
+INV-11678,,PROP-1004,VEND-504,Landscaping,2025-08-15,2260.39,27978,landscaped_sqft,Non-Contracted One-Time
+INV-11679,,PROP-1059,VEND-520,Waste Management,2025-03-14,8407.83,5,dumpsters,Non-Contracted One-Time
+INV-11680,,PROP-1039,VEND-513,Landscaping,2025-09-01,6375.55,19226,landscaped_sqft,Non-Contracted One-Time
+INV-11681,,PROP-1058,VEND-501,HVAC Maintenance,2025-11-24,4561.36,300014,gross_sqft,Non-Contracted One-Time
+INV-11682,,PROP-1020,VEND-501,HVAC Maintenance,2025-01-09,7932.68,474892,gross_sqft,Non-Contracted One-Time
+INV-11683,,PROP-1092,VEND-502,HVAC Maintenance,2024-10-23,16232.77,471520,gross_sqft,Non-Contracted Emergency
+INV-11684,,PROP-1022,VEND-507,HVAC Maintenance,2025-05-16,11589.38,179561,gross_sqft,Non-Contracted Emergency
+INV-11685,,PROP-1046,VEND-509,Waste Management,2025-06-22,4645.1,7,dumpsters,Non-Contracted Emergency
+INV-11686,,PROP-1042,VEND-517,Waste Management,2025-10-14,6377.13,4,dumpsters,Non-Contracted One-Time
+INV-11687,,PROP-1057,VEND-520,Waste Management,2025-05-28,6705.7,8,dumpsters,Non-Contracted One-Time
+INV-11688,,PROP-1096,VEND-509,Landscaping,2025-08-09,22536.62,38066,landscaped_sqft,Non-Contracted Emergency
+INV-11689,,PROP-1035,VEND-507,HVAC Maintenance,2026-07-12,23071.03,72606,gross_sqft,Non-Contracted Emergency
+INV-11690,,PROP-1022,VEND-504,Snow Removal,2024-11-12,23897.97,41020,snow_service_sqft,Non-Contracted Emergency
+INV-11691,,PROP-1049,VEND-505,Elevator Maintenance,2026-03-19,5048.33,8,elevators,Non-Contracted One-Time
+INV-11692,,PROP-1087,VEND-505,Elevator Maintenance,2024-10-07,13925.13,4,elevators,Non-Contracted Emergency
+INV-11693,,PROP-1035,VEND-518,Janitorial Services,2025-07-08,20193.92,72606,gross_sqft,Non-Contracted Emergency
+INV-11694,,PROP-1045,VEND-501,HVAC Maintenance,2024-09-27,7849.33,166266,gross_sqft,Non-Contracted One-Time
+INV-11695,,PROP-1073,VEND-513,Snow Removal,2026-03-20,5080.65,11610,snow_service_sqft,Non-Contracted One-Time
+INV-11696,,PROP-1032,VEND-503,Janitorial Services,2025-11-15,7162.71,79505,gross_sqft,Non-Contracted One-Time
+INV-11697,,PROP-1045,VEND-501,HVAC Maintenance,2026-05-24,9834.08,166266,gross_sqft,Non-Contracted One-Time
+INV-11698,,PROP-1023,VEND-519,HVAC Maintenance,2024-10-30,2762.62,324035,gross_sqft,Non-Contracted One-Time
+INV-11699,,PROP-1067,VEND-519,HVAC Maintenance,2026-03-04,15497.07,104589,gross_sqft,Non-Contracted Emergency
+INV-11700,,PROP-1074,VEND-502,HVAC Maintenance,2024-10-29,1227.81,97112,gross_sqft,Non-Contracted One-Time
+INV-11701,,PROP-1059,VEND-501,HVAC Maintenance,2025-07-19,10692.68,272479,gross_sqft,Non-Contracted Emergency
+INV-11702,,PROP-1059,VEND-507,HVAC Maintenance,2025-01-11,6258.18,272479,gross_sqft,Non-Contracted One-Time
+INV-11703,,PROP-1071,VEND-501,HVAC Maintenance,2024-11-18,2876.89,210123,gross_sqft,Non-Contracted One-Time
+INV-11704,,PROP-1076,VEND-516,Snow Removal,2025-11-29,7274.77,47891,snow_service_sqft,Non-Contracted One-Time
+INV-11705,,PROP-1097,VEND-517,Waste Management,2026-07-02,2819.96,6,dumpsters,Non-Contracted One-Time
+INV-11706,,PROP-1068,VEND-501,Janitorial Services,2024-10-26,3793.04,269205,gross_sqft,Non-Contracted One-Time

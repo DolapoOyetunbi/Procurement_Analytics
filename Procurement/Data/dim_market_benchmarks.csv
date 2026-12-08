@@ -1,0 +1,55 @@
+benchmark_id,city,standardized_category,benchmark_basis,benchmark_rate,benchmark_unit,benchmark_source,benchmark_date
+BM-101,Toronto,HVAC Maintenance,Building Area,0.438,$/building_sqft/year,Internal Procurement Benchmark,2026-01-15
+BM-102,Ottawa,HVAC Maintenance,Building Area,0.3894,$/building_sqft/year,Internal Procurement Benchmark,2026-01-15
+BM-103,Vancouver,HVAC Maintenance,Building Area,0.4449,$/building_sqft/year,Internal Procurement Benchmark,2026-01-15
+BM-104,Victoria,HVAC Maintenance,Building Area,0.4268,$/building_sqft/year,Internal Procurement Benchmark,2026-01-15
+BM-105,Calgary,HVAC Maintenance,Building Area,0.3955,$/building_sqft/year,Internal Procurement Benchmark,2026-01-15
+BM-106,Edmonton,HVAC Maintenance,Building Area,0.3783,$/building_sqft/year,Internal Procurement Benchmark,2026-01-15
+BM-107,Montreal,HVAC Maintenance,Building Area,0.3877,$/building_sqft/year,Internal Procurement Benchmark,2026-01-15
+BM-108,Quebec City,HVAC Maintenance,Building Area,0.375,$/building_sqft/year,Synthetic Market Calibration,2026-01-15
+BM-109,Winnipeg,HVAC Maintenance,Building Area,0.3624,$/building_sqft/year,Synthetic Market Calibration,2026-01-15
+BM-110,Toronto,Janitorial Services,Building Area,0.8615,$/building_sqft/year,Internal Procurement Benchmark,2026-01-15
+BM-111,Ottawa,Janitorial Services,Building Area,0.7929,$/building_sqft/year,Synthetic Regional Benchmark,2026-01-15
+BM-112,Vancouver,Janitorial Services,Building Area,0.8588,$/building_sqft/year,Internal Procurement Benchmark,2026-01-15
+BM-113,Victoria,Janitorial Services,Building Area,0.8023,$/building_sqft/year,Synthetic Regional Benchmark,2026-01-15
+BM-114,Calgary,Janitorial Services,Building Area,0.7462,$/building_sqft/year,Internal Procurement Benchmark,2026-01-15
+BM-115,Edmonton,Janitorial Services,Building Area,0.7475,$/building_sqft/year,Synthetic Regional Benchmark,2026-01-15
+BM-116,Montreal,Janitorial Services,Building Area,0.7448,$/building_sqft/year,Internal Procurement Benchmark,2026-01-15
+BM-117,Quebec City,Janitorial Services,Building Area,0.7381,$/building_sqft/year,Internal Procurement Benchmark,2026-01-15
+BM-118,Winnipeg,Janitorial Services,Building Area,0.6917,$/building_sqft/year,Synthetic Market Calibration,2026-01-15
+BM-119,Toronto,Landscaping,Landscaped Area,0.2011,$/landscaped_sqft/year,Synthetic Regional Benchmark,2026-01-15
+BM-120,Ottawa,Landscaping,Landscaped Area,0.1793,$/landscaped_sqft/year,Synthetic Regional Benchmark,2026-01-15
+BM-121,Vancouver,Landscaping,Landscaped Area,0.2,$/landscaped_sqft/year,Synthetic Market Calibration,2026-01-15
+BM-122,Victoria,Landscaping,Landscaped Area,0.1957,$/landscaped_sqft/year,Internal Procurement Benchmark,2026-01-15
+BM-123,Calgary,Landscaping,Landscaped Area,0.1837,$/landscaped_sqft/year,Internal Procurement Benchmark,2026-01-15
+BM-124,Edmonton,Landscaping,Landscaped Area,0.1753,$/landscaped_sqft/year,Synthetic Market Calibration,2026-01-15
+BM-125,Montreal,Landscaping,Landscaped Area,0.1736,$/landscaped_sqft/year,Synthetic Market Calibration,2026-01-15
+BM-126,Quebec City,Landscaping,Landscaped Area,0.1681,$/landscaped_sqft/year,Internal Procurement Benchmark,2026-01-15
+BM-127,Winnipeg,Landscaping,Landscaped Area,0.1625,$/landscaped_sqft/year,Synthetic Market Calibration,2026-01-15
+BM-128,Toronto,Snow Removal,Snow Service Area,0.3423,$/snow_service_sqft/year,Internal Procurement Benchmark,2026-01-15
+BM-129,Ottawa,Snow Removal,Snow Service Area,0.3151,$/snow_service_sqft/year,Synthetic Regional Benchmark,2026-01-15
+BM-130,Vancouver,Snow Removal,Snow Service Area,0.3607,$/snow_service_sqft/year,Synthetic Regional Benchmark,2026-01-15
+BM-131,Victoria,Snow Removal,Snow Service Area,0.3386,$/snow_service_sqft/year,Synthetic Regional Benchmark,2026-01-15
+BM-132,Calgary,Snow Removal,Snow Service Area,0.3186,$/snow_service_sqft/year,Internal Procurement Benchmark,2026-01-15
+BM-133,Edmonton,Snow Removal,Snow Service Area,0.3075,$/snow_service_sqft/year,Internal Procurement Benchmark,2026-01-15
+BM-134,Montreal,Snow Removal,Snow Service Area,0.3133,$/snow_service_sqft/year,Internal Procurement Benchmark,2026-01-15
+BM-135,Quebec City,Snow Removal,Snow Service Area,0.2898,$/snow_service_sqft/year,Internal Procurement Benchmark,2026-01-15
+BM-136,Winnipeg,Snow Removal,Snow Service Area,0.2867,$/snow_service_sqft/year,Internal Procurement Benchmark,2026-01-15
+BM-137,Toronto,Elevator Maintenance,Elevator Asset,19309.2042,$/elevator/year,Synthetic Market Calibration,2026-01-15
+BM-138,Ottawa,Elevator Maintenance,Elevator Asset,17650.4723,$/elevator/year,Internal Procurement Benchmark,2026-01-15
+BM-139,Vancouver,Elevator Maintenance,Elevator Asset,19307.4812,$/elevator/year,Synthetic Regional Benchmark,2026-01-15
+BM-140,Victoria,Elevator Maintenance,Elevator Asset,18224.9678,$/elevator/year,Internal Procurement Benchmark,2026-01-15
+BM-141,Calgary,Elevator Maintenance,Elevator Asset,16752.048,$/elevator/year,Synthetic Market Calibration,2026-01-15
+BM-142,Edmonton,Elevator Maintenance,Elevator Asset,16898.5328,$/elevator/year,Internal Procurement Benchmark,2026-01-15
+BM-143,Montreal,Elevator Maintenance,Elevator Asset,16393.6059,$/elevator/year,Synthetic Market Calibration,2026-01-15
+BM-144,Quebec City,Elevator Maintenance,Elevator Asset,16242.0375,$/elevator/year,Synthetic Regional Benchmark,2026-01-15
+BM-145,Winnipeg,Elevator Maintenance,Elevator Asset,16200.3209,$/elevator/year,Synthetic Market Calibration,2026-01-15
+BM-146,Toronto,Waste Management,Dumpster Count,249.2734,$/dumpster/two_weeks,Synthetic Market Calibration,2026-01-15
+BM-147,Ottawa,Waste Management,Dumpster Count,233.6826,$/dumpster/two_weeks,Synthetic Market Calibration,2026-01-15
+BM-148,Vancouver,Waste Management,Dumpster Count,251.1827,$/dumpster/two_weeks,Synthetic Regional Benchmark,2026-01-15
+BM-149,Victoria,Waste Management,Dumpster Count,241.8114,$/dumpster/two_weeks,Synthetic Market Calibration,2026-01-15
+BM-150,Calgary,Waste Management,Dumpster Count,231.6539,$/dumpster/two_weeks,Synthetic Market Calibration,2026-01-15
+BM-151,Edmonton,Waste Management,Dumpster Count,218.0838,$/dumpster/two_weeks,Synthetic Market Calibration,2026-01-15
+BM-152,Montreal,Waste Management,Dumpster Count,228.9361,$/dumpster/two_weeks,Synthetic Regional Benchmark,2026-01-15
+BM-153,Quebec City,Waste Management,Dumpster Count,209.229,$/dumpster/two_weeks,Synthetic Market Calibration,2026-01-15
+BM-154,Winnipeg,Waste Management,Dumpster Count,217.1451,$/dumpster/two_weeks,Synthetic Regional Benchmark,2026-01-15
